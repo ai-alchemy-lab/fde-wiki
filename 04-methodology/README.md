@@ -5,7 +5,7 @@ updated: 2026-09-06
 
 # 04 方法论：FDE 怎么把一件事交付出去
 
-> 给已经知道 FDE（Forward Deployed Engineer，前向部署工程师）是什么、想知道这个岗位每天到底按什么顺序干活的人。这一章把公开可查的各家交付方法论拆成一条端到端的流水线，每一步对应本章的一个页面。
+> 给已经知道 FDE（Forward Deployed Engineer，前线部署工程师）是什么、想知道这个岗位每天到底按什么顺序干活的人。这一章把公开可查的各家交付方法论拆成一条端到端的流水线，每一步对应本章的一个页面。
 
 ## 这一章解决什么
 
@@ -23,14 +23,14 @@ updated: 2026-09-06
 
 ```mermaid
 flowchart TD
-    A["<b>0 进场</b><br/>建立关系、拿到授权<br/><i>delivery-lifecycle.md</i>"] --> B["<b>1 发现与定义</b><br/>场景海选、流程走查、访谈<br/>问题陈述、范围切割<br/><i>discovery-and-scoping.md</i>"]
+    A["<b>0 进场与授权</b><br/>建立关系、拿到授权<br/><i>delivery-lifecycle.md</i>"] --> B["<b>1 发现与定义</b><br/>场景海选、流程走查、访谈<br/>问题陈述、范围切割<br/><i>discovery-and-scoping.md</i>"]
     B --> C{"业务方说<br/>「对，就是这个」？"}
     C -- 否 --> B
     C -- 是 --> D["<b>2 Context 工程</b><br/>业务规则、隐性知识<br/>数据摸底、知识资产化<br/><i>context-engineering.md</i>"]
     D --> E["<b>3 Eval 设计</b><br/>评估集、人类基线<br/>judge、阈值<br/><i>evaluation.md</i>"]
     E --> F{"业务方认下<br/>这条及格线？"}
     F -- 否 --> E
-    F -- 是 --> G["<b>4 造与测</b><br/>MVD、固定时间可变范围<br/>半成品见人<br/><i>build-and-mvd.md</i>"]
+    F -- 是 --> G["<b>4 造与 MVD</b><br/>固定时间可变范围<br/>半成品见人<br/><i>build-and-mvd.md</i>"]
     G --> H{"真实用户<br/>上手了？"}
     H -- 否 --> G
     H -- 是 --> I["<b>5 上线与采纳</b><br/>入口、语言、带头人<br/>变革管理<br/><i>deployment-and-adoption.md</i>"]
@@ -38,7 +38,7 @@ flowchart TD
     J -- 否 --> I
     J -- 是 --> K["<b>6 算账</b><br/>基线对比、归因<br/>决策选项<br/><i>value-accounting.md</i>"]
     K --> L{"扩大 / 调整 / 停止"}
-    L -- 扩大 --> M["<b>7 复制与产品化</b><br/>打法手册、模板资产<br/><i>value-accounting.md</i>"]
+    L -- 扩大 --> M["<b>7 续约与复制</b><br/>打法手册、模板资产<br/><i>value-accounting.md</i>"]
     L -- 调整 --> B
     L -- 停止 --> N["复盘归档<br/><i>value-accounting.md</i>"]
     M --> B
@@ -56,10 +56,11 @@ flowchart TD
 | [需求发现与问题定义](discovery-and-scoping.md) | Mom Test 访谈、JTBD、流程走查、干系人地图、场景海选、伪需求过滤、问题陈述模板、范围切割 | 进场第一周要用的东西 |
 | [Context 工程](context-engineering.md) | 从 Palantir Ontology 到 LLM 时代的 context engineering；领域知识如何变成可用 Context；数据摸底与数据看门人；RAG / 知识库 / 记忆的取舍 | 觉得「模型不够聪明」的人，问题多半在这一页 |
 | [Eval 设计](evaluation.md) | 为什么 Eval 是 FDE 交付的核心；评估集怎么建、人类基线怎么测、judge 怎么写与怎么校准、阈值怎么定、上线后怎么持续评估 | 要向业务方证明「这东西够好」的人 |
-| [造与 MVD](build-and-mvd.md) | 最小可行部署、固定时间可变范围、迭代节拍、技术选型的交付约束 | 动手阶段 |
+| [人机分工与工作流重构](human-ai-workflow-design.md) | 先画分工再写代码：把流程拆成 AI 段、人段与交接点；影子运行、人在回路、按置信度分流三种协同形态的边界与退化信号；可填的 HITL 分工表；哪些判断永远不交给 AI | 落在 P2–P4 之间，造之前先做 |
+| [造与 MVD](build-and-mvd.md) | MVD（Minimum Viable Deployment，最小可行部署）的出处与定义、固定时间可变范围、迭代节拍、技术选型的交付约束 | 动手阶段 |
 | [上线与采纳](deployment-and-adoption.md) | 采纳设计、变革管理、入口与语言、交接与退出 | 「做出来了但没人用」的人 |
 | [算账与扩展](value-accounting.md) | 价值度量、归因、汇报、续约与扩容、复制与产品化 | 要拿下一笔预算的人 |
-| [各家框架对照](frameworks-compared.md) | Palantir、Distyl、范冰 FDE4.AI、凯哥 Lean-FDE、Mars 的内部培养路线等，逐条对照 | 想搞清楚谁在讲什么的人 |
+| [各家框架对照](frameworks-compared.md) | Palantir、OpenAI、Anthropic、Distyl、范冰 FDE4.AI、凯哥 Lean-FDE、任鑫 fde-arsenal、Maven、Supervity、Datawhale，逐条对照 | 想搞清楚谁在讲什么的人 |
 
 ## 三条贯穿全章的判断
 
@@ -67,7 +68,7 @@ flowchart TD
 
 **一、过关标准是别人的行为，不是自己的产出。** 「做完了」和「有人用」之间隔着整个项目最大的失败率。这一条在 Palantir 的 bootcamp 设计（客户 hands-on-keyboards，不是看演示）、在多个 FDE 课程大纲的每周 Outcome 句式里、在中文圈的「过关标准」写法里都能看到同一个形态。
 
-**二、真实数据是入场券，不是交付物。** Palantir 的 AIP Bootcamp 要求客户在开营前一到两周交出真实数据切片；多个课程把「学员自带真实场景与真实数据」写成硬门槛。用样例数据做出来的东西，会把最难的部分（口径不一致、缺失值、旧编码、权限）全部推到上线那天。
+**二、真实数据是入场券，不是交付物。** Palantir 官方博客把「处理你今天真实的用例」写进 AIP Bootcamp 的设计原则[1]；合作伙伴公开的准备清单进一步要求客户在开营前一到两周交出真实数据切片（属合作伙伴文档，非 Palantir 官方原文）[4]。多个课程把「学员自带真实场景与真实数据」写成硬门槛。用样例数据做出来的东西，会把最难的部分（口径不一致、缺失值、旧编码、权限）全部推到上线那天。
 
 **三、可以停止，不可以烂尾。** 「这个场景现在不值得做，原因是 X」是一个合法结论，而且是有价值的结论。真正的失败形态是没有人宣布结束，项目安静地从所有人的日程里消失，于是也没有人总结教训。
 
@@ -87,3 +88,4 @@ flowchart TD
 1. Palantir Technologies, "Deploying Full Spectrum AI in Days: How AIP Bootcamps Work", Palantir Blog. <https://blog.palantir.com/deploying-full-spectrum-ai-in-days-how-aip-bootcamps-work-21829ec8d560>
 2. Palantir Technologies, "A Day in the Life of a Palantir Deployment Strategist", Palantir Blog. <https://blog.palantir.com/a-day-in-the-life-of-a-palantir-deployment-strategist-951cb59a5a96>
 3. Palantir Technologies, AIP Bootcamp 官方页面. <https://www.palantir.com/bootcamp/>
+4. PVM（Palantir 合作伙伴）, "Palantir Platform Bootcamp Guide"（客户准备四步与三阶段议程；属合作伙伴公开文档，非 Palantir 官方原文）. <https://blog.pvmit.com/pvm-blog/palantir-platform-bootcamp-guide>

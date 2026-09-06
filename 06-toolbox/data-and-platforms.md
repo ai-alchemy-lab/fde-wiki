@@ -7,7 +7,7 @@ updated: 2026-09-06
 
 > 给要在客户既有 IT 版图里落地的 FDE。这一页写清 Palantir Foundry/AIP、海外三朵云、国内四家平台、向量与知识库、以及私有化部署选项，截至 2026 年 9 月各自是什么状态、哪些有公开价格、哪些没有。
 
-**时效声明**：本页数据核实于 **2026-09-06**。这一层 2026 年的改名密度异常高（本页记录到五处产品改名与两处产品线停售），老文档里的名字很多已经不对了。**凡本次未从官方页面取到的价格，本页写「未找到公开数据」，不用第三方转述的数字凑数。**
+**时效声明**：本页数据核实于 **2026-09-06**。这一层 2026 年的改名密度异常高——本页记录到**八处产品或组织改名**（AIP Agent Studio → AIP Chatbot Studio、Azure AI Foundry → Microsoft Foundry、Vertex AI Agent Builder → Gemini Enterprise Agent Platform、腾讯 LKE → ADP、文心千帆 → 千帆大模型平台、智谱 → Z.ai、llama.cpp 组织 ggerganov → ggml-org、LlamaParse 的 `llama_cloud_services` → `llama-cloud`）与**两处产品线停售**（Amazon Q Business 停止向新客户开放、Q Developer IDE 插件 2027-04-30 终止），老文档里的名字很多已经不对了。全章的改名与停摆清单见 [README](README.md#三这一章的收录标准)。**凡本次未从官方页面取到的价格，本页写「未找到公开数据」，不用第三方转述的数字凑数。**
 
 ## 一、Palantir Foundry / AIP
 

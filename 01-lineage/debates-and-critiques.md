@@ -144,7 +144,7 @@ Reddit 上流传的判据很朴素但很实用：
 
 另外两条常被引用：「只有拿提成的客户面向岗才值得去，而提成通常只留给售前」；以及面试时必问对方「过去两三年内部的 FDE 都去了哪些岗位」。
 
-WSJ CIO Journal 2026 年 7 月的《The Hottest Job in Tech Isn't Very Glamorous》代表了主流财经媒体的态度转向（⚠️ 正文在付费墙后，本页未获取，标题经检索与 Hacker News 投稿双向印证）。
+WSJ CIO Journal 2026 年 3 月 12 日的《The Hottest Job in Tech Isn't Very Glamorous》（记者 Isabelle Bousquette）代表了主流财经媒体的态度转向（⚠️ 正文在付费墙后，本页未获取；日期取自[英文维基百科词条](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer)的引用条目，2026-09-06 核对）。
 
 ### 正方：从业者自己的账
 
@@ -249,7 +249,7 @@ Latent Space 主理人 swyx 的玩梗版预测是「FDE → ODE → PDE」。Mor
 
 1. Reddit r/cscareerquestions，《"Forward Deployed Engineer" roles seem like a scam?》及《Forward deployed engineering jobs are up 1165% but there's a catch》等帖的评论与票数，2026-08-30 读数。https://www.reddit.com/r/cscareerquestions/
 2. Barry McCardel，《Understanding Forward Deployed Engineering》（"just sparkling Sales Engineering"、三个前提条件、burnt-out husks、R&D vs COGS）。https://www.barry.ooo/posts/fde-culture
-3. Bruno Pontes Soares Rocha，《Dev versus Delta: Demystifying Engineering Roles at Palantir》，Palantir 官方博客，2019-04-08（Delta 与顾问的三点区别、代码回流协作协议）。https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-3e2d20b2c700
+3. Bruno Pontes Soares Rocha，《Dev versus Delta: Demystifying Engineering Roles at Palantir》，Palantir 官方博客，2019-04-08（Delta 与顾问的三点区别、代码回流协作协议）。https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87
 4. Oluwadamilola Oshungboye，《Why OpenAI and Anthropic are hiring forward deployed engineer teams》，The New Stack，2026-05-28（顾问卖交付物、FDE 对结果负责；MIT NANDA 95% 的引用）。https://thenewstack.io/forward-deployed-engineers-ai/
 5. 美国 SEC，Palantir 与 Accenture 财务申报 XBRL 接口（毛利率、员工数），CIK 0001321655 / 0001467373。https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json
 6. Fourth Age Substack，《What is a Forward Deployed Engineer》，2025-05-06。https://fourthage.substack.com/p/what-is-a-forward-deployed-engineer
@@ -267,7 +267,7 @@ Latent Space 主理人 swyx 的玩梗版预测是「FDE → ODE → PDE」。Mor
 18. IBM Newsroom，Forward Deployed Units 发布稿，2026-05-14（"An FDU isn't a person; it's a pod"）。https://newsroom.ibm.com
 19. Natalie Meurer，《The Dirty Secret of Forward Deployed Engineering》，AI Engineer World's Fair，2026-06-30 演讲，视频 2026-07-28 发布（播放与点赞数为 2026-08-30 抓取）。https://www.youtube.com/watch?v=Byv311hdoHE
 20. Latent Space，《Forward Deployed Engineers and the future of software engineering》，Natalie Meurer 专访，2026-07-01。
-21. WSJ CIO Journal，《The Hottest Job in Tech Isn't Very Glamorous》，2026-07（正文付费墙，标题经检索与 HN 投稿双向印证）。https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e
+21. Isabelle Bousquette，《The Hottest Job in Tech Isn't Very Glamorous》，WSJ CIO Journal，2026-03-12（日期取自英文维基百科词条的引用条目；正文付费墙未获取）。https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e
 22. Henley Wing Chiu，《What I learned analyzing 1K forward deployed engineer jobs》，Bloomberry（0% quota-carrying、70% 提股权）。https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/
 23. 澳大利亚就业与工作场所关系部（DEWR）与 Deloitte 报告更正与退款事件公开记录，2025-10。https://www.dewr.gov.au
 24. Builder.ai 相关公开报道：《华尔街日报》2019 年关于人力冒充 AI 的报道；彭博 2025-05 关于营收造假的报道；2025-05-20 破产清算公告。

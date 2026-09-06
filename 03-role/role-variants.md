@@ -120,7 +120,7 @@ Palantir 式 FDE 把部署当 R&D 投资，Databricks 明写 FDE 是**可计费�
 
 **Sierra（Bret Taylor）——叫 Agent Engineering，且完整复刻了 Echo/Delta 结构。** 它的工程部门下有一个子部门就叫 **Agent Engineering**（29 个开放岗位），岗位抬头是 `Software Engineer, Agent -「行业名」`（Financial Services、Healthcare、Insurance、Public Sector、Retail、TMT、Travel & Hospitality）——**按行业切，不按技术栈切**，这本身就是 FDE 的组织特征。产品线下另有一个独立部门 **Agent Strategist**（22 个开放岗位），功能对应 Echo。此外还有 `Deployed Infrastructure Engineer`（伦敦岗甚至有西班牙语专岗）。
 
-Sierra 的 Agent Engineering 负责人 Natalie Meurer 对此的解释是：行业现在叫的 agent engineering「就是换了名字的 forward deployed engineering」，而且「边界正在双向模糊——产品工程也在变得更面向客户」。([AI Engineer World's Fair 2026 演讲](https://www.youtube.com/watch?v=Byv311hdoHE))
+Sierra 负责金融与 TMT 行业 agent 工程的 Natalie Meurer（前 Palantir，2015—2021 年在职）对此的解释是：行业现在叫的 agent engineering「就是换了名字的 forward deployed engineering」，而且「边界正在双向模糊——产品工程也在变得更面向客户」。([AI Engineer World's Fair 2026 演讲](https://www.youtube.com/watch?v=Byv311hdoHE))
 
 **Decagon——叫 Agent Deployment Engineering，已经是一个有 Director 的独立建制。** 岗位包括 Agent Deployment Engineer（旧金山、纽约、多伦多、伦敦，并有德语、法语、西班牙语专岗）、Director of Agent Deployment Engineering，以及一大批 Solutions Engineer / Solutions Architect（Infrastructure、Salesforce 方向）和 Field Engineer。
 

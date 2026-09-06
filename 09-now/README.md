@@ -5,7 +5,7 @@ updated: 2026-09-06
 
 # 09-now｜最新动态与信息源
 
-> 给需要跟上 FDE（Forward Deployed Engineer，前沿部署工程师）这个话题的人：本章记录 2026 年发生了什么、该跟谁、该订什么、以及这个 Wiki 自己怎么保持不过期。本库其余章节讲的是相对稳定的知识，这一章讲的是会过期的部分。
+> 给需要跟上 FDE（Forward Deployed Engineer，前线部署工程师）这个话题的人：本章记录 2026 年发生了什么、该跟谁、该订什么、以及这个 Wiki 自己怎么保持不过期。本库其余章节讲的是相对稳定的知识，这一章讲的是会过期的部分。
 
 本章的所有内容都带日期。看到没有日期的判断，就当它不存在。
 
@@ -22,13 +22,15 @@ updated: 2026-09-06
 
 ### 一、FDE 在 2026 年上半年从「一个岗位」变成了「一种公司形态」
 
-2026 年 5 月到 6 月，三家最大的模型/云厂商在八周内先后把前沿部署这件事组织化，而且都不是在原有销售或专业服务部门里加人，而是新设主体或新设组织：
+2026 年 5 月到 7 月，四家最大的模型／云厂商在三个月内先后把前线部署这件事组织化，而且都不是在原有销售或专业服务部门里加人，而是新设主体或新设组织。Plank 统计的合计承诺资本超过 90 亿美元。这四家在本库里合称**「四大交付实体」**：
 
 - **2026-05-04**，Anthropic 与 Blackstone、Hellman & Friedman、Goldman Sachs 宣布合建一家 AI 原生的企业服务公司，Anthropic 的 Applied AI 工程师直接进入这家新公司的客户交付中（[Anthropic 官方公告](https://www.anthropic.com/news/enterprise-ai-services-company)）。CNBC 报道该合资公司估值 15 亿美元（[CNBC，2026-05-04](https://www.cnbc.com/2026/05/04/anthropic-goldman-blackstone-ai-venture.html)）。
-- **2026-05-12**，OpenAI 宣布成立 OpenAI Deployment Company，初始资本超过 40 亿美元，由 TPG 领投、19 家投资机构与系统集成商参与，同时收购英国 AI 咨询公司 Tomoro，为新公司带来约 150 名有经验的 FDE 与 Deployment Specialist（[OpenAI 官方公告](https://openai.com/index/openai-launches-the-deployment-company/)，正文本次经二手报道核实，见时间线页脚注）。
+- **2026-05-11**（美国时间，部分媒体记为 12 日），OpenAI 宣布成立 OpenAI Deployment Company，初始资本超过 40 亿美元，由 TPG 领投、19 家投资机构与系统集成商参与，**麦肯锡、Bain & Company、Capgemini 是股东**——传统咨询巨头选择了入股而不是竞争；同时收购英国 AI 咨询公司 Tomoro，为新公司带来约 150 名有经验的 FDE 与 Deployment Specialist（[OpenAI 官方公告](https://openai.com/index/openai-launches-the-deployment-company/)，正文本次经二手报道核实，见时间线页脚注）。
 - **2026-06-30**，AWS 宣布成立 AWS Forward Deployed Engineering 组织，投入 10 亿美元，将「数千名」专家嵌入客户组织（[AWS 官方新闻](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers)、[CNBC](https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html)）。
+- **2026-07-02**，Microsoft 成立 Frontier Company（内部业务单元），25 亿美元内部承诺、约 6,000 人。⚠️ 这一条本次只取到二手来源【转述】。
+- **2026-07-15**，5 月 4 日那家合资公司正式命名 **Ode with Anthropic**，规模 15 亿美元（Anthropic 承诺 3 亿），CEO Chris Taylor、CTO Eddie Siegel 来自被收购的 Fractional AI（[Business Wire](https://www.businesswire.com/news/home/20260715205134/en/Anthropic-Blackstone-and-Hellman-Friedman-Introduce-Ode-with-Anthropic-an-Enterprise-AI-Services-Firm)）。
 
-对读者的意义：讨论「FDE 是不是又一个新词」这件事，在 2026 年下半年已经没有太大意义。三家公司用新法人、40 亿和 10 亿美元的口径认领了这个模式。真正待回答的问题换成了「这套模式的毛利结构能不能撑住」和「客户学会以后还需不需要它」——这两个问题在 [01-lineage](../01-lineage/README.md) 的争议部分和本章时间线的「反面声音」里都有对应材料。
+对读者的意义：讨论「FDE 是不是又一个新词」这件事，在 2026 年下半年已经没有太大意义。四家公司用新法人和合计超 90 亿美元的承诺资本认领了这个模式。真正待回答的问题换成了「这套模式的毛利结构能不能撑住」和「客户学会以后还需不需要它」——这两个问题在 [01-lineage](../01-lineage/README.md) 的争议部分和本章时间线的「反面声音」里都有对应材料。
 
 ### 二、中国侧从「政策文件里出现 FDE」走到了「发名单、发案例、发场景清单」
 
@@ -84,7 +86,7 @@ updated: 2026-09-06
 
 1. Anthropic, *Building a new enterprise AI services company with Blackstone, Hellman & Friedman, and Goldman Sachs*, 2026-05-04. https://www.anthropic.com/news/enterprise-ai-services-company
 2. CNBC, *Anthropic teams with Goldman, Blackstone and others on $1.5 billion AI venture targeting PE-owned firms*, 2026-05-04. https://www.cnbc.com/2026/05/04/anthropic-goldman-blackstone-ai-venture.html
-3. OpenAI, *OpenAI launches the Deployment Company to help businesses build around intelligence*, 2026-05-12. https://openai.com/index/openai-launches-the-deployment-company/
+3. OpenAI, *OpenAI launches the Deployment Company to help businesses build around intelligence*, 2026-05-11. https://openai.com/index/openai-launches-the-deployment-company/
 4. Amazon, *AWS invests $1 billion to embed AI forward deployed engineers with customers*, 2026-06-30. https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers
 5. CNBC, *AWS puts $1 billion into new AI unit to embed engineers with customers, joining growing wave*, 2026-06-30. https://www.cnbc.com/2026/06/30/aws-amazon-ai-forward-deployed-engineers.html
 6. Datawhale（公众号「加速企业AI落地的 Datawhale」），《我们将在上海交大，发布首个 FDE 100人！》，2026-09-01，经新浪财经转载。http://finance.sina.com.cn/wm/2026-09-01/doc-iniqixxn4721957.shtml

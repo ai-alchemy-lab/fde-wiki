@@ -13,7 +13,7 @@ updated: 2026-09-06
 
 | 口径 | 数字 | 来源与日期 |
 |---|---|---|
-| 英文侧宽口径在招岗位 | **1,206 个，分布在 669 家公司**；同比增速 729%（Indeed 指数 643 → 5,330，2025-04 → 2026-04） | Plank，*FDE Job Market*，2026 年上半年 |
+| 英文侧宽口径在招岗位 | **1,206 个，分布在 669 家公司**（Plank 2026-07-04 快照；Plank 2026-09-04 普查为 982 岗 / 462 家 / 披露薪酬中位 base $188K，全库以后者为主口径，两次切片定义未公开，不要并列成增减，见 [薪酬与市场](../03-role/compensation-and-market.md)）；同比增速 729%（Indeed 指数 643 → 5,330，2025-04 → 2026-04） | 岗位计数：Plank，*FDE Job Market*，2026 年上半年。增速那一组是 **Indeed 平台数据**，Plank 与 Business Insider（2026-05）转引的是同一组指数，来源链见 [03-role/compensation-and-market.md](../03-role/compensation-and-market.md) 第 3.1 节 |
 | 英文侧核心玩家窄口径 | **33 家公司、289 个在招岗位、覆盖 39 个行业** | Plank，*companies* 页 |
 | 中文侧关键词口径 | 猎聘搜「FDE」约 **400 条 / 10 页**；职友集「FDE」**652 条结果，来自 12 家招聘网站** | 2026-08-30 实时抓取 |
 
@@ -31,7 +31,7 @@ updated: 2026-09-06
 
 Palantir 仍是最大的单一雇主，同比 +66.4%——这否定了「Palantir 在收缩 FDE」的说法，至少从招聘数据上看它还在扩张。
 
-**长尾结构比头部更重要**：657 家公司合计 968 个岗位，多数每家只招 1–2 人。这意味着**不存在一个可以海投的「FDE 岗位池」**，找工作的方式更接近逐家挖掘。
+**长尾结构比头部更重要**：同一份宽口径抓取里，657 家公司合计 968 个岗位，多数每家只招 1–2 人（这是宽口径 1,206 / 669 的长尾切片，与上面那张窄口径的头部表不是同一次统计，不要相加）。这意味着**不存在一个可以海投的「FDE 岗位池」**，找工作的方式更接近逐家挖掘。
 
 ## 二、三类雇主，要的是三种不同的人
 
@@ -102,7 +102,7 @@ flowchart TB
 ### 3.2 厂商侧与实验室侧：能查到什么，查不到什么
 
 - **Palantir**：63 个在招 FDE 岗（Plank 窄口径），仍是最大单一雇主。内部把这类角色拆成 FDSE（内部代号 Delta）与 Deployment Strategist（内部代号 Echo）。
-- **OpenAI**：33 个在招岗；2026-05-04 成立 The Deployment Company（DeployCo），收购 Tomoro，规模 $4B+、19 家投资人、TPG 领投，带来约 150 名 FDE。
+- **OpenAI**：33 个在招岗；2026-05-04 经 TechCrunch 报道、05-11 官方公告成立 The Deployment Company（DeployCo），收购 Tomoro，规模 $4B+、19 家投资人、TPG 领投，带来约 150 名 FDE。
 - **Anthropic 生态**：2026 年 5 月至 7 月，Anthropic 与 Blackstone、Hellman & Friedman、Goldman Sachs 合资成立 **Ode with Anthropic**，收购 Fractional AI，规模约 $1.5B，启动约 100 名工程师（部分数字未获独立验证）。此外 Anthropic 的 Claude Partner Network Directory 收录全球 82 家服务合作伙伴。
 - **Cohere 13 个岗、Mistral 12 个岗、HappyRobot 19 个岗**（Plank 窄口径）。
 - **AWS**：2026-06-30 成立 Forward Deployed Engineering 部门，投入 $1B，一个 pod 约 5–6 名工程师嵌入单一客户。
@@ -161,7 +161,7 @@ flowchart TB
 
 **陷阱二：挂 FDE 名字的外包派遣。** 明确写出来的包括中国电信重庆（与重庆万友人才签合同）、芯朋微（「可能采用外包方式」）、上海奥朗信息科技、外企德科 FESCO Adecco、海南海控人才服务、北京易才、上海外服。
 
-**中文译名混乱实录**：同一批岗位里出现了前沿部署工程师、前线部署工程师、前置部署工程师、前向部署工程师、向前部署工程师、前端部署工程师（明显错译但在用）、前沿部署专家。**「前沿部署工程师」是事实上的主流译法。**
+**中文译名混乱实录**：同一批岗位里出现了前沿部署工程师、前线部署工程师、前置部署工程师、前线部署工程师、向前部署工程师、前端部署工程师（明显错译但在用）、前沿部署专家。**在招聘市场上，「前沿部署工程师」是出现频次最高的译法**；搜索时六种都要试一遍。各译法的使用者名单见 [03-role/role-variants.md](../03-role/role-variants.md) 第 7.1 节，那一节也说明了本库自己在正文里统一采用哪一种译法。
 
 **该搜的词表**（甲方在有意识地避开「FDE」三个字母）：
 
@@ -186,7 +186,7 @@ flowchart TB
 | 中 | **微调 / SFT / RLHF** | 滴滴、西部证券、邦德激光、振石 |
 | 中 | **飞书 / 企微 / 钉钉集成** | 万辰、新航道、绿米、九阳豆业（「具有飞书效率先锋认证」为加分项） |
 
-**中英技术栈的最大差异在底座**：海外甲方点名 Palantir Foundry + AIP（Seaboard Foods 的本体建模底座）、Microsoft Copilot Studio / Azure AI Foundry（Mastercard、Teradyne、EQ Bank、Axpo）、Claude Code / Cursor / Codex / Gemini CLI、MCP；中国腰部甲方的实际底座是**飞书 + Dify + 扣子**这一层低代码/协同套件。目标不同，补课方向就不同。
+**中英技术栈的最大差异在底座**：海外甲方点名 Palantir Foundry + AIP（Seaboard Foods 的本体建模底座）、Microsoft Copilot Studio / Azure AI Foundry（现名 Microsoft Foundry）（Mastercard、Teradyne、EQ Bank、Axpo）、Claude Code / Cursor / Codex / Gemini CLI、MCP；中国腰部甲方的实际底座是**飞书 + Dify + 扣子**这一层低代码/协同套件。目标不同，补课方向就不同。
 
 ### 6.2 业务能力：三段几乎逐字雷同的话
 
@@ -240,7 +240,7 @@ flowchart TB
 
 | 口径 | 数字 |
 |---|---|
-| base 中位数 | **$185K**（398 个公开薪资岗位，占总量 33%） |
+| base 中位数 | **$185K**（2026-07-04 快照，398 个公开薪资岗位，占总量 33%；2026-09-04 普查为 **$188K**，292 个披露薪酬岗位） |
 | 种子轮公司 | 约 $175K |
 | B 轮公司 | 约 $235K base |
 | 前沿实验室 | 约 $255K base，股权占总包 44–70%，**总包可达 $700K–$900K+** |
@@ -282,7 +282,7 @@ flowchart TB
 ## 延伸阅读
 
 - [03-role/hiring-bar.md](../03-role/hiring-bar.md) — 招聘方的评分标准，本页是它的市场面。
-- [03-role/compensation.md](../03-role/compensation-and-market.md) — 更完整的薪酬市场分析。
+- [03-role/compensation-and-market.md](../03-role/compensation-and-market.md) — 更完整的薪酬市场分析，含各公司官方 JD 里的一手薪资区间与口径提醒。本页第八节是它的求职者切面，两页数字同源。
 - [面试准备](interview-prep.md) — 拿到面试之后怎么练。
 - [01-lineage/fde-as-a-service.md](../01-lineage/fde-as-a-service.md) — 交付生意的版图，解释了这些岗位为什么存在。
 - [Plank, State of FDE 2026](https://joinplank.com/state-of-fde) — 英文侧最系统的岗位与薪资抓取报告，注意其厂商身份。

@@ -5,7 +5,10 @@ updated: 2026-09-06
 
 # Context 工程：把业务装进模型能用的形态
 
-> 给正在做企业 AI 交付、发现「模型明明很聪明但输出就是不对」的人。这一页讲 Context 是什么、为什么它是 FDE（Forward Deployed Engineer，前向部署工程师）交付里最重的一站、以及怎么把它从老师傅的脑子和别人管的数据库里挖出来。
+> 给正在做企业 AI 交付、发现「模型明明很聪明但输出就是不对」的人。这一页讲 Context 是什么、为什么它是 FDE（Forward Deployed Engineer，前线部署工程师）交付里最重的一站、以及怎么把它从老师傅的脑子和别人管的数据库里挖出来。
+
+**本页小目录**：
+[一 解决什么问题](#一这一页解决什么问题)｜[二 两条来源](#二两条来源)｜[三 要挖哪几层](#三要挖哪几层)｜[四 L2 隐性知识（判断卡）](#四l2把老师傅脑子里的东西变成资产)｜[五 L4 数据摸底与看门人](#五l4数据摸底与数据看门人)｜[六 送进去的机制取舍](#六送进去rag知识库记忆与工具的取舍)｜[七 代码库级上下文文件的类比](#七一个有用的类比代码库级上下文文件)｜**[八 Context 盘点清单](#八context-盘点清单)**｜[九 常见误区](#九几个常见误区)
 
 ## 一、这一页解决什么问题
 
@@ -184,7 +187,7 @@ L1 和 L3 的挖法在 [需求发现与问题定义](discovery-and-scoping.md) �
 
 ## 六、送进去：RAG、知识库、记忆与工具的取舍
 
-Context 挖到了，还有一个工程问题：用什么机制把它送到模型面前。截至 2026 年，主流选项和各自的适用边界大致如下。这一节只讲取舍，具体工具见 [06 工具箱](../06-toolbox/README.md)。
+Context 挖到了，还有一个工程问题：用什么机制把它送到模型面前。截至 2026 年，主流选项和各自的适用边界大致如下。这一节只讲取舍，具体工具见 [06 · 数据与平台](../06-toolbox/data-and-platforms.md)（向量与知识库、私有化部署）与 [06 · Agent 开发栈](../06-toolbox/agent-dev-stack.md)（MCP 生态与 agent 框架）。
 
 | 机制 | 适合什么 | 主要代价 | 什么时候不要用 |
 |---|---|---|---|
@@ -292,6 +295,8 @@ Context 挖到了，还有一个工程问题：用什么机制把它送到模型
 - [Eval 设计](evaluation.md) — 判断卡的最后一列如何变成边界样本；Context 改动如何触发重跑
 - [交付生命周期](delivery-lifecycle.md) — Context 这一站在整条流水线里的位置与耗时
 - [各家框架对照](frameworks-compared.md) — 不同流派对 Context 这一站的不同处理
+- [05 · 干系人与数据获取](../05-practice/stakeholders-and-data-access.md) — 数据看门人怎么谈、数据到手后 48 小时的体检动作
+- [06 · 数据与平台](../06-toolbox/data-and-platforms.md) — 向量库、知识库与私有化部署的具体选项
 - [00 起点 · 术语表](../00-start/glossary.md) — Ontology、RAG、MCP、Context 的定义
 - [Anthropic, "Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — 目前最完整的一手论述，短，值得逐段读
 - [Palantir Docs, "The Ontology system"](https://www.palantir.com/docs/foundry/architecture-center/ontology-system) — 想搞清楚「数据语义层」这条线的人从这里开始

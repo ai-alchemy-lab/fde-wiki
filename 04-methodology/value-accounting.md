@@ -305,6 +305,9 @@ Palantir 早期高管 Ryan McGrew 提出的判据是**定制递减率**：每个
 - [evaluation.md](evaluation.md)：评估体系同时是按结果计费的基础设施
 - [frameworks-compared.md](frameworks-compared.md)：各家方法论在算账这一段的差异
 - [../07-cases/README.md](../07-cases/README.md)：案例卡里的数字口径规范
+- [../06-toolbox/models-2026.md](../06-toolbox/models-2026.md)：推理成本的官方定价口径与「怎么算账」的方法，用来填第二节的运行成本一栏
+- [../06-toolbox/templates.md](../06-toolbox/templates.md)：ROI 测算表、管理层汇报一页纸等模板的祖先出处与去哪儿拿
+- [../05-practice/security-procurement-legal.md](../05-practice/security-procurement-legal.md)：按结果收费要过的采购与法务关口
 - [../00-start/glossary.md](../00-start/glossary.md)：NRR、TEI、定制递减率、人均营收等术语
 - Douglas W. Hubbard，《How to Measure Anything: Finding the Value of "Intangibles" in Business》，Wiley：区间估计与校准的方法来源
 

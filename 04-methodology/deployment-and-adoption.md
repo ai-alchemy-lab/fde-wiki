@@ -288,7 +288,9 @@ BBVA 的公开扩张链路（3,300 → 1.1 万 → 12 万账号）是横向扩�
 - [value-accounting.md](value-accounting.md)：采纳数据怎么变成一笔能汇报的账
 - [evaluation.md](evaluation.md)：质量漂移的监测与回归
 - [frameworks-compared.md](frameworks-compared.md)：各家方法论对采纳这一段的处理差异
-- [../05-practice/README.md](../05-practice/README.md)：干系人、组织政治与中国现场的实践细节
+- [../05-practice/stakeholders-and-data-access.md](../05-practice/stakeholders-and-data-access.md)：干系人地图与四类人的激励结构（本页第六、七节的现场版）
+- [../05-practice/anti-patterns.md](../05-practice/anti-patterns.md)：采纳类失败模式的早期信号
+- [../05-practice/china-specifics.md](../05-practice/china-specifics.md)：拍板文化、驻场与内部 FDE 的组织安排
 - [../00-start/glossary.md](../00-start/glossary.md)：NRR、激活率、HEART、ADKAR 等术语
 - Everett M. Rogers，《Diffusion of Innovations》，Free Press，初版 1962（通行第 5 版 2003）：意见领袖、可试性、可观察性的原始出处
 - Google PAIR，《People + AI Guidebook》：AI 产品的用户体验设计模式，<https://pair.withgoogle.com/guidebook/>

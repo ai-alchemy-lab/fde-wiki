@@ -7,6 +7,12 @@ updated: 2026-09-06
 
 > 给通勤路上想补 FDE 认知的人，以及想听一手从业者怎么说话、而不是看别人怎么总结的人。口述材料的信息密度低于文章，但有两样文章给不了的东西：具体到某一天某一个客户的细节，以及讲话人自己都没打算写下来的犹豫和分歧。文章见 [essential-reading.md](essential-reading.md)。
 
+## 怎么用这一页的标记
+
+**评级三档**（与 [essential-reading.md](essential-reading.md)、[books.md](books.md) 同一套）：★必读 = 不听会缺一块骨架；☆推荐 = 补一个具体侧面，按需听；○选读 = 有价值但可替代，或信息密度低。评级是对「想做 FDE 的中文读者」而言的，不是对节目质量的绝对判断。
+
+**播放量与时长**都标了抓取时间，只用来判断这份材料在各自语言圈里的影响力，不代表当前值。
+
 ## 这一波内容的时间形状
 
 ```mermaid
@@ -105,7 +111,7 @@ timeline
 | [Should You Become A Forward Deployed Engineer?](https://www.youtube.com/watch?v=m6PWOEN5jx4) | Jean Lee（个人号） | 2026-07-29 | 8,953 播放 / 284 赞 | 转岗决策的正反两面，个人视角，适合正在犹豫的人 |
 | [The #1 Skill Every Forward Deployed Engineer Needs (It's NOT Technical)](https://www.youtube.com/watch?v=CYF7T2HiLfc) | The Cloud Girl | 2026-08-25 | 2,467 播放 / 41 赞 | 标题党式悬念钩，内容是沟通与干系人管理。观点不新，但把「非技术能力」这条讲得直白 |
 
-**配套文字**：Exponent 另有一份 [OpenAI FDE 面试指南](https://www.tryexponent.com/guides/openai-forward-deployed-engineer-interview)。这是商业培训机构的内容，用来了解面试考什么可以，别当作官方口径。面试准备见 [../08-career/README.md](../08-career/README.md)。
+**配套文字**：Exponent 另有一份 [OpenAI FDE 面试指南](https://www.tryexponent.com/guides/openai-forward-deployed-engineer-interview)。这是商业培训机构的内容，用来了解面试考什么可以，别当作官方口径。面试准备见 [../08-career/interview-prep.md](../08-career/interview-prep.md)。
 
 ### 关于 Palantir 官方视频
 
@@ -133,14 +139,14 @@ timeline
 
 **值得听的部分**：本页最重要的一期，因为它是**唯一一期正面回答「这套东西在中国是不是同一个剧本」的公开长内容**。嘉宾是阿里巴巴集团副总裁、瓴羊 CEO 朋新宇，阿里数据中台方法论的创立者，团队做这件事已经五年，比 FDE 这个词流行还早。节目里那个具体数字——一个「催发货」的 AI 智能体要跑通 260 步——比任何抽象讨论都能说明企业现场的复杂度。他们的做法明确地不「硅谷」：不接定制化。
 
-**适合谁听**：中国的企业内部推动者、想做 AI 交付生意的人。**先听 E240 再听 E248**，对照效果最好。中国生态见 [../01-lineage/README.md](../01-lineage/README.md)。
+**适合谁听**：中国的企业内部推动者、想做 AI 交付生意的人。**先听 E240 再听 E248**，对照效果最好。中国生态见 [../01-lineage/china-lineage.md](../01-lineage/china-lineage.md)，中国现场的具体约束见 [../05-practice/china-specifics.md](../05-practice/china-specifics.md)。
 
 ### 3.《INDIGO TALK》EP50｜派往前线的工程师 / FDE 为什么是 AI 落地时代最重要的职业 ☆
 
 - **时长**：72 分钟 ｜**播放**：1,685 ｜**发布**：2026-07-06
 - **链接**：https://www.xiaoyuzhoufm.com/episode/6a4a87763fb7233cbf44298a
 
-**值得听的部分**：嘉宾同样是 Cresta 的 Jove，但这期比《硅谷101》那期更长、更偏技术与哲学：从本体论（ontology）讲到「Skills 即下一代软件」，再到「中层换成 Agent、信任留给人类」。播放量不高，但单位时间信息密度是中文播客里最高的。开场问题问得很直接：FDE 是外包驻场的新马甲，还是 AI 落地的最后一公里？
+**值得听的部分**：嘉宾同样是 Cresta 的 Jove，但这期比《硅谷101》那期更长、更偏技术与哲学：从本体论（ontology）讲到「Skills 即下一代软件」，再到「中层换成 Agent、信任留给人类」。ontology 与 Context 的方法论版本见 [../04-methodology/context-engineering.md](../04-methodology/context-engineering.md)。播放量不高，但单位时间信息密度是中文播客里最高的。开场问题问得很直接：FDE 是外包驻场的新马甲，还是 AI 落地的最后一公里？这个问题的逐条判据见 [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md)。
 
 **适合谁听**：已经听过一两期入门、想往深处走的人。
 
@@ -149,7 +155,7 @@ timeline
 - **时长**：51 分钟 ｜**播放**：4,680 ｜**发布**：2026-08-03
 - **链接**：https://www.xiaoyuzhoufm.com/episode/6a55209c27a4eec16c4026c5
 
-**值得听的部分**：独立开发者圈头部播客的视角，最有用的一段是 **FDE 与 CSE（Customer Success Engineer，客户成功工程师）的区别**——这个对比在英文材料里几乎没人做，但恰恰是中国读者最容易混淆的一对。也讨论了「模型能力」与「业务价值」之间的鸿沟为什么必须有人到现场才能填。
+**值得听的部分**：独立开发者圈头部播客的视角，最有用的一段是 **FDE 与 CSE（Customer Success Engineer，客户成功工程师）的区别**——这个对比在英文材料里几乎没人做，但恰恰是中国读者最容易混淆的一对（本库把 FDE 与九个相邻岗位并排对照，见 [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md)）。也讨论了「模型能力」与「业务价值」之间的鸿沟为什么必须有人到现场才能填。
 
 **适合谁听**：独立开发者、一人公司、正在考虑接 AI 交付项目的人。
 
@@ -160,7 +166,7 @@ timeline
 
 **值得听的部分**：节目自己点破了这个题材的缺口——热度之下，几乎还没有人真正让听众看到一个真实的 FDE 每天在做什么。这一期就是补这个缺口：一个中国 FDE 的光环、落差和「救火」日常。31 分钟，是本页时长与信息密度比最好的一期，也是**唯一一期完整的中国一线个人叙述**。
 
-**适合谁听**：正在考虑转行、只看到高薪和光环的人。听完再决定。反面材料见 [../05-practice/README.md](../05-practice/README.md)。
+**适合谁听**：正在考虑转行、只看到高薪和光环的人。听完再决定。反面材料见 [../05-practice/anti-patterns.md](../05-practice/anti-patterns.md)。
 
 ### 6.《AI 进化论》｜科技圈最火新职业 FDE？○
 
@@ -208,8 +214,8 @@ B 站是中文 FDE 内容播放量最大的平台，但内容结构和播客完�
 
 - [essential-reading.md](essential-reading.md)——本页多数讲者都有文字版，引用时优先用文字版
 - [books.md](books.md)——听完想系统补的话去这里
-- [../01-lineage/README.md](../01-lineage/README.md)——本页时间线上那几个引爆事件（OpenAI Deployment Company、Google 招数百 FDE）的完整脉络
-- [../08-career/README.md](../08-career/README.md)——求职向视频提到的面试内容，在那里有系统整理
+- [../01-lineage/spread-2023-2026.md](../01-lineage/spread-2023-2026.md)——本页时间线上那几个引爆事件（OpenAI Deployment Company、Google 招数百 FDE）的完整脉络
+- [../08-career/interview-prep.md](../08-career/interview-prep.md)——求职向视频提到的面试内容，在那里有系统整理
 - [../09-now/README.md](../09-now/README.md)——2026 年 9 月之后的新节目在那里更新
 
 ## 来源

@@ -5,7 +5,7 @@ updated: 2026-09-06
 
 # 学术与理论基础
 
-> 给想把 FDE（Forward Deployed Engineer，前向部署工程师）这件事做扎实的人：当你要向客户、老板或自己解释「为什么这样交付有效」时，这一页给你可查证的学术依据。每条文献都标了作者、年份、发表处、可点开的链接、一句话核心发现，以及对 FDE 工作的具体启示。
+> 给想把 FDE（Forward Deployed Engineer，前线部署工程师）这件事做扎实的人：当你要向客户、老板或自己解释「为什么这样交付有效」时，这一页给你可查证的学术依据。每条文献都标了作者、年份、发表处、可点开的链接、一句话核心发现，以及对 FDE 工作的具体启示。
 
 FDE 是一个实践先行的岗位，几乎所有流行说法都来自公司博客和从业者经验，学术界并没有「FDE 研究」这个领域。但 FDE 每天做的事——判断哪些任务该交给 AI、把隐性的业务知识变成机器能用的 Context、设计 Eval、推动一个组织改掉旧流程、算清这笔账——每一件都有几十年的成熟研究可查。这一页做的是把这些散在不同学科的证据接到 FDE 的工作流上。
 
@@ -95,7 +95,7 @@ FDE 的价值主张——「模型能力不是瓶颈，落地方式才是」—�
 
 METR 在 2025 年 8 月启动了更大规模的续作，但在 2026 年 2 月公开承认数据不可用：越来越多开发者拒绝参加「不许用 AI」的对照组，30%–50% 的参与者会跳过某些任务因为不愿意不用 AI 做，选择效应把估计值系统性压低。METR 表示据与参与者的交流判断，2026 年初的加速效果很可能已经高于 2025 年初，但自己的数据只能作为「非常弱的证据」，并转向按开发者随机化、更短实验和观测数据。
 
-对 FDE 的启示：这一对研究是本页最重要的方法论教材，有三层价值。一是「主观感受与客观测量可以反向」——这直接说明了为什么 FDE 必须建立 Eval 和基线测量，不能靠客户满意度问卷验收（见 [../04-methodology/README.md](../04-methodology/README.md)）。二是这个 19% 常被断章取义为「AI 让程序员变慢」，实际口径极窄（资深维护者、熟悉的大型代码库、2025 年初的工具）。三是 METR 主动撤回自己续作结论的做法，本身就是一份关于「怎么诚实地报告交付效果」的示范。
+对 FDE 的启示：这一对研究是本页最重要的方法论教材，有三层价值。一是「主观感受与客观测量可以反向」——这直接说明了为什么 FDE 必须建立 Eval 和基线测量，不能靠客户满意度问卷验收（见 [../04-methodology/evaluation.md](../04-methodology/evaluation.md)）。二是这个 19% 常被断章取义为「AI 让程序员变慢」，实际口径极窄（资深维护者、熟悉的大型代码库、2025 年初的工具）。三是 METR 主动撤回自己续作结论的做法，本身就是一份关于「怎么诚实地报告交付效果」的示范。
 
 **Kim, H., Kim, D., & Koning, R. (2026). Mapping AI into Production: A Field Experiment on Firm Performance.** [SSRN 6513481](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6513481)，[HBS Working Paper 68814](https://www.hbs.edu/faculty/Pages/item.aspx?num=68814)。证据等级 A（现场实验）。
 
@@ -113,7 +113,7 @@ METR 在 2025 年 8 月启动了更大规模的续作，但在 2026 年 2 月公
 
 用 ADP 的高频个体薪资数据，把数百万工人记录连到职业 AI 暴露度指标上。截至 2026 年 8 月版本：22–25 岁年轻工人在高 AI 暴露职业中的就业，比「跟上低暴露同龄人步伐」的反事实低 19%；有经验的工人没有相应缺口；机制主要是减少招聘而非增加解雇；没有证据显示全经济范围的大规模替代。
 
-对 FDE 的启示：与 [../08-career/README.md](../08-career/README.md) 直接相关——入门级岗位在收缩，而 FDE 这类需要同时具备领域理解和工程能力的岗位在扩张，这是转行者做判断时应该看的一手数据，而不是自媒体转述。
+对 FDE 的启示：与 [../08-career/job-market-and-jds.md](../08-career/job-market-and-jds.md) 直接相关——入门级岗位在收缩，而 FDE 这类需要同时具备领域理解和工程能力的岗位在扩张，这是转行者做判断时应该看的一手数据，而不是自媒体转述。
 
 **Chatterji, A., Cunningham, T., Deming, D. J., Hitzig, Z., Ong, C., Shan, C. Y., & Wadman, K. (2025). How People Use ChatGPT.** [NBER Working Paper 34255](https://www.nber.org/papers/w34255)。证据等级 B（企业内部数据，第三方无法复现）。
 
@@ -145,7 +145,7 @@ UTAUT 整合了八个既有模型，归纳出四个决定性构念：绩效期�
 
 在 Rogers 的采纳曲线上，早期采纳者与早期大众之间存在一道「鸿沟」，两类人买东西的理由完全不同：前者要变革优势，后者要参考案例和完整方案。跨越的方法是选一个足够窄的滩头阵地做到彻底可靠。
 
-对 FDE 的启示：这本书解释了企业内部推广的典型死法——第一个部门试点成功，推第二个部门时发现对方要的是「已经有人用过并且不出事」的证据。所以 FDE 的第一个项目不只是交付，还是在生产可复用的参考案例。参见 [../05-practice/README.md](../05-practice/README.md)。
+对 FDE 的启示：这本书解释了企业内部推广的典型死法——第一个部门试点成功，推第二个部门时发现对方要的是「已经有人用过并且不出事」的证据。所以 FDE 的第一个项目不只是交付，还是在生产可复用的参考案例。参见 [../05-practice/demo-to-production.md](../05-practice/demo-to-production.md)。
 
 **Argyris, C. (1991). Teaching Smart People How to Learn.** *Harvard Business Review*, 1991 年 5–6 月号。[HBR 页面](https://hbr.org/1991/05/teaching-smart-people-how-to-learn)，[ERIC EJ428042](https://eric.ed.gov/?id=EJ428042)。相关的双环学习概念另见 Argyris 于 1977 年在 HBR 发表的《Double Loop Learning in Organizations》【期号待核实】。证据等级 C。
 
@@ -167,7 +167,7 @@ Schein 区分三种帮助模式：专家模式（客户知道问题，买答案�
 
 核心是「缔约」（contracting）：在动手之前把双方的期待、各自要投入什么、成功标准是什么、什么情况下叫停，明确谈清楚并留下书面记录。Block 的观点是绝大多数咨询失败在缔约阶段就已经注定，而不是在执行阶段。
 
-对 FDE 的启示：这是 FDE 最容易跳过也最贵的一步。AI 项目的缔约还多了几件传统项目没有的事——数据可用性由谁负责、模型不确定输出的验收标准怎么定、Eval 集由谁来标、上线后谁维护。缔约模板见 [../06-toolbox/README.md](../06-toolbox/README.md)。
+对 FDE 的启示：这是 FDE 最容易跳过也最贵的一步。AI 项目的缔约还多了几件传统项目没有的事——数据可用性由谁负责、模型不确定输出的验收标准怎么定、Eval 集由谁来标、上线后谁维护。缔约模板见 [../06-toolbox/templates.md](../06-toolbox/templates.md)。
 
 **Kotter, J. P. (1995). Leading Change: Why Transformation Efforts Fail.** *Harvard Business Review*。[HBR 页面](https://hbr.org/1995/05/leading-change-why-transformation-efforts-fail-2)。文献引用中该文常被标为 1995 年 3–4 月号第 59–67 页，而 HBR 官网的 URL 归档在 1995 年 5 月，引用时注意这一差异。证据等级 C（基于 100 多家公司十年观察，非受控研究）。
 
@@ -185,7 +185,7 @@ Tavistock 学派研究英国煤矿引入长壁采煤法的后果：技术上更�
 
 技术的结构不是内嵌在软件里、等着被「采纳」的固定物，而是人在日常实践中反复使用时「演绎」（enact）出来的。同一套系统在两个部门会长成两种不同的东西。
 
-对 FDE 的启示：这给了「同样的产品，在 A 客户成功在 B 客户失败」一个理论解释，也说明为什么 FDE 的交付物不能只是软件——真正决定结果的是使用实践，而实践是在现场共同长出来的。这也是「产品化能不能取代 FDE」这场争论的理论焦点，相关立场见 [../01-lineage/README.md](../01-lineage/README.md)。
+对 FDE 的启示：这给了「同样的产品，在 A 客户成功在 B 客户失败」一个理论解释，也说明为什么 FDE 的交付物不能只是软件——真正决定结果的是使用实践，而实践是在现场共同长出来的。这也是「产品化能不能取代 FDE」这场争论的理论焦点，相关立场见 [../01-lineage/debates-and-critiques.md](../01-lineage/debates-and-critiques.md)。
 
 ## 四、知识管理与隐性知识
 
@@ -207,7 +207,7 @@ SECI 模型：知识在四种转化中螺旋上升——社会化（隐性到隐
 
 学习发生在实践共同体中。Wenger 特别指出，真实工作中充满了默会的临场发挥、情境化知识和社会关系，流程手册上的工作和实际的工作之间存在重要的落差。
 
-对 FDE 的启示：「手册上的流程」与「实际怎么干」的落差，就是 AI 项目最常踩的坑——按 SOP 文档建的 Context，上线后发现现实里 40% 的情况走的是文档里没有的例外路径。这也给了「企业内部长出 FDE」路线一个理论支撑：内部人本来就在实践共同体里面，不需要从零建立情境知识。相关路线对比见 [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md)。
+对 FDE 的启示：「手册上的流程」与「实际怎么干」的落差，就是 AI 项目最常踩的坑——按 SOP 文档建的 Context，上线后发现现实里 40% 的情况走的是文档里没有的例外路径。这也给了「企业内部长出 FDE」路线一个理论支撑：内部人本来就在实践共同体里面，不需要从零建立情境知识。相关路线对比见 [../04-methodology/frameworks-compared.md](../04-methodology/frameworks-compared.md)。
 
 ## 五、LLM 与 agent 的评估
 
@@ -281,7 +281,7 @@ orchestrator-worker 架构的工程实录：主 agent 分析查询、制定策�
 
 主张用「context engineering」取代「prompt engineering」，把它定义为「用恰好合适的信息填充上下文窗口，以支撑下一步」这门精细的艺术与科学。相关的「Software 3.0」框架把上下文窗口类比为 RAM、模型权重类比为 CPU。
 
-对 FDE 的启示（本节合并）：这四份材料合起来是目前 Context 工程最好的公开教材，也构成 FDE 的核心技术栈。三条最实用的原则——先用最简单的工作流，别一上来就上 agent；把上下文当稀缺资源经营，而不是往里塞更多；多 agent 的收益要用内部 Eval 证明，因为 token 成本会成倍上升。同时要清醒：这些都是厂商发布的自家实践，效应数字（如 90.2%）来自内部评测，无法独立复现。具体工具与实现见 [../06-toolbox/README.md](../06-toolbox/README.md)。
+对 FDE 的启示（本节合并）：这四份材料合起来是目前 Context 工程最好的公开教材，也构成 FDE 的核心技术栈。三条最实用的原则——先用最简单的工作流，别一上来就上 agent；把上下文当稀缺资源经营，而不是往里塞更多；多 agent 的收益要用内部 Eval 证明，因为 token 成本会成倍上升。同时要清醒：这些都是厂商发布的自家实践，效应数字（如 90.2%）来自内部评测，无法独立复现。具体工具与实现见 [../06-toolbox/agent-dev-stack.md](../06-toolbox/agent-dev-stack.md)，方法论落地见 [../04-methodology/context-engineering.md](../04-methodology/context-engineering.md)。
 
 **Lewis, P., Perez, E., Piktus, A., 等 (2020). Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.** arXiv [2005.11401](https://arxiv.org/abs/2005.11401)，NeurIPS 2020。证据等级 A（原始方法论文）。
 
@@ -301,7 +301,7 @@ FDE 的交付是一轮轮迭代，每轮都要有结构化的学习。这套方�
 
 A3 报告（一张 A3 纸上完成背景、现状、目标、根因分析、对策、计划、跟进）不是模板，而是 PDCA 管理哲学的载体。PDCA 循环本身源自 Shewhart 并由 Deming 战后带入日本企业。
 
-对 FDE 的启示：A3 是把「这次交付到底解决了什么问题」压到一页纸的强制约束，特别适合作为 FDE 每个 sprint 与客户对齐的界面。它逼你先写清「现状」和「目标」的量化差距，再谈方案——这正好挡住 AI 项目最常见的病：方案先行，问题模糊。模板见 [../06-toolbox/README.md](../06-toolbox/README.md)。
+对 FDE 的启示：A3 是把「这次交付到底解决了什么问题」压到一页纸的强制约束，特别适合作为 FDE 每个 sprint 与客户对齐的界面。它逼你先写清「现状」和「目标」的量化差距，再谈方案——这正好挡住 AI 项目最常见的病：方案先行，问题模糊。模板见 [../06-toolbox/templates.md](../06-toolbox/templates.md)。
 
 **U.S. Department of the Army (1993). TC 25-20: A Leader's Guide to After-Action Reviews.** [公开 PDF](https://nick.groenen.me/attachments/public/gitignored/TC%2025-20%20A%20Leader's%20Guide%20to%20After-Action%20Reviews.pdf)。以及 **U.S. Army Research Institute, Current Practice and Theoretical Foundations of the After Action Review**，[DTIC ADA544543](https://apps.dtic.mil/sti/pdfs/ADA544543.pdf)。证据等级 C/D（军方条令 + 研究综述）。
 
@@ -389,9 +389,9 @@ AAR 的四问结构：预期发生什么、实际发生了什么、为什么有�
 
 - [industry-reports.md](industry-reports.md) —— 机构与行业报告，本页学术证据的现实对照面。
 - [../00-start/glossary.md](../00-start/glossary.md) —— FDE、MVD、Eval、Context、Ontology 等术语定义。
-- [../04-methodology/README.md](../04-methodology/README.md) —— 把本页的理论落到交付生命周期的每一步。
-- [../05-practice/README.md](../05-practice/README.md) —— 最佳实践与失败模式，本页很多理论在这里有对应的现场版本。
-- [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md) —— 岗位定义与各公司变体。
+- [../04-methodology/delivery-lifecycle.md](../04-methodology/delivery-lifecycle.md) —— 把本页的理论落到交付生命周期的每一步。
+- [../05-practice/anti-patterns.md](../05-practice/anti-patterns.md) —— 失败模式清单，本页很多理论在这里有对应的现场版本。
+- [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md) —— 岗位定义与边界；各公司变体见 [../03-role/role-variants.md](../03-role/role-variants.md)。
 - [Erik Brynjolfsson 研究页](https://www.brynjolfsson.com/research) —— 企业 AI 生产力这条线最集中的入口，作者本人维护。
 - [Stanford Digital Economy Lab](https://digitaleconomy.stanford.edu/) —— Canaries 系列与配套 dashboard 的发布方，数据持续更新。
 - [METR 研究页](https://metr.org/research/) —— 目前唯一持续做 AI 生产力严格 RCT 并公开方法学反思的机构。
@@ -451,5 +451,3 @@ AAR 的四问结构：预期发生什么、实际发生了什么、为什么有�
 47. Beyer, H., & Holtzblatt, K. *Contextual Design: Defining Customer-Centered Systems.* Morgan Kaufmann, 1998（第二版 Elsevier, 2014）.
 48. Lawrence, N. D. "Data Readiness Levels." arXiv:1705.02245, 2017-05-05. https://arxiv.org/abs/1705.02245
 49. Ries, E. *The Lean Startup.* Crown Business, 2011 ；Blank, S. "Why the Lean Start-Up Changes Everything." *Harvard Business Review*, 2013-05. https://hbr.org/2013/05/why-the-lean-start-up-changes-everything
-</content>
-</invoke>

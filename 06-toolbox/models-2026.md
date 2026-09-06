@@ -206,6 +206,8 @@ FDE 现场真正决定成败的，是**上下文里塞了什么**，不是模型
 - [eval-tools.md](eval-tools.md) — 换模型必须重跑同一套 eval，工具在这里
 - [data-and-platforms.md](data-and-platforms.md) — 私有化部署与国内云平台的选项
 - [../04-methodology/context-engineering.md](../04-methodology/context-engineering.md) — 比选模型更重要的：往上下文里放什么
+- [../05-practice/security-procurement-legal.md](../05-practice/security-procurement-legal.md) — 备案义务、数据出境门槛：决定这张表里哪几行你根本不能选
+- [../05-practice/china-specifics.md](../05-practice/china-specifics.md#六国产模型选择) — 国产模型的六条选型判据与备案硬门槛
 - Anthropic 模型概览 <https://platform.claude.com/docs/en/about-claude/models/overview> — 每个型号的能力、上下文、弃用时间表，官方唯一权威口径
 - Anthropic 模型弃用页 <https://platform.claude.com/docs/en/about-claude/model-deprecations> — 做长期交付一定要订阅这一页
 

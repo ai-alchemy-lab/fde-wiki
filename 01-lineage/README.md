@@ -20,6 +20,7 @@ flowchart TD
     L --> L1["OpenAI：2024 年 2 人起步<br/>→ 2026-05 Deployment Company"]
     L --> L2["Anthropic：Applied AI<br/>→ 2026-07 Ode with Anthropic"]
     L --> L3["AWS 2026-06 · Microsoft Frontier 2026-07"]
+    L --> L4["Databricks 2026-06 把专业服务整体并入 FDE<br/>Salesforce 2026-03 公开 1000 人计划"]
 
     P0 --> S["创业公司层（2023–2026）<br/>Sierra（agent engineer）· Harvey<br/>Decagon · Glean · Cohere · Mistral"]
     P2 --> D["交付即生意<br/>Distyl · Tribe · Plank · AE Studio<br/>被收编：Fractional · Tomoro · Casper"]
@@ -48,6 +49,7 @@ flowchart TD
 | [china-lineage.md](china-lineage.md) | 这件事在中国是怎么发生的？政策、认证、商业主体、岗位市场分别到了什么程度？中国路径与海外差在哪四点？ | 在中国找工作或推 AI 落地的人 |
 | [debates-and-critiques.md](debates-and-critiques.md) | 「不就是外包吗」怎么回答？吴恩达为什么反对？怎么判断一个 FDE 岗位是不是真的？ | 正在犹豫要不要转、要不要建团队的人 |
 | [timeline.md](timeline.md) | 2003 到 2026 每件事发生在什么时候、谁先谁后 | 需要快速查证的人 |
+| [what-would-falsify-this.md](what-would-falsify-this.md) | 要看到什么信号，才算「FDE 是产业」或「FDE 是换皮咨询」哪一方输了？去哪里看、多久看一次 | 想长期跟踪这场争议而不是只读一遍的人 |
 
 ## 五条读完这一章应该记住的结论
 

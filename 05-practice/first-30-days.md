@@ -22,6 +22,8 @@ updated: 2026-09-06
 
 下面的时间轴对两种身份都适用，差别标在每一段里。
 
+**这条时间轴和 [04 交付生命周期](../04-methodology/delivery-lifecycle.md) 是什么关系。** 04 那一页给的是各阶段**单独计的典型耗时区间**（P1 发现 5–10 天、P2 Context 7–14 天、P3 Eval 3–5 天、P4 造 1–4 周、P5 上线 1–4 周、P6 算账 5–10 天），把区间首尾相加会超过 30 天。**本页是把这条流水线压到「一个场景、一支小队」的最短版本**：P0 挪到进场前两周做完，P1 与 P2 在第 1–2 周并行（跟班同时就是在建 Context），P3 只做到「及格线与业务方对齐」这一步（第 2 周的判断点），P4 到 P6 各一周。**如果你的场景压不进这个节奏，按 04 的区间排期，别砍 P2 和 P3**——04 明确写了 P2 是最不该压缩的一站、P3 必须在 P4 开工前定稿。
+
 ```mermaid
 flowchart LR
     W0["<b>第 -2 至 -1 周｜进场前</b><br/>三样东西到位<br/>数据切片启动审批<br/>尸体考古<br/>内部功课"]
@@ -210,7 +212,7 @@ Palantir 官方对 AIP Bootcamp 的口径是：1 到 5 天从 0 做出一个可�
 
 1. **基线先于结果**。基线数据必须在第 1 周就取好，上线后再回头找基线，永远说不清。
 2. **扣掉不是你带来的部分**。同期业务量变化、季节性、并行的其他改进，都要显式扣除，并写清扣除方法。
-3. **口径清楚的 51%，胜过口径不清的 86%。**（这句话出自范冰《前置部署工程师》一书的附录，值得原样引用。）
+3. **口径清楚的 51%，胜过口径不清的 86%。**（这句话出自范冰（XDash）《前线部署工程师》一书的附录，值得原样引用。本库统一用「前线部署工程师」这个译名，见 [../00-start/glossary.md](../00-start/glossary.md)。）
 
 结项只有三个选项：**扩大 / 调整 / 停止**。「停止」是允许的结论，而且必须在第 0 周的授权书里就写明不计负面绩效，否则没有人敢用它。（算账方法见 [../04-methodology/value-accounting.md](../04-methodology/value-accounting.md)。）
 
@@ -274,5 +276,5 @@ Palantir 官方对 AIP Bootcamp 的口径是：1 到 5 天从 0 做出一个可�
 9. Kerry Rodden、Hilary Hutchinson、Xin Fu，《Measuring the User Experience on a Large Scale: User-Centered Metrics for Web Applications》，CHI 2010（HEART 框架与 GSM 流程）。<https://kerryrodden.com/heart/>
 10. Neil D. Lawrence，《Data Readiness Levels》，arXiv:1705.02245，2017。<https://arxiv.org/abs/1705.02245>
 11. 任鑫（Mars），《中国 FDE 手册》（[fde-arsenal](https://github.com/ai-alchemy-lab/fde-arsenal)），02-方法论「培养旅程」02 / 04 / 07 站与 03-模板库「客户准备协议」「采纳设计检查表」「交付病历」。第一人称手册，主张企业内部培养，本页取其清单结构与判断点。公开发布地址【待核实】。
-12. 范冰（XDash），《前置部署工程师：人工智能时代的客户价值交付秘籍》，开源书，GitHub。作者本人公开说明该书由 AI 做深度调研与撰写，引用其观点时应注明。
+12. 范冰（XDash），《前线部署工程师：人工智能时代的客户价值交付秘籍》（FDE4.AI），开源书，<https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer>。作者本人公开说明该书由 AI 做深度调研与撰写，引用其观点时应注明。
 13. 「AWS FDE 进驻理光 45 天周期、前 10 天最小验证」一节来自中文行业公众号转述，**未见 AWS 官方页逐字确认**，按【转述】使用。

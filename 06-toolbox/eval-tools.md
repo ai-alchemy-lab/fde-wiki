@@ -7,7 +7,7 @@ updated: 2026-09-06
 
 > 给要向客户证明「这套 AI 到底行不行」的 FDE。这一页把截至 2026 年 9 月还在维护的主流 Eval（评估）与 observability（可观测）工具摆在一起对比，并给出一条用免费工具就能跑起来的最小可行流程。
 
-**时效声明**：本页所有 star 数、价格、许可证、维护状态均为 **2026-09-06 核实**。这个品类换手率极高（本页记录到的 2026 年内变动就有三起：Langfuse 被 ClickHouse 收购、Ragas 换了仓库主体、OpenAI 平台版 Evals 宣布下线），引用前请点开链接复核。
+**时效声明**：本页所有 star 数、价格、许可证、维护状态均为 **2026-09-06 核实**，同章其他页的时效口径见 [README](README.md)。这个品类换手率极高（本页记录到的 2026 年内变动就有三起：Langfuse 被 ClickHouse 收购、Ragas 换了仓库主体、OpenAI 平台版 Evals 宣布下线；另有 2025 年 9 月 Humanloop 平台下线），引用前请点开链接复核。
 
 ## 一、先分清三件事：Eval、Trace、Guardrail
 
@@ -52,7 +52,7 @@ flowchart LR
 18,120 star，Apache 2.0，最近提交 2026-09-03。特点是「pytest 风格」：把 eval 写成单元测试，`assert_test()` 直接接进 CI。内置 G-Eval、忠实度、答案相关性、幻觉等一批现成 metric。背后的 Confident AI 云平台是商业化部分，免费档 2 席位 / 1 项目 / 每周 5 次测试运行，Starter $200/月，Team $2,000/月。
 
 **Ragas** — [docs.ragas.io](https://docs.ragas.io/)｜仓库已迁至 [github.com/vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas)
-15,629 star，Apache 2.0。**注意维护状态**：截至 2026-09-06，最近一次提交是 2026-02-24，已停滞约七个月；原 `explodinggradients/ragas` 路径现在 302 跳转到 `vibrantlabsai/ragas`。Ragas 提供的是 RAG 专用指标体系（context precision / recall、faithfulness、answer relevancy），概念仍然是这个领域的通用词汇，但**把它当成长期依赖前要评估维护风险**。
+15,629 star，Apache 2.0。**注意维护状态**：截至 2026-09-06，最近一次提交是 2026-02-24，已停滞约六个半月；原 `explodinggradients/ragas` 路径现在 302 跳转到 `vibrantlabsai/ragas`。Ragas 提供的是 RAG 专用指标体系（context precision / recall、faithfulness、answer relevancy），概念仍然是这个领域的通用词汇，但**把它当成长期依赖前要评估维护风险**。
 
 **OpenAI Evals** — [github.com/openai/evals](https://github.com/openai/evals)
 19,390 star，最近提交 2026-04-14，已趋于停滞。更重要的是平台侧：OpenAI 官方文档明确写着，平台内置的 Evals 产品将于 **2026 年 10 月 31 日转为只读，2026 年 11 月 30 日正式下线**，建议改用新的 Datasets 产品（[developers.openai.com/api/docs/guides/evals](https://developers.openai.com/api/docs/guides/evals)）。**如果你手上有基于 OpenAI Evals 的交付资产，2026 年内必须迁移。**
@@ -96,7 +96,7 @@ Apache 2.0，最近提交 2026-09-04。Weights & Biases 于 2025 年 3 月被 Co
 | Promptfoo | 离线 Eval + 红队 | MIT，完全可离线 | 全功能社区版 | Enterprise 定制 | 活跃（当日提交） |
 | Inspect | 离线 Eval | MIT，完全可离线 | 全部 | 无商业版 | 活跃 |
 | DeepEval | 离线 Eval（pytest 风） | Apache 2.0，可离线 | 框架全免费 | 云版 $200/月 | 活跃 |
-| Ragas | RAG 指标库 | Apache 2.0 | 全部 | 无 | ⚠️ 停滞约 7 个月 |
+| Ragas | RAG 指标库 | Apache 2.0 | 全部 | 无 | ⚠️ 停滞约 6.5 个月 |
 | OpenAI Evals | 离线 Eval | 仓库停滞 | — | — | ⚠️ 平台版 2026-11-30 下线 |
 | Braintrust | Eval + 观测平台 | 否（SDK 开源） | Starter $0 | Pro $249/月 | 活跃，2026-02 完成 B 轮 |
 | LangSmith | 观测 + Eval | 否（自托管仅 Enterprise） | Developer $0 | Plus $39/座/月 | 活跃 |
@@ -175,6 +175,8 @@ LLM-as-judge 不是免费午餐。抽 **30 条**同时让人和 judge 打分，�
 - [agent-dev-stack.md](agent-dev-stack.md) — 被评估的东西是怎么造出来的
 - [models-2026.md](models-2026.md) — 换模型前先看这里的能力与价格口径
 - [templates.md](templates.md) — Eval 设计卡模板与其权威出处
+- [../05-practice/demo-to-production.md](../05-practice/demo-to-production.md) — 上线之后：监控四层里的「质量」与「使用」两层怎么和这里的工具接起来
+- [../05-practice/security-procurement-legal.md](../05-practice/security-procurement-legal.md) — 客户不许数据出网时，为什么只剩可离线的那几个选项
 - Hamel Husain,《Your AI Product Needs Evals》 <https://hamel.dev/blog/posts/evals/> — 这个领域被引用最多的一篇实践文，提出「三层评估」框架，讲清了为什么大部分 AI 产品死在没有评估上
 - Anthropic,《Building Effective Agents》 <https://www.anthropic.com/engineering/building-effective-agents> — 官方 agent 设计文，其中关于「清晰可衡量的成功标准」和 agent-computer interface 的部分与 Eval 直接相关
 

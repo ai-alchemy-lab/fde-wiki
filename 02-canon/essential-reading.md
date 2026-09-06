@@ -5,7 +5,7 @@ updated: 2026-09-06
 
 # 必读原典（注解书单）
 
-> 给想系统读一遍 FDE 领域一手材料的人。收录 31 篇单篇材料，按「一手源头 → 定义与边界 → 商业论述 → 数据与市场 → 媒体定性 → 2026 新论述 → 中文材料」排列。每篇给作者、日期、链接、核心论点、适合谁读、评级。成书见 [books.md](books.md)，播客与视频见 [podcasts-videos.md](podcasts-videos.md)。
+> 给想系统读一遍 FDE 领域一手材料的人。收录 34 篇单篇材料，按「一手源头 → 定义与边界 → 商业论述 → 数据与市场 → 媒体定性 → 2026 新论述 → 中文材料」排列。每篇给作者、日期、链接、核心论点、适合谁读、评级。成书见 [books.md](books.md)，播客与视频见 [podcasts-videos.md](podcasts-videos.md)。
 
 ## 怎么用这一页
 
@@ -224,7 +224,7 @@ updated: 2026-09-06
 
 ## 四、数据、薪酬与市场
 
-这一组是数字的源头。中文圈流传的 FDE 数字基本都来自这四份，回原文核口径是最省事的防坑动作。
+这一组是数字的源头。中文圈流传的 FDE 数字基本都来自这五份，回原文核口径是最省事的防坑动作。
 
 ### 19. Henley Wing Chiu《What I learned analyzing 1K forward deployed engineer jobs》★
 
@@ -234,7 +234,7 @@ updated: 2026-09-06
 
 **核心论点**：招聘数据这一路的源头，几乎所有后续 FDE 文章的数字都间接来自这里。要点包括：岗位基本薪资中位数约 173,816 美元；约 70% 的岗位提供股权；0% 的岗位带销售配额（这条最重要——它是「FDE 不是售前」的硬证据）。
 
-**适合谁读**：求职者、要写 JD 的人。读的时候注意样本全是英文岗位，不能直接推到中国市场；中国岗位普查见 [../08-career/README.md](../08-career/README.md)。
+**适合谁读**：求职者、要写 JD 的人。读的时候注意样本全是英文岗位，不能直接推到中国市场；中国岗位普查见 [../08-career/job-market-and-jds.md](../08-career/job-market-and-jds.md)。
 
 ### 20. Perspective AI《State of Forward Deployed Engineering 2026: Survey of 1,500 FDEs》★
 
@@ -246,7 +246,7 @@ updated: 2026-09-06
 
 **注意**：这是商业机构的自选样本调研，不是随机抽样，薪酬部分含股权估值假设。引用时要带口径。
 
-**适合谁读**：所有人。能力模型见 [../03-role/README.md](../03-role/README.md)。
+**适合谁读**：所有人。能力模型见 [../03-role/competency-model.md](../03-role/competency-model.md)。
 
 ### 21. Perspective AI《The 2026 Forward Deployed Engineering Compensation Report: What 1,200 FDEs Earn》☆
 
@@ -255,15 +255,15 @@ updated: 2026-09-06
 
 **核心论点**：薪酬这条流量线的主源。两个被反复搬运的判断：前沿实验室在同级别上付的总包是 Palantir 经典 FDSE 岗位的 2.0–3.5 倍，差距几乎全在股权；股权占总包的比例在市场顶端已从 2024 年的 35%–45% 升到 55%–70%。
 
-**适合谁读**：求职者。**不要直接把美元数字搬到中文语境**——中国的 FDE 变现路径与美国不同，见 [../08-career/README.md](../08-career/README.md)。
+**适合谁读**：求职者。**不要直接把美元数字搬到中文语境**——中国的 FDE 变现路径与美国不同，见 [../03-role/compensation-and-market.md](../03-role/compensation-and-market.md)。
 
-### 22. MIT NANDA《The State of AI in Business 2025》（「95% 试点失败」报告）★
+### 22. MIT NANDA《The GenAI Divide: State of AI in Business 2025》（「95% 试点失败」报告）★
 
-- **作者**：MIT NANDA 项目团队
-- **日期**：2025 年 8 月
+- **作者**：MIT Project NANDA（Aditya Challapally、Chris Pease、Ramesh Raskar、Pradyumna Chari）
+- **日期**：2025 年 7 月发布，2025 年 8 月经 Fortune 报道后大范围传播
 - **链接**：报告 PDF https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf ｜[HN 讨论](https://news.ycombinator.com/item?id=44941118)（230 分 / 167 评论）
 
-**核心论点**：企业约 95% 的生成式 AI 试点没有带来可衡量的损益影响。这不是 FDE 内容，但它是全部 FDE 内容的需求方——先有「95% 死了」，才有「所以你需要 FDE」。这个数字被引用的次数远多于被阅读的次数，请务必回原文看它的样本和「失败」的定义。方法学讨论见 [academic-research.md](academic-research.md)。
+**核心论点**：企业约 95% 的生成式 AI 试点没有带来可衡量的损益影响。这不是 FDE 内容，但它是全部 FDE 内容的需求方——先有「95% 死了」，才有「所以你需要 FDE」。这个数字被引用的次数远多于被阅读的次数，请务必回原文看它的样本和「失败」的定义（报告自己的定义是「用户或高管认为产生了明显且持续的生产力或损益影响」，判据是主观陈述而非财务数据）。逐条口径、方法与争议见 [industry-reports.md](industry-reports.md) 第一节。
 
 **适合谁读**：所有要写论证材料的人。**引用纪律**：不要拿它直接说中国的事，样本是美国企业。
 
@@ -295,7 +295,7 @@ updated: 2026-09-06
 ### 25. The New Stack《Why OpenAI and Anthropic are hiring forward deployed engineer teams》★
 
 - **作者**：Oluwadamilola Oshungboye
-- **日期**：2025 年
+- **日期**：2026-05-28
 - **链接**：https://thenewstack.io/forward-deployed-engineers-ai/
 
 **核心论点**：把「Palantir 模式」和「前沿实验室为什么要抄」这条线接上的科普 deepdive。前沿实验室发现模型能力和企业可用之间隔着数据、流程、合规与组织政治，而这段距离卖 API 是跨不过去的。
@@ -306,7 +306,7 @@ updated: 2026-09-06
 
 ### 26. The New Stack《Forward deployed engineer is AI's hottest job as OpenAI and Google race to hire. Here's how to become one.》☆
 
-- **作者**：Jennifer Riggins
+- **作者**：Matthew Burns【署名待核实，Wikipedia 引用为 Burns】
 - **日期**：2026 年【具体日期待核实】
 - **链接**：https://thenewstack.io/forward-deployed-engineer-fde-openai-google/
 
@@ -333,13 +333,13 @@ updated: 2026-09-06
 
 **注意**：正文在付费墙后，本库未取到全文，标题与时间点由搜索结果与 Hacker News 投稿双向印证。**证据强度：弱。**
 
-**适合谁读**：正在考虑转行、只看到光鲜面的人。反面材料见 [../05-practice/README.md](../05-practice/README.md) 的失败模式一节。
+**适合谁读**：正在考虑转行、只看到光鲜面的人。反面材料见 [../05-practice/anti-patterns.md](../05-practice/anti-patterns.md)。
 
 ---
 
 ## 六、2026 年新论述：AI 会不会把 FDE 吃掉
 
-2026 年这个领域最大的新问题是：编码 agent 越强，FDE 是不是就越不需要？两方论述都收。
+2026 年这个领域最大的新问题是：编码 agent 越强，FDE 是不是就越不需要？下面两篇都站在「不会」这一侧，一篇从用工需求反驳，一篇把它升维成劳动分工转移。截至 2026 年 9 月，本库未找到同等质量的正面唱衰长文，这是本节的缺口；相邻的怀疑论述见第 9、12 条与 [../01-lineage/debates-and-critiques.md](../01-lineage/debates-and-critiques.md)。
 
 ### 29. Aman Gour《Every Forward Deployed Engineer Just Got Promoted》☆
 
@@ -377,7 +377,9 @@ updated: 2026-09-06
 
 **适合谁读**：所有中文读者。这是「一个周末」读法里的中文全景那一份。
 
-**读法建议**：先读第一章和第八章（论述 + 案例），中间六章按你当前卡在哪一站选读。与本库 [04-methodology](../04-methodology/README.md) 的生命周期分站对照着看，能看出两套框架在「Eval 由谁定」这一站的分歧。
+**重复收录说明**：这份材料是手册形式，按本章「分界线是形式」的约定，逐章拆解与读法放在 [books.md](books.md#六中文语境本地适配)，本条只保留单篇视角的索引，不要把两处当成两份材料。
+
+**读法建议**：先读第一章和第八章（论述 + 案例），中间六章按你当前卡在哪一站选读。与本库 [交付生命周期](../04-methodology/delivery-lifecycle.md) 的分站对照着看，能看出两套框架在「Eval 由谁定」这一站（见 [evaluation.md](../04-methodology/evaluation.md)）的分歧。
 
 ### 32. 海外原典的中文深度导读（[fde-arsenal / 01-原典](https://github.com/ai-alchemy-lab/fde-arsenal/tree/main/01-原典)）☆
 
@@ -390,6 +392,8 @@ updated: 2026-09-06
 **核心价值**：如果你英文阅读慢，这九篇能把上面几篇最长的一手材料的信息密度先过一遍。导读不能替代原文，尤其是要引用具体数字或原话时。
 
 **适合谁读**：英文阅读吃力、时间紧的读者。
+
+**重复收录说明**：同一仓库里的书稿部分（十二章加五个附录）作为成书条目收在 [books.md](books.md#六中文语境本地适配)，本条只收其中的九篇原典导读。
 
 ### 33. 史凯（凯哥）Lean-FDE 体系 ○
 
@@ -422,7 +426,7 @@ updated: 2026-09-06
 - **OpenAI 招聘检索页**：https://openai.com/careers/search/ ——搜 "forward deployed" 可看到当期岗位。截至 2026 年 9 月初，FDE 相关岗位约 20 余个，包含 Healthcare、Legal 等垂直方向【岗位数随时间变动，请以你查询当日为准】。
 - **Anthropic 招聘页**：https://www.anthropic.com/careers ——Anthropic 把同一职能称为 **Applied AI**，岗位名包括 Forward Deployed Engineer (Applied AI)、Manager of Forward Deployed Engineering、Head of Applied AI Architects。命名差异本身是一条有用的事实：同一功能，两家公司选了不同的标签。
 
-岗位描述（JD）本身就是最好的能力模型材料——它列的是雇主实际在筛什么。JD 的逐条拆解见 [../08-career/README.md](../08-career/README.md)。
+岗位描述（JD）本身就是最好的能力模型材料——它列的是雇主实际在筛什么。JD 的逐条拆解见 [../08-career/job-market-and-jds.md](../08-career/job-market-and-jds.md)。
 
 ---
 
@@ -444,13 +448,13 @@ updated: 2026-09-06
 4. Bruno Pontes Soares Rocha, *Dev versus Delta: Demystifying Engineering Roles at Palantir*, Palantir, 2019-04-08, https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87
 5. Palantir, *Deploying Full Spectrum AI in Days: How AIP Bootcamps Work*, 2023-10-12, https://blog.palantir.com/deploying-full-spectrum-ai-in-days-how-aip-bootcamps-work-21829ec8d560
 6. Ted Mabrey, *Sorry, that isn't an FDE*, 2024-09-20, https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde
-7. Shyam Sankar, *The Primacy of Winning*, Pirate Wires, https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir
+7. Shyam Sankar, *The Primacy of Winning*, Pirate Wires, 【日期待核实】公开传播集中在 2024–2025 年, https://www.piratewires.com/p/primacy-of-winning-shyam-sankar-palantir
 8. Sarah Wang（转述 Shyam Sankar）, X 帖, 2026-08-11, https://x.com/sarahdingwang/status/2087314848627716472
 9. Gergely Orosz, *What are Forward Deployed Engineers, and why are they so in demand?*, The Pragmatic Engineer, 2025-08-12, https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers
 10. Barry McCardel, *Understanding Forward Deployed Engineering*, 2024-11 首发 / 2026-02-10 更新, https://www.barry.ooo/posts/fde-culture
 11. Natalie Meurer, *The Dirty Secret of Forward Deployed Engineering*, AI Engineer World's Fair 2026, 演讲 2026-06-30 / 录像 2026-07-28, https://www.youtube.com/watch?v=Byv311hdoHE
 12. Marty Cagan, *Forward Deployed Engineers*, SVPG, 2025-09-17, https://www.svpg.com/forward-deployed-engineers/
-13. Daniel Porras Reyes, *Why 95%+ of Startups Get the Forward Deployed Engineer Role Completely Wrong*, Flybridge, https://www.flybridge.com/ideas/the-bow/why-95-of-startups-get-the-forward-deployed-engineer-role-completely-wrong
+13. Daniel Porras Reyes, *Why 95%+ of Startups Get the Forward Deployed Engineer Role Completely Wrong*, Flybridge, 2026 年上半年【具体日期待核实】, https://www.flybridge.com/ideas/the-bow/why-95-of-startups-get-the-forward-deployed-engineer-role-completely-wrong
 14. Milos Mandic, *What FDEs Actually Do All Week*, FDE Hub, 2025-12-09, https://www.fdehub.org/p/what-fdes-actually-do-all-week
 15. Wikipedia, *Forward Deployed Engineer*, https://en.wikipedia.org/wiki/Forward_Deployed_Engineer
 16. Joe Schmidt, *Trading Margin for Moat*, a16z, 2025-06-04, https://a16z.com/services-led-growth/
@@ -460,11 +464,11 @@ updated: 2026-09-06
 20. Henley Wing Chiu, *What I learned analyzing 1K forward deployed engineer jobs*, Bloomberry, 2025-11-18（2026-01-25 更新）, https://bloomberry.com/blog/i-analyzed-1000-forward-deployed-engineer-jobs-what-i-learned/
 21. Perspective AI Team, *State of Forward Deployed Engineering 2026: Survey of 1,500 FDEs*, 2026-05-18, https://getperspective.ai/blog/state-of-forward-deployed-engineering-2026-survey-report-1500-fdes
 22. Perspective AI Team, *The 2026 Forward Deployed Engineering Compensation Report*, 2026-05-21, https://getperspective.ai/blog/2026-forward-deployed-engineering-compensation-report-1200-fdes
-23. MIT NANDA, *The State of AI in Business 2025*, 2025-08, https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf
+23. MIT Project NANDA (Challapally, A., Pease, C., Raskar, R., & Chari, P.), *The GenAI Divide: State of AI in Business 2025*, 2025-07, https://mlq.ai/media/quarterly_decks/v0.1_State_of_AI_in_Business_2025_Report.pdf
 24. Phil Fersht & Saurabh Gupta, *Stop treating FDE as optional*, HFS Research, 2026-03-09, https://www.hfsresearch.com/research/fde-optional-ai-flywheel-spin/
 25. Financial Times, *The new hot job in AI: forward-deployed engineers*, 2025-11-02, https://www.ft.com/content/91002071-7874-4cb7-9245-08ca0571c408
-26. Oluwadamilola Oshungboye, *Why OpenAI and Anthropic are hiring forward deployed engineer teams*, The New Stack, https://thenewstack.io/forward-deployed-engineers-ai/
-27. Jennifer Riggins, *Forward deployed engineer is AI's hottest job as OpenAI and Google race to hire*, The New Stack, 2026, https://thenewstack.io/forward-deployed-engineer-fde-openai-google/
+26. Oluwadamilola Oshungboye, *Why OpenAI and Anthropic are hiring forward deployed engineer teams*, The New Stack, 2026-05-28, https://thenewstack.io/forward-deployed-engineers-ai/
+27. Matthew Burns【作者署名待核实，Wikipedia 引用为 Burns】, *Forward deployed engineer is AI's hottest job as OpenAI and Google race to hire*, The New Stack, 2026-05-16【日期待核实】, https://thenewstack.io/forward-deployed-engineer-fde-openai-google/
 28. Rebecca Bellan, *Forward-deployed engineers are the AI industry's latest talent obsession*, TechCrunch, 2026-07-30, https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession/
 29. WSJ CIO Journal, *The Hottest Job in Tech Isn't Very Glamorous*, 2026-07, https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e
 30. Aman Gour, *Every Forward Deployed Engineer Just Got Promoted*, FurtherAI, 2026-08-17, https://www.furtherai.com/blog/every-forward-deployed-engineer-just-got-promoted

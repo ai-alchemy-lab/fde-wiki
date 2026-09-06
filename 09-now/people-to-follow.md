@@ -5,7 +5,7 @@ updated: 2026-09-06
 
 # 值得关注的人与账号
 
-> 给想建立自己 FDE 信息源的人：这一页列出在 FDE（Forward Deployed Engineer，前沿部署工程师）话题上持续、公开、有一手视角发声的人，海外与中文分列。每人写清身份、为什么值得关注、以及主要发声渠道。不排名，不推荐，只给判断依据。
+> 给想建立自己 FDE 信息源的人：这一页列出在 FDE（Forward Deployed Engineer，前线部署工程师）话题上持续、公开、有一手视角发声的人，海外与中文分列。每人写清身份、为什么值得关注、以及主要发声渠道。不排名，不推荐，只给判断依据。
 
 ## 怎么用这一页
 
@@ -27,7 +27,7 @@ updated: 2026-09-06
 | **Nabeel S. Qureshi** | 2015 年以 forward deployed engineer 身份加入 Palantir（先伦敦、后硅谷、最后华盛顿），在公司 8 年，2023 年离开，Palantir 正式职务名 Enterprise Lead。现为 Stealth 阶段公司创始人兼 CEO（纽约） | 《Reflections on Palantir》（2024-10-15）是把 FDE 带进主流视野的那篇文章，HN 482 分 / 581 评论，Substack 1,390 赞 / 193 restacks。文中「双工程师体制」和 *"context is that which is scarce"* 两段是本库多处引用的原文。**注意**：除这一篇外，他自己写的东西没有一篇专门讲 FDE，另一个富矿是 Lenny's Podcast（2025-05-11，97 分钟）。他在原文里主动披露 *"I'm long $PLTR"* | [nabeelqu.substack.com](https://nabeelqu.substack.com/p/reflections-on-palantir)｜[nabeelqu.co](https://nabeelqu.co/)｜X [@nabeelqu](https://x.com/nabeelqu) |
 | **Shyam Sankar** | Palantir CTO，2006 年作为第 13 号员工加入 | 「AI FDE」这个提法的主要来源，也是最有画面感的那句 *"FDEs eat pain and excrete product."* 的原作者（经 a16z GP Sarah Wang 转述）。他的发声多在财报电话会、访谈与 X 上，不做长文 | X [@ssankar](https://x.com/ssankar)｜Palantir 财报电话会与 [investors.palantir.com](https://investors.palantir.com/) |
 | **Ted Mabrey** | Palantir Global Head of Commercial（职位来自其 X 帖署名） | 《Sorry, that isn't an FDE》（2024-09-20）是「正宗性之争」的原点。核心论点：别人抄了形没抄到神，因为他们没打算把自己的利益和客户对齐。189 shares / 22 restacks | [tedmabrey.substack.com](https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde)｜X [@MabreyTed](https://x.com/MabreyTed) |
-| **Barry McCardle** | Hex 创始人兼 CEO，此前在 Palantir 做 Deployment Strategist 约 5 年 | **唱衰派的权威原文作者**。《Understanding Forward Deployed Engineering》（2024-11 首发，2026-02-10 更新），HN 投稿标题是《'Forward Deployed Engineering' and Why You Probably Shouldn't Do It》。核心论点：给现场团队换个酷头衔和真建起前置部署文化是两回事；你在花钱让前 1% 的工程师满世界飞写定制软件，而且事先没有变现方案。**想反驳 FDE 热的人，必须先读完这篇** | [barry.ooo/posts/fde-culture](https://www.barry.ooo/posts/fde-culture) |
+| **Barry McCardel** | Hex 创始人兼 CEO，此前在 Palantir 做 Deployment Strategist 约 5 年 | **唱衰派的权威原文作者**。《Understanding Forward Deployed Engineering》（2024-11 首发，2026-02-10 更新），HN 投稿标题是《'Forward Deployed Engineering' and Why You Probably Shouldn't Do It》。核心论点：给现场团队换个酷头衔和真建起前置部署文化是两回事；你在花钱让前 1% 的工程师满世界飞写定制软件，而且事先没有变现方案。**想反驳 FDE 热的人，必须先读完这篇** | [barry.ooo/posts/fde-culture](https://www.barry.ooo/posts/fde-culture) |
 | **Bob McGrew** | 前 OpenAI 首席研究官（ChatGPT / GPT-4 / o1），更早是 Palantir 早期高管、FDE 模式的开创者之一 | 与 YC 合作的《The FDE Playbook for AI Startups》（2025-09-08，136,362 播放 / 2,334 赞）是这个话题传播量最大的单条视频。核心口号 *"doing things that don't scale, at scale"* | [YouTube 视频](https://www.youtube.com/watch?v=Zyw-YA0k3xo)（Y Combinator 频道） |
 
 ---
@@ -43,7 +43,7 @@ updated: 2026-09-06
 | **Sarah Khalid** | Salesforce，FDE Director | Salesforce 2026-03-27 官方博客里唯一具名的 FDE 负责人。该文披露的「1 名 deployment strategist + 2 名 FDE / 驻一个客户约 3 个月 / Ready in Six 六周入职」是公开可查的最详细厂商 FDE 组织设计 | [Salesforce 博客](https://www.salesforce.com/ap/blog/forward-deployed-engineer/) |
 | **Aman Gour** | FurtherAI 联合创始人兼 CEO | 《Every Forward Deployed Engineer Just Got Promoted》（2026-08-17）是「AI 会不会取代 FDE」这个问题最清楚的反方论述：*"Automating FDE work does not mean we hire fewer FDEs. We are hiring more."* | [furtherai.com 博客](https://www.furtherai.com/blog/every-forward-deployed-engineer-just-got-promoted) |
 | **Francessca Vasquez** | AWS，VP of Frontier AI Engineering and Services | AWS Forward Deployed Engineering（2026-06-30，10 亿美元）的对外发言人。她的表述定义了 AWS 版本的成功标准：*"Customers leave AWS FDE deployments with both new solutions and new engineering capabilities."* | [AWS 官方新闻](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers) |
-| **Brad Lightcap** | OpenAI COO，OpenAI Deployment Company 的对外负责人 | 2026-05-12 那次公告的官方口径来自他。**注意**：OpenAI 官方公告页本次直连返回 403，细节需要通过多家媒体交叉核对 | [OpenAI 公告页](https://openai.com/index/openai-launches-the-deployment-company/) |
+| **Brad Lightcap** | OpenAI COO，OpenAI Deployment Company 的对外负责人 | 2026-05-11 那次公告的官方口径来自他。**注意**：OpenAI 官方公告页本次直连返回 403，细节需要通过多家媒体交叉核对 | [OpenAI 公告页](https://openai.com/index/openai-launches-the-deployment-company/) |
 
 ---
 
@@ -171,7 +171,7 @@ FDE 的日常工作里，占比最大的是上下文工程、Eval、agent 落地
 
 - [sources-to-subscribe.md](sources-to-subscribe.md) —— 上面这些人分别在哪些渠道，怎么一次性订完。
 - [2026-timeline.md](2026-timeline.md) —— 本页提到的文章与事件的完整时间坐标。
-- [../02-canon/README.md](../02-canon/README.md) —— Nabeel Qureshi、Ted Mabrey、Barry McCardle 那几篇原典的完整解读。
+- [../02-canon/README.md](../02-canon/README.md) —— Nabeel Qureshi、Ted Mabrey、Barry McCardel 那几篇原典的完整解读。
 - [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md) —— 各家对 FDE 的定义差异，读这些人的文章之前先看一遍能省很多误会。
 - [../08-career/README.md](../08-career/README.md) —— 求职与转岗视角的人物与资源在那里有更针对性的整理。
 
@@ -179,13 +179,13 @@ FDE 的日常工作里，占比最大的是上下文工程、Eval、agent 落地
 
 1. Nabeel Qureshi, *Reflections on Palantir*, 2024-10-15. https://nabeelqu.substack.com/p/reflections-on-palantir
 2. Ted Mabrey, *Sorry, that isn't an FDE*, 2024-09-20. https://tedmabrey.substack.com/p/sorry-that-isnt-an-fde
-3. Barry McCardle, *Understanding Forward Deployed Engineering*, 2024-11 / 2026-02-10 更新. https://www.barry.ooo/posts/fde-culture
+3. Barry McCardel, *Understanding Forward Deployed Engineering*, 2024-11 / 2026-02-10 更新. https://www.barry.ooo/posts/fde-culture
 4. Y Combinator, *The FDE Playbook for AI Startups with Bob McGrew*, 2025-09-08. https://www.youtube.com/watch?v=Zyw-YA0k3xo
 5. Natalie Meurer, *The Dirty Secret of Forward Deployed Engineering*, AI Engineer World's Fair 2026（2026-06-30 现场 / 2026-07-28 上线）. https://www.youtube.com/watch?v=Byv311hdoHE
 6. Salesforce Blog, *Forward Deployed Engineer*, 2026-03-27. https://www.salesforce.com/ap/blog/forward-deployed-engineer/
 7. FurtherAI（Aman Gour），*Every Forward Deployed Engineer Just Got Promoted*, 2026-08-17. https://www.furtherai.com/blog/every-forward-deployed-engineer-just-got-promoted
 8. Amazon, *AWS invests $1 billion to embed AI forward deployed engineers with customers*, 2026-06-30. https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers
-9. OpenAI, *OpenAI launches the Deployment Company*, 2026-05-12. https://openai.com/index/openai-launches-the-deployment-company/
+9. OpenAI, *OpenAI launches the Deployment Company*, 2026-05-11. https://openai.com/index/openai-launches-the-deployment-company/
 10. a16z（Joe Schmidt），*Trading Margin for Moat*, 2025-06-04. https://a16z.com/services-led-growth/
 11. a16z（Tom Hollands），*Forward-deployed Job Titles*, 2026-01-27. https://a16z.com/forward-deployed-job-titles/
 12. a16z Build, *FDE Fellowship*. https://build.a16z.com/fellowships

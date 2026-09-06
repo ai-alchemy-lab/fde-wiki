@@ -9,8 +9,10 @@ updated: 2026-09-06
 
 ## 角色
 
-**FDE（Forward Deployed Engineer，前向部署工程师）**
+**FDE（Forward Deployed Engineer，前线部署工程师）**
 派到客户业务现场、以客户业务结果为目标工作的工程师。「Forward Deployed」借自军事用语「前沿部署」。Palantir 是这一岗位的发明者与制度化者；OpenAI 2024 年起公开招聘同名岗位。→ [什么是 FDE](../03-role/what-is-an-fde.md)
+
+⚠️ **译名注意**：中文至少有五种译法并行——前线部署工程师、前沿部署工程师、前置部署工程师、前端部署工程师（误译）、驻场／交付工程师。**本库正文统一用「前线部署工程师」**，引用他人原文时保留对方用词；中国政策文件（如京发改〔2026〕1185 号）与绝大多数培训项目用的是「前沿部署工程师」。对照表见 [各公司变体](../03-role/role-variants.md) 第 7.1 节。
 
 **FDSE（Forward Deployed Software Engineer）**
 Palantir 对 FDE 的正式职名，内部代号 **Delta**。负责在客户现场用 Palantir 平台造出可用的东西。→ [Palantir 起源](../01-lineage/palantir-origins.md)。来源：Palantir 官方博客《A Day in the Life of a Palantir Forward Deployed Software Engineer》。
@@ -28,7 +30,7 @@ Palantir 内部对两类工程师的划分：Dev 做产品平台，Delta 在现�
 Anthropic 等公司对客户侧 AI 工程角色的叫法，职责与 FDE 高度重叠。→ [各公司变体](../03-role/role-variants.md)
 
 **内部 FDE（Internal FDE）**
-不是乙方派来的，而是企业自己人里长出来的、在本公司推 AI 落地的角色。中文圈 2025–2026 年兴起的路线。→ [各家方法论对照](../04-methodology/frameworks-compared.md)
+不是乙方派来的，而是企业自己人里长出来的、在本公司推 AI 落地的角色，客户是同事而不是外部甲方。中文圈 2025–2026 年兴起的路线，在猎聘等平台上已经是可检索、明码标价的岗位名。与外部 FDE 最大的职能差别是**「内部教练／赋能全员」在中国被写进 JD**，Palantir 的 FDE 职责里没有这一条。→ [外部 FDE 与企业内部 FDE](../03-role/what-is-an-fde.md)、[各家方法论对照](../04-methodology/frameworks-compared.md)、[中国脉络](../01-lineage/china-lineage.md)
 
 **驻场 / 外包**
 中国语境里与 FDE 最容易混淆的两种形态。区别不在是否在客户现场，而在优化目标（业务结果 vs 交付工时）与谁承担结果风险。→ [争议与批评](../01-lineage/debates-and-critiques.md)
@@ -45,16 +47,16 @@ Palantir 2023 年起推广的获客方式：客户带真实数据来，用几天
 在正式采购前用小范围验证可行性。「POC 陷阱」指做了很多 POC 却永远进不了生产。→ [从 demo 到生产](../05-practice/demo-to-production.md)
 
 **MVD（Minimum Viable Deployment，最小可行部署）**
-借用 MVP 概念：用最小范围但真实数据、真实用户、端到端打通的部署来验证价值。缩范围不缩价值。→ [造与最小可行部署](../04-methodology/build-and-mvd.md)
+借用 MVP 概念：用最小范围但真实数据、真实用户、端到端打通的部署来验证价值。缩范围不缩价值。⚠️ **出处**：这**不是 Palantir 的官方术语**。可查证的最早成体系出处是范冰（XDash）开源书《前线部署工程师》第 2 章（2026-08），原文写「FDE 对应的概念，我称之为 MVD」，是他对 MVP 的自造对应词。Palantir 官方材料用的是 "from 0 to use case in 5 days"、"minimum viable path"。→ [造与最小可行部署](../04-methodology/build-and-mvd.md)、[常见误传纠错](myths-and-misquotes.md)
 
 **MVP（Minimum Viable Product，最小可行产品）**
 Eric Ries《精益创业》普及的概念。与 MVD 的区别：MVP 验证产品假设，MVD 验证在这家客户里能不能落地。
 
 **Ontology（本体）**
-Palantir Foundry 的核心概念：把企业的对象（订单、机器、人）、关系与动作建成一层可被应用和 AI 调用的语义模型。LLM 时代的 Context 工程可以看作它的轻量版。→ [Context 工程](../04-methodology/context-engineering.md)
+Palantir Foundry 的核心概念：把企业的对象（订单、机器、人）、关系与动作建成一层可被应用和 AI 调用的语义模型，官方定义是「组织的数字孪生」，通过**数据、逻辑、行动、安全的四重整合**对决策建模。把 LLM 时代的 Context 工程看作它的轻量版，是本库的推论，不是 Palantir 的说法。⚠️ 中文圈流传的「Ontology 分 semantic / kinetic / dynamic 三层」在官方文档里查不到。→ [Context 工程](../04-methodology/context-engineering.md)
 
 **Context / Context Engineering（上下文工程）**
-把模型完成任务所需的信息（领域知识、数据、规则、案例、工具）以正确的形式放进上下文窗口的工程。Karpathy 2025 年 6 月推广了这个说法，Anthropic 同年发表《Effective context engineering for AI agents》。→ [Context 工程](../04-methodology/context-engineering.md)
+把模型完成任务所需的信息（领域知识、数据、规则、案例、工具）以正确的形式放进上下文窗口的工程。这个说法 2025 年 6 月由 Shopify CEO Tobi Lütke 提出、Andrej Karpathy 附议后迅速取代了 prompt engineering，Anthropic 同年 9 月发表《Effective context engineering for AI agents》给出可操作原则。→ [Context 工程](../04-methodology/context-engineering.md)
 
 **Eval（评估）/ 评估集**
 用一组带标准答案或评分标准的真实样例，衡量 AI 系统输出质量的方法与数据集。FDE 交付里决定「什么算及格」的关键工件。→ [Eval 设计](../04-methodology/evaluation.md)
@@ -115,16 +117,16 @@ Palantir 面试的一种形式：给一个开放问题，看候选人怎么拆�
 ## 中文圈流派与机构
 
 **FDE4.AI**
-范冰 2026 年 8 月发布的开源中文 FDE 手册，按交付生命周期分八章。→ [各家方法论对照](../04-methodology/frameworks-compared.md)
+范冰（XDash）2026 年 8 月开源的中文 FDE 手册《前线部署工程师——人工智能时代的客户价值交付秘籍》，结构是八章客户旅程漏斗（崛起 → 解决正确的问题 → 赢得客户 → 激活部署 → 守住续约 → 扩大收入 → 规模化复制 → 案例集）加 7 域 48 点能力模型，是乙方视角。MVD 这个术语出自这本书。→ [各家方法论对照](../04-methodology/frameworks-compared.md)
 
 **Lean-FDE**
 史凯（凯哥）提出的精益 FDE 体系，核心概念「交付断层」：个人 AI 生产力不等于组织 AI 生产力。→ [各家方法论对照](../04-methodology/frameworks-compared.md)
 
 **Datawhale 长三角 FDE 联合行动 / FDE 100**
-Datawhale 2026 年 8 月发起的政府、高校、企业联合项目，9 月发布 FDE 100 人名单与场景清单。→ [中国脉络](../01-lineage/china-lineage.md)
+开源社区 Datawhale 2026 年 8 月发起的政府、高校、企业联合项目，杭州（8-24）、上海（8-26）、南京（8-28）三站，2026-09-06 在上海交通大学徐汇校区发布首批 FDE 100 人名单、FDE 100 案例与 10×100 首批场景清单。评选原则是「不看资历，只看案例」，报名与入选不收费。→ [中国脉络](../01-lineage/china-lineage.md)、[2026 年表](../09-now/2026-timeline.md)
 
 **选·造·用·算 / 九站培养旅程**
-任鑫在《中国 FDE 手册》里提出的企业内部 FDE 培养方法：30 天四周四件事，以及九个培养站点。→ [各家方法论对照](../04-methodology/frameworks-compared.md)
+任鑫在开源手册 [fde-arsenal](https://github.com/ai-alchemy-lab/fde-arsenal) 里提出的企业内部 FDE 培养方法：30 天四周四件事（W1 选 / W2 造 / W3 用 / W4 算），以及九个培养站点（画像与筛选 → 安排与授权 → 选题 → 真问题与 Context → Eval → 造与测 → 上线与采纳 → 算账 → 带第二个人）。**这是一家之言，不是中立参考**，本库作为流派之一收录。→ [各家方法论对照](../04-methodology/frameworks-compared.md)
 
 **信创**
 「信息技术应用创新」的简称，中国政企采购中对国产软硬件的要求。→ [中国现场特有](../05-practice/china-specifics.md)

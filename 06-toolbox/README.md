@@ -96,7 +96,7 @@ Braintrust、LangSmith、Langfuse、Promptfoo、Inspect（UK AISI）、DeepEval�
 
 1. **能点开链接核对。** 每个 star 数、价格、版本、许可证都给出处与核实日期。查不到的写「未找到公开数据」，不编。
 2. **一手优先。** 官方定价页、官方文档、GitHub API > 媒体报道 > 二手总结。本章的 star 数与提交日期全部来自 GitHub REST API 的实时拉取，不是引用别人的统计。
-3. **写清维护状态。** 一个工具好不好用，和它还有没有人维护，是两件事。本章明确标出停滞与归档的项目——截至 2026-09-06 记录到的就有 Flowise 已归档、AutoGen 停滞五个月、Aider 停滞三个半月、Ragas 停滞七个月、OpenAI 平台版 Evals 将于 2026-11-30 下线。
+3. **写清维护状态。** 一个工具好不好用，和它还有没有人维护，是两件事。本章明确标出停滞与归档的项目——截至 2026-09-06 记录到的就有 Flowise 已归档、AutoGen 停滞约五个月、Aider 停滞约三个半月、Ragas 停滞约六个半月、OpenAI 平台版 Evals 将于 2026-11-30 下线（10-31 转只读）、Humanloop 平台已于 2025-09-08 下线。**改名与并购同样要记**：Windsurf 已并入 Cognition（windsurf.com 跳转 devin.ai/desktop）、Azure AI Foundry 改名 Microsoft Foundry、AIP Agent Studio 改名 AIP Chatbot Studio、Claude Code SDK 改名 Claude Agent SDK。
 4. **中立。** 不替读者选。给的是判断维度和适用边界，不是排行榜。
 5. **不收「看起来很酷」的清单。** 每一项都要能回答「它解决交付流程里的哪个具体问题」。
 

@@ -25,7 +25,7 @@ updated: 2026-09-06
 
 ## 二、一条对齐的时间线
 
-下图把各家的阶段并排放在同一条主线上。横向是时间，纵向是不同流派。
+下图把各家的阶段并排放在同一条主线上。横向是时间，纵向是不同流派。主线里的 **MVD**（Minimum Viable Deployment，最小可行部署）是中文圈的原创提炼，**不是 Palantir 的官方术语**，出处考据见 [造与 MVD](build-and-mvd.md) 第一节。
 
 ```mermaid
 flowchart TB
@@ -180,11 +180,13 @@ flowchart TB
 
 **Sierra。** 官方博客里给了少见的具体做法：合作从一场 90 分钟的设计工作坊开始，聚焦 agent 必须能走通的不同「journeys」；每一个部署配一名专职的 agent engineer 和一名产品经理。[11]
 
+**Distyl AI。** 本节收录的公司里唯一把交付阶段直接写在官网上的一家：**Discovery → Context Management → Deployment → Continuous Improvement** 四段，并承诺「EBITDA impact in 6 months」。四段只给了名字，没有公开每段的动作、产出物与过关标准。逐条对照见 [各家框架对照](frameworks-compared.md) 第四节。
+
 **FDE4.AI（范冰）。** 中文圈影响较大的一套，公开站点 fde4.ai 的知识图谱页把能力体系分成**七个能力域**：模式认知、问题定义、赢得客户、激活部署、守住续约、扩大收入、规模化复制（截至 2026-09-06 页面口径）。[4] 配套的手册在 GitHub 开源。[15] 这套划分是**外部交付商视角**——它的阶段名称里有「赢得客户」「守住续约」「扩大收入」，对应的是一门服务生意的完整闭环。
 
-**Lean-FDE（凯哥 / 史凯）。** 六周的线上训战营形态，官网自述为「6-WEEK ONLINE FIELD PROGRAM 系统训战营 · 真实项目孵化」，六周主题依次是：精益本体论与选题现场共识、精益价值流与 AI 场景定义、精益 AI 与人机协同重构、进入具体场景与智能体产品闭环、组织采纳与管理层对齐、成果路演与双 Portfolio；认证采用「三评」（知识测评 25%、作品评审 45%、路演表现 30%）。[6] 这套划分的特点是**每周一个命名交付物**，且把精益方法论的语汇（价值流、现场）带进了 FDE 流程。
+**Lean-FDE（凯哥 / 史凯）。** 六周的线上训战营形态，官网自述为「6-WEEK ONLINE FIELD PROGRAM 系统训战营 · 真实项目孵化」，六周主题依次是：精益本体论与选题现场共识、精益价值流与 AI 场景定义、精益 AI 与人机协同重构、进入具体场景与智能体产品闭环、组织采纳与管理层对齐、成果路演与双 Portfolio；认证采用「三评」（知识测评 25%、作品评审 45%、路演表现 30%）。[6] 招生页对同样六周的主题用词与官网产品页略有不同（例如 W2 在招生页是「价值定义与流程诊断」、W4 是「方案验证与生产准备」），两版并列见 [各家框架对照](frameworks-compared.md) 第六节。 这套划分的特点是**每周一个命名交付物**，且把精益方法论的语汇（价值流、现场）带进了 FDE 流程。
 
-**选·造·用·算 / 九站（Mars / 任鑫）。** 面向**企业内部推动者**的一套，主线是四段节奏——挑一仗（选）、做出来（造）、用起来（用）、算清楚（算）——展开成九站：画像与筛选、安排与授权、选题、真问题与 Context、Eval、造与测、上线与采纳、算账、带第二个人。它的特点是每一站的过关标准都写成「别人的行为」，并且把「AI 干什么 / 人判断什么」逐站标出来。作者在手册里明确写了这套节奏的出处谱系：Palantir 的 bootcamp 真实数据纪律、Cockburn 的 walking skeleton、Basecamp Shape Up 的固定时间可变范围、Palantir 的驻场当日节拍、Distyl 的三层结构。[5]
+**选·造·用·算 / 九站（任鑫，公众号「AI 炼金术」）。** 面向**企业内部推动者**的一套，主线是四段节奏——挑一仗（选）、做出来（造）、用起来（用）、算清楚（算）——展开成九站：画像与筛选、安排与授权、选题、真问题与 Context、Eval、造与测、上线与采纳、算账、带第二个人。它的特点是每一站的过关标准都写成「别人的行为」，并且把「AI 干什么 / 人判断什么」逐站标出来。作者在手册里明确写了这套节奏的出处谱系：Palantir 的 bootcamp 真实数据纪律、Cockburn 的 walking skeleton、Basecamp Shape Up 的固定时间可变范围、Palantir 的驻场当日节拍、Distyl 的三层产品结构（诊断产品 → 驻场团队 → Distillery 平台）。[5] 注意这里说的「三层」是该手册对 Distyl **产品结构**的概括，与 Distyl 官网公开的四段交付生命周期（Discovery → Context Management → Deployment → Continuous Improvement）不是一回事，后者见 [各家框架对照](frameworks-compared.md) 第四节。
 
 **海外培训体系的共同骨架。** 把公开的 FDE 课程大纲叠起来，出现频率最高的是七段：角色定位 → 工程底座 → AI 能力层（RAG / agent / 多 agent / 协议）→ 客户发现与 scoping → 生产化（安全 / 护栏 / 可观测 / 成本）→ 评测与交接 → 演示与答辩。其中 AI 能力层几乎已经完全同质化，而**客户发现与 scoping 那一段才是「FDE 课」和「AI 工程课」的实际分界线**。[7][8][10]
 
@@ -223,6 +225,8 @@ flowchart TB
 - [各家框架对照](frameworks-compared.md) — 各流派主张、适用边界与证据强度的逐条对照
 - [01 脉络](../01-lineage/README.md) — 这些方法论的历史来源
 - [07 案例库](../07-cases/README.md) — 走完整条流水线的真实项目
+- [05 · 进场前与前 30 天清单](../05-practice/first-30-days.md) — P0 与 P1 按周展开的现场动作
+- [06 · FDE 文档模板与权威出处](../06-toolbox/templates.md) — 本页各阶段产出物对应的模板实物与祖先出处
 - [Palantir Blog, "A Day in the Life of a Palantir Deployment Strategist"](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-deployment-strategist-951cb59a5a96) — 关于交付节奏最具体的一手材料，一小时读完
 - [Basecamp, *Shape Up*](https://basecamp.com/shapeup) — 范围管理的原典，全书免费
 

@@ -11,6 +11,8 @@ updated: 2026-09-06
 
 ## 怎么读这一页
 
+这是一页查阅用的索引，不必从头读到尾。六个小节：[一、企业 AI 落地状况](#一企业-ai-落地状况)（MIT NANDA、McKinsey、BCG、Deloitte、Gartner）｜[二、市场规模与资金流向](#二市场规模与资金流向)（Menlo、a16z、Bain）｜[三、能力与行业全景](#三能力与行业全景)（Stanford AI Index、Anthropic、OpenAI）｜[四、Palantir 财报中与 FDE 模式相关的披露](#四palantir-财报中与-fde-模式相关的披露)｜[五、中文机构与行业报告](#五中文机构与行业报告)（腾讯研究院、信通院、艾瑞、阿里云）｜[六、按角色的报告精选](#六按角色的报告精选)。只想拿几个能用的数字就直接跳到第六节；要判断某个数字能不能引用，看该条目的「核心数字与口径」与「方法与局限」。
+
 行业报告和学术论文不是一回事。绝大多数报告是自我报告的高管问卷，样本来自愿意参加调研的组织，且发布方往往有商业立场——咨询公司的报告会指向「你需要转型咨询」，VC 的报告会指向「这个赛道值得投」，厂商的报告会指向自家产品。这不意味着它们没用，而是意味着要看三件事。
 
 1. **谁在回答。** 是 CIO 还是一线员工，是「已经在做 AI 的公司」还是随机抽样，结论会完全不同。
@@ -52,7 +54,7 @@ flowchart LR
 
 **争议：** 这份报告不是同行评议成果，95% 这个数字受到了方法论质疑。批评的核心是访谈产生的是叙述性数据而非测量数据，分析单元是高管对「这个试点管不管用」的判断，而不是试点的实际财务表现。有评论者主张要么公开完整支撑数据、要么撤回。截至 2026 年 9 月未见撤回。代表性批评见 [Futuriom, 2025-08](https://www.futuriom.com/articles/news/why-we-dont-believe-mit-nandas-werid-ai-study/2025/08)。
 
-**对 FDE 的含义：** 这是目前 FDE 商业论证被引用最多的一份材料，也是最需要小心引用的一份。它对 FDE 的支持很直接——67% vs 33% 这个差距，加上「像 BPO 客户而不是 SaaS 客户那样采购」和「深度定制 + 一线驱动 + 业务指标问责」这三条成功特征，几乎就是 FDE 交付模式的定义。同时，中型公司 90 天、大企业九个月的对比，也是 FDE 谈交付节奏时的现成参照。但引用时必须同时说清三件事：口径是主观判断而非财务核算，样本是 153 份问卷加 52 场访谈，报告自己标注为初步发现。把 95% 当成经过验证的行业事实来讲，会在懂行的听众面前失分。相关失败模式分析见 [../05-practice/README.md](../05-practice/README.md)。
+**对 FDE 的含义：** 这是目前 FDE 商业论证被引用最多的一份材料，也是最需要小心引用的一份。它对 FDE 的支持很直接——67% vs 33% 这个差距，加上「像 BPO 客户而不是 SaaS 客户那样采购」和「深度定制 + 一线驱动 + 业务指标问责」这三条成功特征，几乎就是 FDE 交付模式的定义。同时，中型公司 90 天、大企业九个月的对比，也是 FDE 谈交付节奏时的现成参照。但引用时必须同时说清三件事：口径是主观判断而非财务核算，样本是 153 份问卷加 52 场访谈，报告自己标注为初步发现。把 95% 当成经过验证的行业事实来讲，会在懂行的听众面前失分。这份报告在 [essential-reading.md](essential-reading.md) 第 22 条另有一条阅读向的索引，两处口径以本条为准。相关失败模式分析见 [../05-practice/anti-patterns.md](../05-practice/anti-patterns.md)。
 
 ### McKinsey《The State of AI: Global Survey 2026》
 
@@ -78,7 +80,7 @@ flowchart LR
 
 《AI Radar 2026》，2026 年 1 月 15 日，[报告页](https://www.bcg.com/publications/2026/as-ai-investments-surge-ceos-take-the-lead)、[PDF](https://web-assets.bcg.com/73/8e/cc44cbc14a3b81695f8a3de28ff1/ai-radar-2026-web-jan-2026-edit.pdf)。第三年度调研，样本 16 个市场的 2,360 名高管，其中 640 名 CEO。核心数字：企业 AI 支出占收入比例从 2025 年的约 0.8% 升到 2026 年的约 1.7%；报告称「几乎所有 CEO」都相信 AI agent 能在 2026 年产生可测回报；94% 的组织表示即使 AI 在 2026 年没有带来回报也会继续投入；82% 的 CEO 对 AI 的投资回报比去年更乐观；72% 的 CEO 认为自己是本组织 AI 战略的主要决策者。
 
-**对 FDE 的含义：** 「一线员工只有 51% 在用、只有四分之一得到领导支持」这组硅顶数字，和「领导支持能把正面态度从 15% 拉到 55%」放在一起，是 FDE 做采纳设计的直接依据——干系人管理不是软技能，是效应量最大的杠杆之一（方法见 [../05-practice/README.md](../05-practice/README.md)）。AI Radar 的 94% 则说明市场短期内不会因为个别项目失败而萎缩，预算窗口仍然开着；但反过来看，几乎所有 CEO 都期待 2026 年就看到可测 ROI，意味着 2026 到 2027 年会是一次集中的兑现检验。
+**对 FDE 的含义：** 「一线员工只有 51% 在用、只有四分之一得到领导支持」这组硅顶数字，和「领导支持能把正面态度从 15% 拉到 55%」放在一起，是 FDE 做采纳设计的直接依据——干系人管理不是软技能，是效应量最大的杠杆之一（方法见 [../05-practice/stakeholders-and-data-access.md](../05-practice/stakeholders-and-data-access.md)，上线采纳见 [../04-methodology/deployment-and-adoption.md](../04-methodology/deployment-and-adoption.md)）。AI Radar 的 94% 则说明市场短期内不会因为个别项目失败而萎缩，预算窗口仍然开着；但反过来看，几乎所有 CEO 都期待 2026 年就看到可测 ROI，意味着 2026 到 2027 年会是一次集中的兑现检验。
 
 ### Deloitte 企业 AI 系列报告
 
@@ -86,7 +88,7 @@ flowchart LR
 
 后续的《State of AI in the Enterprise 2026》，[全球页](https://www.deloitte.com/uk/en/issues/generative-ai/state-of-ai-in-enterprise.html)、[美国新闻稿](https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html)，以及配套的《Business and IT leaders report AI agents are scaling faster than their guardrails》（2026 年 4 月 24 日），[链接](https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html)。样本为来自美洲、亚太、欧洲和中东 24 个国家的 3,235 名 IT 与业务领导者。核心数字：到 2027 年，74% 的受访者预计其公司将至少「中等程度」使用 AI agent，其中 23% 预计「广泛」部署、5% 预计将其整合为核心业务组成部分；只有 21% 的受访者称已有成熟的 agentic AI 治理模型，即约 80% 的组织尚不具备清晰的决策边界、实时监控和审计轨迹。
 
-**对 FDE 的含义：** 「agent 扩张速度快过护栏」是 FDE 在 2026 年最容易切入的具体缺口，而且 Deloitte 把缺什么写得很具体——清晰的决策边界、实时监控、审计轨迹，约 80% 的组织三样都没有。治理、审计、失败降级、权限边界这些工作，客户普遍知道要做但没人做，而这些恰好需要同时懂业务流程和系统实现的人——参见 [../05-practice/README.md](../05-practice/README.md) 中安全与合规部分。
+**对 FDE 的含义：** 「agent 扩张速度快过护栏」是 FDE 在 2026 年最容易切入的具体缺口，而且 Deloitte 把缺什么写得很具体——清晰的决策边界、实时监控、审计轨迹，约 80% 的组织三样都没有。治理、审计、失败降级、权限边界这些工作，客户普遍知道要做但没人做，而这些恰好需要同时懂业务流程和系统实现的人——参见 [../05-practice/security-procurement-legal.md](../05-practice/security-procurement-legal.md)。
 
 ### Gartner 关于 agentic AI 项目取消率的预测
 
@@ -106,7 +108,7 @@ flowchart LR
 
 **核心数字与口径：** 企业 AI 支出从 2023 年约 17 亿美元增长到 2025 年近 370 亿美元；基础设施层占 180 亿美元，其中基础模型 API 为 125 亿美元；企业 LLM API 市场份额上，Anthropic 约 40%（一年内翻三倍），OpenAI 降至 27%，Google 为 21%；编码是一个约 40 亿美元的品类。
 
-**对 FDE 的含义：** 这份报告最有价值的是支出结构——大头在基础设施与模型 API，而应用与交付层的钱分布更散。对想做 AI 交付生意的人（见 [../08-career/README.md](../08-career/README.md)），这说明「卖模型能力」的通道已经被三家占住，可竞争的空间在把模型接进具体业务流程这一层。注意这是 VC 自行估算的市场规模，方法未公开到可复核的程度。
+**对 FDE 的含义：** 这份报告最有价值的是支出结构——大头在基础设施与模型 API，而应用与交付层的钱分布更散。对想做 AI 交付生意的人（见 [../08-career/solo-and-freelance.md](../08-career/solo-and-freelance.md)），这说明「卖模型能力」的通道已经被三家占住，可竞争的空间在把模型接进具体业务流程这一层。注意这是 VC 自行估算的市场规模，方法未公开到可复核的程度。
 
 ### a16z《How 100 Enterprise CIOs Are Building and Buying Gen AI》
 
@@ -114,7 +116,7 @@ flowchart LR
 
 **核心数字与口径：** 企业领导者预计未来一年 AI 支出平均增长约 75%；创新预算在 LLM 支出中的占比从上一年的 25% 降到 7%，即 AI 支出从「创新试验」转为核心 IT 与业务部门的常规预算科目；37% 的受访者在生产环境中使用五个或以上模型，上一年为 29%。（另有二手来源引用「企业 LLM 支出从 450 万升至 700 万美元、2026 年底达 1,160 万美元」以及「81% 编排三个以上模型家族」，未在该页核实到，本页不采用。）
 
-**对 FDE 的含义：** 「创新预算占比从 25% 掉到 7%」是这份报告最值得记住的一句——它意味着 FDE 现在面对的不是创新部门的实验预算，而是要跟现有 IT 项目抢常规预算，评审标准会严得多。多模型并用比例的上升则说明模型选型与编排能力（见 [../06-toolbox/README.md](../06-toolbox/README.md)）是 FDE 的必备项而非加分项。样本只有 100 名 CIO，且来自 VC 的关系网络，代表性有限。
+**对 FDE 的含义：** 「创新预算占比从 25% 掉到 7%」是这份报告最值得记住的一句——它意味着 FDE 现在面对的不是创新部门的实验预算，而是要跟现有 IT 项目抢常规预算，评审标准会严得多。多模型并用比例的上升则说明模型选型与编排能力（见 [../06-toolbox/models-2026.md](../06-toolbox/models-2026.md)）是 FDE 的必备项而非加分项。样本只有 100 名 CIO，且来自 VC 的关系网络，代表性有限。
 
 ### Bain 全球技术报告
 
@@ -187,7 +189,7 @@ Palantir 是 FDE 模式的源头（脉络见 [../01-lineage/README.md](../01-lin
 
 **报告中其他被转述的内容【待核实】：** 有转述称该报告还包含 LinkedIn 上 2023–2025 年全球 FDE 招聘增长 42 倍、字节跳动与蚂蚁集团的 FDE 薪资区间、上海市 2026 年 1 月将「培育前沿部署工程师队伍」写入产业政策文件，以及 Echo/Delta/FDPM 角色分层模型和腾讯云 CodeBuddy/WorkBuddy 团队的实践案例。这些内容在本次核对中未能在原文里定位到（该文篇幅约 80 页，抓取可能不完整），引用前请自行打开原文确认。上海市政策那一条尤其需要回到上海市政府公告原文核实，不能只凭这份报告转述。
 
-**对 FDE 的含义（本库推论）：** 这份报告的存在本身就是一个信号——FDE 从从业者话题进入了中国头部机构的正式议程。对中文读者，它是目前最值得先读的一份中文材料。但要注意腾讯研究院是腾讯集团的智库，报告中以腾讯云自家团队为实践案例，立场需纳入考量。中国岗位实况见 [../08-career/README.md](../08-career/README.md)，角色分层的英文一手说法见 [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md)。
+**对 FDE 的含义（本库推论）：** 这份报告的存在本身就是一个信号——FDE 从从业者话题进入了中国头部机构的正式议程。对中文读者，它是目前最值得先读的一份中文材料。但要注意腾讯研究院是腾讯集团的智库，报告中以腾讯云自家团队为实践案例，立场需纳入考量。中国岗位实况见 [../08-career/job-market-and-jds.md](../08-career/job-market-and-jds.md)，角色分层的英文一手说法见 [../03-role/role-variants.md](../03-role/role-variants.md)，中国现场的特殊约束见 [../05-practice/china-specifics.md](../05-practice/china-specifics.md)。
 
 ### 中国信息通信研究院《人工智能赋能中小企业高质量发展研究报告（2025 年）》
 
@@ -257,14 +259,14 @@ Palantir 是 FDE 模式的源头（脉络见 [../01-lineage/README.md](../01-lin
 - 艾瑞咨询 2026 年企业级 AI Agent 报告在登录墙后，标题与章节措辞两次读取结果不一致，需登录后人工核对。
 - 阿里云四份白皮书只核实了标题、日期与出品方，未提取正文数字。
 - IDC 中国、华为云、量子位智库、机器之心 Pro 相关报告本次均未找到可核实的一手来源，见第五节。
-- 薪酬类数据（如各类 FDE 薪酬报告）本页未收录，因为多数由招聘平台或课程提供方发布，样本与方法不透明。相关内容见 [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md) 与 [../08-career/README.md](../08-career/README.md)，引用时同样需注明来源性质。
+- 薪酬类数据（如各类 FDE 薪酬报告）本页未收录，因为多数由招聘平台或课程提供方发布，样本与方法不透明。相关内容见 [../03-role/compensation-and-market.md](../03-role/compensation-and-market.md) 与 [../08-career/job-market-and-jds.md](../08-career/job-market-and-jds.md)，引用时同样需注明来源性质。
 - 本页几乎所有材料都不是同行评议成果，且多数发布方有商业立场，已在各条目中标注。
 
 ## 延伸阅读
 
 - [academic-research.md](academic-research.md) —— 学术与理论基础，本页数字的证据强度对照面。
 - [../01-lineage/README.md](../01-lineage/README.md) —— Palantir 起源与 2023–2026 扩散脉络。
-- [../04-methodology/README.md](../04-methodology/README.md) —— 把这些数字变成可执行的交付方法。
+- [../04-methodology/value-accounting.md](../04-methodology/value-accounting.md) —— 把这些数字变成客户能签字的算账口径；全流程见 [../04-methodology/README.md](../04-methodology/README.md)。
 - [../09-now/README.md](../09-now/README.md) —— 2026 年最新动态与订阅源，这一页的数字会过期，那一页负责更新。
 - [Stanford HAI AI Index 历年报告](https://hai.stanford.edu/ai-index) —— 本页唯一逐年可比、方法公开的全景材料。
 - [SEC EDGAR Palantir filings](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001321655&type=10-K) —— 用审计过的数字检验模式经济性，比任何二手分析可靠。
@@ -299,5 +301,3 @@ Palantir 是 FDE 模式的源头（脉络见 [../01-lineage/README.md](../01-lin
 24. 艾瑞咨询. 企业级 AI Agent 报告（编号 4848）, 2026-07-31. https://report.iresearch.cn/report/202607/4848.shtml
 25. 阿里云报告库. https://www.aliyun.com/reports
 26. 美通社. CIO 时代、新基建创新研究院联合红帽《2025 中国企业级 AI 实践调研分析年度报告》新闻稿, 2025-11-17. https://www.prnasia.com/lightnews/lightnews-1-67-91497.shtml
-</content>
-</invoke>

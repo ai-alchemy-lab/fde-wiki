@@ -32,7 +32,7 @@ timeline
 | 2016 | 🌍 | Palantir 的 Delta 人数仍多于核心产品软件工程师 | 一半以上工程师在客户现场，这在软件公司里绝无仅有 | [The New Stack, 2026-05-28](https://thenewstack.io/forward-deployed-engineers-ai/) |
 | 2016 | 🌍 | 当年的 Palantir 招聘启事「开头写的是位置」（forward deployed 的字面含义） | Natalie Meurer 的考据：这个词最初描述的是物理位置，不是技能栈 | [AI Engineer World's Fair 演讲](https://www.youtube.com/watch?v=Byv311hdoHE) |
 | 2016 | 🌍 | AE Studio 成立（洛杉矶 + 巴西，自筹） | 最早一批做 applied AI 交付的独立公司之一 | ae.studio 官网 about 页 |
-| 2019-04-08 | 🌍 | Palantir 官方博客发表《Dev versus Delta》 | **代号考据的一手来源**：Delta = FDSE，名字来自 Business Development 用北约字母表命名团队的遗产 | [blog.palantir.com](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-3e2d20b2c700) |
+| 2019-04-08 | 🌍 | Palantir 官方博客发表《Dev versus Delta》 | **代号考据的一手来源**：Delta = FDSE，名字来自 Business Development 用北约字母表命名团队的遗产 | [blog.palantir.com](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87) |
 | 2019 | 🌍 | Tribe AI 成立 | 后来把「Forward Deployed」做成完整职级前缀的公司 | tribe.ai |
 | 2019-08 | 🌍 | 《华尔街日报》报道 Engineer.ai（后更名 Builder.ai）大部分编码工作由人类工程师完成，与其 AI 营销说法矛盾 | 「用人力冒充 AI」这条红线的最早公开记录 | WSJ 2019 年报道；后续见 2025-05 |
 | 2020-11-02 | 🌍 | Palantir 官方博客发表《A Day in the Life of a Palantir Forward Deployed Software Engineer》 | FDSE 视角的一手材料；「一个客户、许多能力」公式的官方确认 | [blog.palantir.com](https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1) |
@@ -46,7 +46,7 @@ timeline
 | 2023 | 🌍 | Tomoro 在爱丁堡／伦敦成立，与 OpenAI 结盟 | 三年后成为 OpenAI Deployment Company 的班底 | [OpenAI 官方公告](https://openai.com/index/openai-launches-the-deployment-company/) |
 | 2023-10-12 | 🌍 | Palantir 官方博客发表《Deploying Full Spectrum AI in Days: How AIP Bootcamps Work》 | 把「卖软件」改造成「当着客户的面几天内做出来」的一手方法论，六条设计原则 | [blog.palantir.com](https://blog.palantir.com/deploying-full-spectrum-ai-in-days-how-aip-bootcamps-work-21829ec8d560) |
 | 2023 年底 | 🇨🇳 | 上海电信组建 FDE 团队，据称分为 Echo 与 Delta 两个小组 | 若属实，是中国最早照搬 Palantir 双角色结构的团队之一 | ⚠️ **仅见于百度百科词条，证据弱，待核实** |
-| 2024 年初 | 🌍 | OpenAI 的 forward deployed engineering 团队只有 **2 个人** | 起点数字。同年内增至 39 人，计划年底 52 人 | [ZenML 归档条目](https://www.zenml.io/llmops-database/forward-deployed-engineering-bringing-enterprise-llm-applications-to-production) |
+| 2024 年初 | 🌍 | OpenAI 的 forward deployed engineering 团队只有 **2 个人** | 起点数字。同年内增至 39 人，计划年底 52 人 | ⚠️ **二手**：来自 [ZenML 对 Colin Jarvis 演讲的归档条目](https://www.zenml.io/llmops-database/forward-deployed-engineering-bringing-enterprise-llm-applications-to-production)，OpenAI 未公开发布过这组数字，引用时标二手 |
 | 2024 Q1 | 🌍 | Palantir 当季办了约 660 场 AIP Bootcamp，同季签下 87 个百万美元以上订单，客户数同比约 +42% | Bootcamp 取代长周期 pilot 成为增长主引擎 | ⚠️ **二手转述（媒体对财报会的报道），口径以 Palantir 财报为准** |
 | 2024 | 🌍 | Fractional AI 在旧金山成立（创始人 Chris Taylor、Eddie Siegel、Travis May，**非 Palantir 出身**） | 17 个月后被收购，是目前最快的一条「精品店 → 被巨头收编」路径 | [Fractional AI 官方新闻稿](https://www.fractional.ai/press-releases/the-ai-native-enterprise-services-firm-announces-acquisition-of-fractional-ai) |
 | 2024-10-16 | 🌍 | Nabeel Qureshi《Reflections on Palantir》登上 Hacker News，482 分 / 581 条评论 | **概念破圈的引爆点。** FDE 只是文中一节，但整篇把这个词带进主流视野 | [HN 讨论](https://news.ycombinator.com/item?id=41855006) |
@@ -72,29 +72,35 @@ timeline
 | 2026-01-27 | 🌍 | a16z 发表《Forward-deployed Job Titles》（Tom Hollands） | 元层讨论：职位名称的命名权 | [a16z](https://a16z.com/forward-deployed-job-titles/) |
 | 2026-02-10 | 🇨🇳 | 上海经信委「2026 年度 FDE 转型工程师专班」第一期开班，报名短期内达 200 人以上 | 从训甲方决策者扩展到训存量工程师 | 上海经信委官方公众号 |
 | 2026-03-05 | 🌍 | Sequoia 发表《Services: The New Software》（Julien Bek） | 「The next $1T company will be a software company masquerading as a services firm.」⚠️ 两条提醒：广泛流传的「70% is still a healthy margin」**不属于这篇文章**（原文全文无 "margin" 一词）；原文**也没有出现 forward deployed engineer 这个词**，它论证的是「服务本身值得风投投」，接到 FDE 上属于推论 | [sequoiacap.com](https://sequoiacap.com/article/services-the-new-software) |
+| 2026-03-09 | 🌍 | HFS Research（IT 服务业头部分析机构）发《Stop treating FDE as optional: Your AI Flywheel will not spin without it》 | 分析机构第一次把 FDE 定为企业必选项。金句 "LLMs accelerate. FDE operationalizes." | [hfsresearch.com](https://www.hfsresearch.com/research/fde-optional-ai-flywheel-spin/) |
 | 2026-03-10 | 🌍 | Bret Taylor（Sierra）在 Cheeky Pint 播客上讲清 outcome-based 合同结构 | 「按结果收费」目前最完整的一手口述 | [cheekypint.substack.com](https://cheekypint.substack.com/p/bret-taylor-of-sierra-on-ai-agents) |
+| 2026-03-12 | 🌍 | WSJ CIO Journal 刊出《The Hottest Job in Tech Isn't Very Glamorous》（记者 Isabelle Bousquette） | 主流财经媒体态度转向：从 FT 的「新热门工作」到「其实不光鲜」，只用了四个多月 | 日期取自 [英文维基百科词条](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer) 的引用条目（2026-09-06 核对）；⚠️ [原文](https://www.wsj.com/cio-journal/the-hottest-job-in-tech-isnt-very-glamorous-dc29ab3e)在付费墙后，正文未获取 |
 | 2026-03-18 | 🌍 | Edra AI 出 stealth：2,380 万美元 A 轮（Sequoia 领投），累计 3,000 万美元。创始人为 Palantir 的 co-heads of forward deployed AI engineering | Palantir FDE 直系创业的最新样本 | [TechCrunch](https://techcrunch.com/2026/03/18/two-palantir-veterans-just-came-out-of-stealth-with-30-million-and-a-sequoia-stamp-of-approval/) |
 | 2026-03-18 | 🌍 | Accenture 成立 Microsoft Forward Deployed Engineering Practice | 咨询巨头开始用这个岗位名 | 二手 |
 | 2026-03-23 | 🇨🇳 | 上海徐汇官方公众号发文《打通 AI 落地最后 1 公里！上海加快培育 FDE 新型技术人才》 | 区级政府开始做 FDE 人才培养项目 | 上海徐汇官方公众号 |
+| 2026-03-27 | 🌍 | Salesforce 官方博客公开自家 FDE 体系：2025-04 成立团队、承诺建 1,000 人队伍、编制为「1 名 deployment strategist + 2 名 FDE」驻一个客户约 3 个月、新人培养叫 "Ready in Six" | **来自千亿市值公司的第一份公开 FDE 组织设计说明**，比多数二手总结更具体 | [salesforce.com 博客（一手）](https://www.salesforce.com/ap/blog/forward-deployed-engineer/) |
 | 2026-04-15 至 17 | 🇨🇳 | **人社部社会保障能力建设中心 × 华为「AI-FDE 先锋人才计划」首期高管特训示范班**在北京举办，**免费**，对象是民营 500 强／龙头／专精特新企业高管与 CTO | 国家队入场。后在山东复制 | 人社部教育培训网通知，2026-03-27 |
 | 2026-04-28 | 🌍 | EY（英国及爱尔兰）设立 Forward Deployed Engineer 岗位；披露 EY.ai 累计投入超 10 亿美元 | CTO Preetham Peddanagari：「限制因素不再是野心或启动资金，而是专业 AI 工程能力和规模化执行能力」 | ey.com（一手） |
+| 2026-05-04 | 🌍 | **Anthropic 与 Blackstone、Hellman & Friedman、Goldman Sachs 宣布合建一家 AI 原生企业服务公司**（当时尚未命名），另有 General Atlantic、Leonard Green、Apollo、GIC、Sequoia 等参投 | 四大交付实体里最早宣布的一家。TechCrunch 同日以《Anthropic and OpenAI are both launching joint ventures for enterprise AI services》报道两家同月出手 | [Anthropic 官方](https://www.anthropic.com/news/enterprise-ai-services-company)；估值 15 亿美元口径见 [CNBC](https://www.cnbc.com/2026/05/04/anthropic-goldman-blackstone-ai-venture.html) |
+| 2026-05-06 | 🌍 | ServiceNow 与 Accenture 在 Knowledge 2026 大会联合发布 Forward Deployed Engineering 项目 | Accenture 的研究口径给了这一轮最常被引的一个词：只有 32% 的领导者报告持续的全企业 AI 影响，他们称之为 "delivery gap" | [Accenture 新闻稿](https://newsroom.accenture.com/news/2026/servicenow-and-accenture-launch-forward-deployed-engineering-program-to-scale-agentic-ai-across-the-enterprise) |
 | 2026-05-11 | 🌍 | **OpenAI 宣布成立 OpenAI Deployment Company**：19 家投资机构与咨询／系统集成商参与，TPG 领投，超 40 亿美元初始投资，**麦肯锡、Capgemini、Bain & Company 是股东**；通过收购 Tomoro 带来约 150 名 FDE | **交付被资本正式定价的标志性事件。** 官方公告明写资金用于「扩张运营并收购公司」 | [openai.com 公告](https://openai.com/index/openai-launches-the-deployment-company/) |
 | 2026-05-13 | 🌍 | 「Google 要招数百名 FDE 帮客户用 Gemini」的新闻引爆 X，当天多条 400+ 赞的帖子，Box CEO Aaron Levie 单帖 3,970 赞 | 话题传播的单日峰值。**新闻是引信，观点是燃料** | X 平台数据，2026-08-30 抓取 |
 | 2026-05-14 | 🌍 | IBM Consulting 推出 Forward Deployed Units（FDU） | **2026 年 FDE 组织形态最重要的一次重新定义**：「An FDU isn't a person; it's a pod.」「六人 pod 干三十人团队的活」 | [newsroom.ibm.com](https://newsroom.ibm.com) |
-| 2026-05-20 | 🌍 | Ode 收购 Fractional AI（成立仅 17 个月，约 100 名工程师），金额未披露 | 最快的一条「精品店 → 被收编」路径。入口是先进 PE 的投资组合公司做项目 | [Fractional AI 官方新闻稿](https://www.fractional.ai/press-releases/the-ai-native-enterprise-services-firm-announces-acquisition-of-fractional-ai) |
+| 2026-05-20 | 🌍 | 上述 Anthropic 合资公司（**当时尚未命名，7 月才叫 Ode with Anthropic**）收购 Fractional AI（成立仅 17 个月，约 100 名工程师），金额未披露 | 最快的一条「精品店 → 被收编」路径。入口是先进 PE 的投资组合公司做项目 | [Fractional AI 官方新闻稿](https://www.fractional.ai/press-releases/the-ai-native-enterprise-services-firm-announces-acquisition-of-fractional-ai) |
 | 2026-05-28 | 🌍 | The New Stack 刊出《Why OpenAI and Anthropic are hiring forward deployed engineer teams》 | 技术媒体的标准科普版本，也是中文圈转载最多的一篇 | [thenewstack.io](https://thenewstack.io/forward-deployed-engineers-ai/) |
 | 2026-05-29 | 🌍 | **Andrew Ng 在 The Batch 发表 FDE 专论** | 唯一有分量的反方：AI Engineer 岗位数会远大于 FDE；厂商中立性是客户的核心顾虑；这个角色会分化 | [deeplearning.ai](https://www.deeplearning.ai/the-batch/forward-deployed-engineers-and-the-future-of-ai-engineering) |
+| 2026-06-11 | 🌍 | **Databricks 官方博客宣布把 Professional Services 整体并入 Forward Deployed Engineering 组织**，披露 12 个月内服务 1,900+ 客户，具名案例含 JPMorgan Chase、Fox、Qualcomm | 唯一一篇讲「怎么把专业服务组织改造成 FDE 组织」的大厂官方文章。**JD 明写 FDE 是可计费（billable）的**，与 Palantir 把部署当研发投入的模式相反 | [Databricks 博客（一手）](https://www.databricks.com/blog/forward-deployed-engineering-delivering-business-outcomes-ai) |
 | 2026-06-12 | 🌍 | Mantel Group 发表《What "Forward Deployed" actually means, and why your team can already do it》 | 「你不用招，你内部已经有了」这一方写得最完整的一篇 | [mantelgroup.com.au](https://mantelgroup.com.au/what-forward-deployed-actually-means-and-why-your-team-can-already-do-it/) |
 | 2026-06-30 | 🌍 | **AWS 宣布投入 10 亿美元建 Forward Deployed Engineering 组织**，5–6 人一组 | 唯一把定价原则写进官方通稿的一家：「not billable hours」。⚠️ 但除这句定位话术外未给任何替代计价口径 | [About Amazon](https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers) |
 | 2026-06-30 | 🌍 | Natalie Meurer（Sierra）在 AI Engineer World's Fair 发表《The Dirty Secret of Forward Deployed Engineering》 | 「FDE 已死，FDE 万岁」论的原始出处；给出「看你怎么收费」这条判据 | [YouTube（2026-07-28 发布）](https://www.youtube.com/watch?v=Byv311hdoHE) |
 | 2026-07-02 | 🌍 | Microsoft 成立 Frontier Company（内部业务单元），25 亿美元内部承诺，约 6,000 人 | 四大交付实体之一 | 二手 |
-| 2026-07 | 🌍 | WSJ CIO Journal 刊出《The Hottest Job in Tech Isn't Very Glamorous》 | 主流财经媒体态度转向：从「新热门工作」到「其实不光鲜」，只用了八个月 | ⚠️ 正文付费墙未获取，标题经检索与 HN 投稿双向印证 |
-| 2026-07-15 | 🌍 | **Anthropic、Blackstone、Hellman & Friedman 宣布成立 Ode with Anthropic**，规模 15 亿美元（Anthropic 承诺 3 亿），班底为 Fractional AI | 四大交付实体之四。Anthropic CFO：「企业对 Claude 的需求显著超出任何单一交付模式」 | [Business Wire 通稿](https://www.businesswire.com/news/home/20260715205134/en/Anthropic-Blackstone-and-Hellman-Friedman-Introduce-Ode-with-Anthropic-an-Enterprise-AI-Services-Firm)；[TechCrunch](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/) |
+| 2026-07-15 | 🌍 | **5 月 4 日宣布的那家合资公司正式命名为 Ode with Anthropic**，规模 15 亿美元（Anthropic 承诺 3 亿），CEO Chris Taylor、CTO Eddie Siegel（原 Fractional AI 联创）；通稿披露 Anthropic 设有 Head of Forward Deployed Engineering, Americas（Garvan Doyle） | 四大交付实体之四。Anthropic CFO Krishna Rao：「企业对 Claude 的需求显著超出任何单一交付模式」 | [Business Wire 通稿](https://www.businesswire.com/news/home/20260715205134/en/Anthropic-Blackstone-and-Hellman-Friedman-Introduce-Ode-with-Anthropic-an-Enterprise-AI-Services-Firm)；[TechCrunch](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/) |
 | **2026-07-21** | 🇨🇳 | **北京市发改委等四部门印发《北京市关于加快智能体引领发展的若干措施》（京发改〔2026〕1185 号）**，7-23 召开发布会 | **FDE 进入中国省部级政策文件。** 原文：「支持模型服务商和行业企业等通过前沿部署工程师（FDE）等模式创新加速智能体应用落地，通过驻场共创、持续迭代反哺智能体能力提升。」 | [北京市政府官网全文](https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/t20260723_4781085.html)（2026-09-06 逐字核对） |
 | 2026-07 | 🇨🇳 | 山东省首期 FDE 前沿部署工程师培训班（省发改委 + 人社部社保能力建设中心统筹，华为、齐鲁工业大学、国家超算济南中心协办） | 人社部模式的省级复制 | 齐鲁工业大学公开信息 |
 | 2026-07 | 🇨🇳 | 亚信科技（01675.HK）按制造／商超零售／保险金融／交通物流四条行业线并行放「FDE Echo」岗，月薪 70–100K，JD 写明「协同内部 Delta 工程师团队」 | **中国公司整套照搬 Palantir 的 Echo/Delta 组织结构的最强证据** | 猎聘一手 JD，2026-07-29／30 发布，2026-08-30 抓取 |
 | 2026-07 | 🇨🇳 | 上海深度智联（克而瑞·易居系）自称组建「中国首支地产 FDE 团队」 | 行业垂直 FDE 团队的中国样本；JD 里的定义是目前中文最完整的一份 | 猎聘一手 JD，2026-08-11 更新 |
-| 2026-07-04 | 🌍 | Plank 发布 FDE Census：1,206 个在招岗位、分布在 669 家公司；657 家公司合计 968 个岗位（多数每家只招 1–2 人） | 目前方法论最透明、数据开放（CC BY 4.0）的市场普查。**需求极度分散** | [joinplank.com](https://joinplank.com/fde-job-market) |
+| 2026-07-04 | 🌍 | Plank FDE Census 当时的快照：1,206 个在招岗位、分布在 669 家公司；657 家公司合计 968 个岗位（多数每家只招 1–2 人） | 目前方法论最透明、数据开放（CC BY 4.0）的市场普查。**需求极度分散**。⚠️ 这是 7 月快照，**全库主口径是 2026-09-04 那次普查（982 岗 / 462 家 / 中位 base 18.8 万美元）**，见 [../09-now/README.md](../09-now/README.md) | [joinplank.com](https://joinplank.com/fde-job-market) |
+| **2026-08-03** | 🌍 | **Palantir 2026 财年第二季度财报电话会**：营收同比 +93%，美国商业同比 +149%，调整后毛利率 86%。管理层把 FDE 直接当竞争壁垒讲，原话 *"Only Palantir has FDEs. Everyone else has sparkling sales engineers."*，并披露一次 bake-off 中用 agent swarm 拿下 1,000 万美元 ACV 合同 | **FDE 第一次被写进一家上市公司的竞争叙事里当护城河讲。**⚠️ 注意口径：Palantir FY2025 10-K 全文里 "forward deployed" 出现 0 次，这些是电话会上的管理层表述，不是财报披露项 | [Motley Fool 电话会实录](https://www.fool.com/earnings/call-transcripts/2026/08/10/palantir-pltr-q2-2026-earnings-call-transcript/)；财务数据以 [Palantir IR Q2 2026 Business Update](https://investors.palantir.com/) 与 10-Q 为准 |
 | 2026-08-11 | 🌍 | a16z GP Sarah Wang 在 X 转述 Palantir CTO Shyam Sankar 的原话："FDEs eat pain and excrete product." | 这一轮传播里最有画面感的一句 | X 平台，2026-08-30 抓取 |
 | 2026-08-14 | 🌍 | 英文维基百科 Forward Deployed Engineer 词条最后编辑（仍为 stub） | 概念完成制度化的一个标志 | [Wikipedia](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer) |
 | 2026-08-16 | 🇨🇳 | 首期「大学生 FDE 先锋人才」培训班结业典礼（产教融合 30 人论坛、大湾区产教联盟，湖南郴州） | FDE 培养下沉到在校生 | 公众号「产教融合联盟」（自述） |
@@ -102,11 +108,13 @@ timeline
 | 2026-08-19 | 🇨🇳 | 能科科技（603859.SH）公众号发文《能科科技：聚力 FDE，打一场工业 AI 深度交付的"硬仗"》 | A 股上市工业软件公司公开转向 FDE 赛道 | 能科科技官网与公众号 |
 | **2026-08-20** | 🇨🇳 | **《企业级前线部署工程（FDE）能力成熟度模型》首次研讨会**在北京召开，汇集 50 余家单位专家 | **中国 FDE 标准话语权的争夺现场。** 牵头单位未公开获取到，标准仍在起草阶段 | 华微软件公众号等参会方通报，2026-08-24 |
 | 2026-08-20 | 🌍 | Ode 收购第二家精品店 Casper Studios（约十来人，客户含 Netflix、Pepsi），金额未披露 | **十来人的小团队也能被十亿美元级实体买走，退出不需要先做到 100 人** | casperstudios.com 官网收购横幅；二手报道 |
-| **2026-08-24** | 🇨🇳 | **Datawhale「2026 长三角 FDE 联合行动」杭州首站开班**。原定 20 人的闭门会收到数百份报名；到场 20 家企业中 13 家营收过亿，近七成由创始人／董事长／CEO 本人到场 | 开源社区路线，也是目前唯一非商业化的系统性供给 | 知乎公开报道，2026-08 下旬 |
+| **2026-08-24** | 🇨🇳 | **Datawhale「2026 长三角 FDE 联合行动」杭州首站**在杭州云谷中心开班。原定 20 人的闭门会收到数百份报名；到场 20 家企业中 13 家营收过亿，近七成由创始人、董事长、CEO 或总经理亲自带队 | 开源社区路线，也是目前唯一非商业化的系统性供给 | [Datawhale 文章，新浪财经转载，2026-09-01](http://finance.sina.com.cn/wm/2026-09-01/doc-iniqixxn4721957.shtml) |
+| 2026-08-26 | 🇨🇳 | 长三角 FDE 联合行动**上海站**，上海市虹口区科技和经济委员会指导，上海交大安泰经管学院、虹口隐形冠军企业促进中心、商汤科技等联合支持。原定只邀 20 家企业的闭门班收到超过 100 家报名，最终入选 20 家营收均在 2,000 万元以上 | 三站里报名倍率最高的一站 | 同上 |
 | 2026-08-26 至 29 | 🇨🇳 | 范冰（XDash）开源书《前线部署工程师》在 fde4.ai 与 GitHub 公开，版本 v1.0.24；GitHub 4,434 star / 524 fork（2026-08-30 抓取）；配套课程标价 ¥299，当时尚未正式开售 | 中文世界体量最大的 FDE 系统性材料 | [fde4.ai](https://fde4.ai)；GitHub API，2026-08-30 |
 | **2026-08-28** | 🇨🇳 | **武汉东湖高新区（光谷）发布「FDE+智能体」培训工程**，3 年培育超 1000 名，与 3551 人才政策及「千企首席 AI 官（CAIO）」计划绑定 | 目前国内含金量最高的一条 FDE 证书路径 | 中国光谷、极目新闻、九派新闻，2026-08-28 |
 | 2026-08-30 | 🌍 | Palantir 公开职位接口显示：307 个在招岗位中 74 个含「Forward Deployed」（24%），而 FDE 在存量员工中占比约 12% | **在招占比高于存量占比——Palantir 在加码而不是收缩** | [api.lever.co](https://api.lever.co/v0/postings/palantir) 抓取；存量占比估算来自 Tomasz Tunguz，2026-07-07 |
-| 2026-09 上旬 | 🇨🇳 | Datawhale FDE 企业 AI 落地班南京站收官（江苏人工智能国际人才创新港，建邺河西中央科创区 + 南京阿里中心 + Datawhale 三方共建平台首场活动） | 长三角三站联动完成 | [南京市建邺区人民政府官网](http://www.jianye.gov.cn/) |
+| 2026-08-28 | 🇨🇳 | 长三角 FDE 联合行动**南京站**在建邺区首次举办（江苏人工智能国际人才创新港，河西中央科创区 + 南京阿里中心 + Datawhale 三方共建的「Datawhale Open College·南京」平台揭牌首场活动） | 杭沪宁三站联动完成。这一条由**区级政府官网**发布，是这条线证据强度最高的一条 | [南京市建邺区人民政府官网](http://www.jianye.gov.cn/) |
+| **2026-09-04** | 🌍 | **Plank 发布第一方 FDE 岗位普查：982 个在招岗位、462 家公司**；披露薪酬的 292 个岗位 base 中位数 18.8 万美元（种子期 15 万到前沿实验室 24.3 万）；沿海比内陆高 21%；59% 的招聘公司处于种子轮到 A 轮 | **本库岗位数据的主口径。** 数据以 CC BY 4.0 开放。⚠️ 发布方自己卖 FDE 外包，注意利益相关 | [joinplank.com/fde-job-market](https://joinplank.com/fde-job-market) |
 | **2026-09-06** | 🇨🇳 | **「2026 长三角 AI 场景创新论坛暨 FDE 人才专精培育计划」在上海交通大学徐汇校区举行，发布首批 FDE 100 人名单、FDE 100 案例、10×100 首批场景清单；交大安泰经管学院与 Datawhale 签署战略合作** | 中国第一个成建制的 FDE 人才认定与案例库发布 | 新浪财经转载 Datawhale 公众号，2026-09-01 前后 |
 
 ## 三、几条读年表时的提醒
@@ -114,7 +122,8 @@ timeline
 1. **2026 年 5 至 7 月是分水岭**。OpenAI、Anthropic、AWS、Microsoft 在三个月内成立各自的交付实体，Plank 统计的合计承诺资本超过 90 亿美元。在此之前 FDE 是一个岗位，在此之后它是一个有独立资产负债表的产业。
 2. **中国线比英文材料想象的早**。上海首期 FDE 培训班（2025-11-29）早于绝大多数中文自媒体的 FDE 内容，也早于中文开源书 8 个月以上。**中国路径的驱动力是政策，不是自媒体。**
 3. **收购金额全部未披露**。Fractional AI、Tomoro、Casper Studios、Northslope 四笔交易没有任何公开估值锚点。任何声称知道这些金额的说法都应存疑。
-4. **本表中标注「二手」「待核实」的条目请勿直接引用为事实**，包括：Shyam Sankar 的命名归属、Palantir Bootcamp 的商业转化数字、上海电信 FDE 团队、北京政策文件中 FDE 那一句的确切表述、WSJ 文章正文观点。
+4. **本表中标注「二手」「待核实」的条目请勿直接引用为事实**，包括：Shyam Sankar 的命名归属、Palantir Bootcamp 的商业转化数字、OpenAI FDE 团队「2 → 39 → 52 人」这组数字、上海电信 FDE 团队、WSJ 文章正文观点。⚠️ **北京京发改〔2026〕1185 号里 FDE 那一句已在 2026-09-06 回北京市政府官网全文逐字核对，不再属于待核实**，逐字表述见本表 2026-07-21 行与 [china-lineage.md](china-lineage.md) 第二节。
+5. **岗位数量口径以最新一次第一方普查为准。** 本表 2026-07-04 那行是 Plank 当时的快照（1,206 岗 / 669 家）；**全库主口径是 Plank 2026-09-04 普查：982 个在招岗位、462 家公司、披露薪酬的 292 个岗位 base 中位数 18.8 万美元**（见 [../09-now/README.md](../09-now/README.md)）。领英「42 倍」（2023→2025 新增岗位倍数）与 Indeed「超 700%」只作辅助口径，引用必须带出处与时间窗。
 
 ## 延伸阅读
 

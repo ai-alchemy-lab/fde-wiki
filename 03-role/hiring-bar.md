@@ -16,6 +16,9 @@ FDE 的面试信息里有大量二手转述。本页每条信息都标一个等�
 | 🟢 **一手** | 公司官方招聘页、官方博客、当事人署名叙述 | Palantir / OpenAI / Anthropic 的 JD 原文；Palantir 官方博客；Nabeel Qureshi 的博客与播客 |
 | 🟡 **可溯源的转述** | 培训机构、媒体基于公开信息的整理，能点开核对 | 面试备考平台对 loop 的拆解；课程大纲里的题库描述 |
 | 🔴 **匿名/无法核实** | 论坛、匿名爆料、机构营销话术 | 本页明确标注，且不作为结论依据 |
+| ⬜ **未获取** | 本轮调研没有取到可核实的公开材料 | 直接写「未获取」，不推测、不补全 |
+
+候选人视角的同一套标注见 [../08-career/interview-prep.md](../08-career/interview-prep.md)，两页用同一个四档口径，方便对照阅读。
 
 ## 一、Palantir：形式最稳定、公开信息最多的一家
 
@@ -94,7 +97,7 @@ Palantir 故意打两极分化的旗号（"Save the Shire"，强调国防、军�
 
 该页给的建议是：「**Practice the customer-facing rounds — they decide FDE offers more often than the coding does.**」（练客户侧那几轮，它们决定 FDE offer 的频率高于编码轮。）
 
-⚠️ **这是面试培训机构的整理，不是 OpenAI 官方发布**。它与 JD 内容自洽（JD 确实强调 eval、客户面对面、模糊情境），但轮次数量和顺序**无官方确认**。同一页给出的薪资口径（base $153K–$325K）也与本库 2026-09-06 直接从 OpenAI 招聘接口读到的区间（FDE $185K–$300K、FDSWE $185K–$325K）不完全一致，说明它可能混合了不同岗位与不同时间点的数据。（[tryexponent.com/jobs/fde/openai](https://www.tryexponent.com/jobs/fde/openai)）
+⚠️ **这是面试培训机构的整理，不是 OpenAI 官方发布**。它与 JD 内容自洽（JD 确实强调 eval、客户面对面、模糊情境），但轮次数量和顺序**无官方确认**——[../08-career/interview-prep.md](../08-career/interview-prep.md) 因此把这几家的面试流程整体记为「未获取一手」，只保留这里的 🟡 记录作为参考，不当结论用。同一页给出的薪资口径（base $153K–$325K）也与本库 2026-09-06 直接从 OpenAI 招聘接口读到的区间（FDE $185K–$300K、FDSWE $185K–$325K）不完全一致，说明它可能混合了不同岗位与不同时间点的数据。（[tryexponent.com/jobs/fde/openai](https://www.tryexponent.com/jobs/fde/openai)）
 
 值得记一笔的是：Exponent 已经上线了 "**Forward Deployed (Beta)**" 课程，导航里与 PM / SWE / System Design 并列，文案是 "Prep for FDE loops at Anthropic, OpenAI, Palantir, and more"。**这是第一个把 FDE 做成正式面试品类的备考平台**——本身就是这个岗位已经标准化的信号。🟢（官网导航，2026-09-06 访问）
 
@@ -136,13 +139,15 @@ Palantir 故意打两极分化的旗号（"Save the Shire"，强调国防、军�
 
 中文站 FDE 百科（[fdebaike.com](https://fdebaike.com/)，页面标注 Published Time: 2026-08-31）把交付方法论压缩成五个可以当场问出口的问题，每一个都可以直接当面试题用：
 
-| 关 | 阶段 | 守关问题（原文） |
-|---|---|---|
-| 01 | 驻场 | 「这个痛点是你亲眼看到的，还是会议室里听来的？」 |
-| 02 | 诊断 | 「你选的切口是『最容易赢』，还是『老板最想赢』？」 |
-| 03 | 搭建 | 「两周内，业务部门明天上班能点开用的东西在哪？」 |
-| 04 | 交付 | 「省的人时、涨的产出，财务能对出账吗？」 |
-| 05 | 赋能 | 「你撤场一个月后，他们自己能转起第二个场景吗？」 |
+| 关 | 阶段 | 关名 | 守关问题（原文） |
+|---|---|---|---|
+| 01 | 驻场 | 痛点关 | 「这个痛点是你亲眼看到的，还是会议室里听来的？」 |
+| 02 | 诊断 | 切口关 | 「你选的切口是『最容易赢』，还是『老板最想赢』？」 |
+| 03 | 搭建 | 原型关 | 「两周内，业务部门明天上班能点开用的东西在哪？」 |
+| 04 | 交付 | 算账关 | 「省的人时、涨的产出，财务能对出账吗？」 |
+| 05 | 赋能 | 自转关 | 「你撤场一个月后，他们自己能转起第二个场景吗？」 |
+
+同一张表在 [../08-career/interview-prep.md](../08-career/interview-prep.md) 第 3.2 节按候选人的自查角度重排，关名与问题原文一致。
 
 ### 3.5 ⚠️ 一个必须处理的反对意见 🟡
 
@@ -214,6 +219,7 @@ Palantir 故意打两极分化的旗号（"Save the Shire"，强调国防、军�
 - 本库：[competency-model.md](competency-model.md) —— 题库按它的四维组织，先看模型再看题
 - 本库：[role-variants.md](role-variants.md) —— 你要面的那家公司属于哪个变体，门槛差别很大
 - 本库：[compensation-and-market.md](compensation-and-market.md) —— 拿到 offer 之后的定价参考
+- 本库：[../08-career/interview-prep.md](../08-career/interview-prep.md) —— 同一件事的候选人视角：怎么练、怎么反问、四周准备计划。本页写「怎么打分」，那页写「怎么准备」，两页对着读
 - 本库：[../08-career/](../08-career/) —— 简历、入行路线与课程选择
 - 库外：[Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir)（Nabeel Qureshi，2024-10-15）—— 面 Palantir 之前值得读完的一手长文
 

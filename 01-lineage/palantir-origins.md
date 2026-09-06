@@ -143,7 +143,7 @@ Nabeel 给的机制解释是：FDE 是「政治嗅觉 + 写代码速度」的罕
 - 本库：[../00-start/glossary.md](../00-start/glossary.md)——Delta、Echo、Ontology、AIP 等术语定义
 - 库外：[Reflections on Palantir](https://nabeelqu.co/reflections-on-palantir/)（Nabeel Qureshi，2024）——八年 FDE 的一手复盘，读 FDE 只读一篇就读这篇
 - 库外：[Understanding Forward Deployed Engineering](https://www.barry.ooo/posts/fde-culture)（Barry McCardel）——最有分量的泼冷水视角，讲清楚了这个模式的真实代价
-- 库外：[Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-3e2d20b2c700)（Palantir 官方，2019）——官方对自家工程组织的系统自述
+- 库外：[Dev versus Delta](https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87)（Palantir 官方，2019）——官方对自家工程组织的系统自述
 
 ## 来源
 
@@ -151,7 +151,7 @@ Nabeel 给的机制解释是：FDE 是「政治嗅觉 + 写代码速度」的罕
 2. Palantir，AIP 产品页（AIP 定位）。https://www.palantir.com/platforms/aip/
 3. Nabeel S. Qureshi，《Reflections on Palantir》，2024 年秋（公司规模、FDE/PD 分工、Magritte/Contour/Workshop、Airbus、毛利率对比、YC 创始人对比、无头衔制、蝙蝠信号、入职书单）。https://nabeelqu.co/reflections-on-palantir/
 4. Lenny's Podcast，《How Palantir built the ultimate founder factory》，嘉宾 Nabeel Qureshi，2025 年（PM 创业比例、25 人 cohort、Gotham/Foundry 双线、FDSE 与 DS 招聘差异、Shyam Sankar 的三个月规定、Airbus 目标表述、迭代节奏）。https://www.lennysnewsletter.com/p/inside-palantir-nabeel-qureshi
-5. Bruno Pontes Soares Rocha，《Dev versus Delta: Demystifying Engineering Roles at Palantir》，Palantir 官方博客，2019-04-08（Dev/Delta 定义、Delta 命名来自北约字母表、代码回流协作协议）。https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-3e2d20b2c700
+5. Bruno Pontes Soares Rocha，《Dev versus Delta: Demystifying Engineering Roles at Palantir》，Palantir 官方博客，2019-04-08（Dev/Delta 定义、Delta 命名来自北约字母表、代码回流协作协议）。https://blog.palantir.com/dev-versus-delta-demystifying-engineering-roles-at-palantir-ad44c2a6e87
 6. Palantir 官方博客，《A Day in the Life of a Palantir Forward Deployed Software Engineer》，2020-11-02（FDSE 内部叫 Delta、一个客户多种能力、工程纪律、前线反哺）。https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1
 7. Palantir 官方博客，《A Day in the Life of a Palantir Deployment Strategist》，2022-03-08（DS 内部代号 Echo、Echo+Delta 配对、三份日程表、4–12 周 pilot 时长）。https://blog.palantir.com/a-day-in-the-life-of-a-palantir-deployment-strategist-951cb59a5a96
 8. Palantir 官方博客，《Deploying Full Spectrum AI in Days: How AIP Bootcamps Work》，2023-10-12（一到五天承诺、六条原则、十一类用例）。https://blog.palantir.com/deploying-full-spectrum-ai-in-days-how-aip-bootcamps-work-21829ec8d560

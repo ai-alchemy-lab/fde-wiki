@@ -63,6 +63,8 @@ Palantir 官网 [bootcamp 页](https://www.palantir.com/bootcamp/)公开的只�
 
 **官网没有逐日议程、没有价格、没有公开报名条件。** 任何更细的议程都来自第三方或合作伙伴文档，引用时应标明层级。
 
+另外注意官方有两种并存的时长口径：官网页面写「5 days」，2023-10-12 的官方博客原文写的是「one to five days」（一到五天）。本页第 1.3 节引的「训练营 1 到 5 天」用的是博客口径，两版对照见 [delivery-lifecycle.md](delivery-lifecycle.md) 第五节。
+
 ### 2.2 官方博客给的六条设计原则
 
 Palantir 官方博客《Deploying Full Spectrum AI in Days: How AIP Bootcamps Work》给出的设计原则可以概括为六条，每一条都对着一个具体失败模式：
@@ -224,7 +226,7 @@ Palantir 前线的经典编制是两个人：FDSE（管造）与 Deployment Stra
 
 ## 六、demo 与 production 的差别
 
-一个能演示的东西和一个能上生产的东西，中间隔着的不是「再优化一下」，是一组结构性的差别。
+一个能演示的东西和一个能上生产的东西，中间隔着的不是「再优化一下」，是一组结构性的差别。下表是速查版，完整的生产化清单（监控、回退、权限、成本上限、SLA、交接）见 [../05-practice/demo-to-production.md](../05-practice/demo-to-production.md)。
 
 | 维度 | demo | production |
 |---|---|---|
@@ -279,7 +281,8 @@ MVD 阶段的成本侧不只有人天。运行成本（token、向量库、运�
 - [deployment-and-adoption.md](deployment-and-adoption.md)：造完之后怎么让人用起来
 - [value-accounting.md](value-accounting.md)：成本与收益怎么算，怎么向决策者汇报
 - [frameworks-compared.md](frameworks-compared.md)：各家方法论在「造」这一段的差异
-- [../06-toolbox/README.md](../06-toolbox/README.md)：agent 开发栈与工具选型
+- [../06-toolbox/agent-dev-stack.md](../06-toolbox/agent-dev-stack.md)：编码 agent、agent 框架、低代码平台、MCP 生态四层的选型
+- [../05-practice/demo-to-production.md](../05-practice/demo-to-production.md)：本页第六节那张 demo / production 对照表在生产化环节的完整展开
 - [../00-start/glossary.md](../00-start/glossary.md)：MVD、POC、Ontology、Eval 等术语定义
 - Ryan Singer《Shape Up》（Basecamp，2019，全书免费）：固定时间、可变范围与断路器规则的原始出处，<https://basecamp.com/shapeup>
 - Alistair Cockburn "Start with a Walking Skeleton"（收录于《97 Things Every Software Architect Should Know》）：端到端最窄链路的经典表述，<https://www.oreilly.com/library/view/97-things-every/9780596800611/ch60.html>

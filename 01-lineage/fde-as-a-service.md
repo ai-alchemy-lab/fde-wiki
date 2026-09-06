@@ -29,7 +29,7 @@ flowchart LR
 | 项目 | 数据 | 来源 |
 |---|---|---|
 | Series B | **1.75 亿美元，18 亿美元投后估值**，2025-09 | [Fenwick（交易律所，一手）](https://www.fenwick.com/insights/experience/fenwick-represents-distyl-ai-in-175m-series-b-funding-at-1-8b-valuation) |
-| 领投／跟投 | Khosla Ventures、Lightspeed 联合领投；Coatue、Dell Technologies Capital、DST Global 跟投 | [Crunchbase News](https://news.crunchbase.com/ai/distyl-raises-valuation-175m-seriesb/) |
+| 参与方 | Lightspeed Venture Partners、Khosla Ventures、DST Global、Coatue、Dell Technologies Capital；官方通稿未指明领投方（Crunchbase News 写 Khosla 与 Lightspeed 联合领投，与通稿口径不同，以通稿为准） | [PR Newswire 通稿，2025-09-23](https://www.prnewswire.com/news-releases/distyl-ai-raises-175-million-at-1-8-billion-valuation-to-help-global-enterprises-become-ai-native-302564270.html)；[Crunchbase News](https://news.crunchbase.com/ai/distyl-raises-valuation-175m-seriesb/) |
 | 累计融资 | 约 2.02 亿美元 | 二手汇总 |
 | 合同结构 | outcome-based，多年期，单合同「tens of millions of dollars over several years」 | [Channel Dive](https://www.channeldive.com/news/billion-dollar-ai-startup-distyl-ai-openai-azure-anthropic/802806/) |
 | 交付周期 | 三个月内上生产 | 二手 |
@@ -118,7 +118,7 @@ flowchart LR
 
 | 精品店 | 所在地 | 成立 | 被收时规模 | 买方 | 时间 | 金额 |
 |---|---|---|---|---|---|---|
-| Fractional AI | 旧金山 | 2024 | 约 100 名工程师 | Ode with Anthropic | 2026-05 | **未披露** |
+| Fractional AI | 旧金山 | 2024 | 约 100 名工程师 | Ode with Anthropic（收购时该合资公司**尚未命名**，7 月才定名） | 2026-05-20 | **未披露** |
 | Tomoro | 爱丁堡 / 伦敦 | 2023 | 约 150 名 FDE | OpenAI Deployment Company | 2026-05-11 | **未披露** |
 | Casper Studios | 美国 | 约 2022 | 十来人（另有 41 人的二手说法，未核实） | Ode with Anthropic（第二笔） | 2026-08-20 | **未披露** |
 | Northslope | 美国 | 未找到 | 「hundreds of engineers」 | OpenAI | 2026 | **未披露** |

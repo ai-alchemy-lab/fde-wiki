@@ -5,7 +5,7 @@ updated: 2026-09-06
 
 # 订阅源清单
 
-> 给想长期跟住 FDE（Forward Deployed Engineer，前沿部署工程师）这个话题的人：一份可以直接照着配的订阅清单，含 newsletter、播客、YouTube、公众号、知乎、小宇宙、社区、招聘源、论文源，以及一套用 RSS + agent 自动汇总的做法。
+> 给想长期跟住 FDE（Forward Deployed Engineer，前线部署工程师）这个话题的人：一份可以直接照着配的订阅清单，含 newsletter、播客、YouTube、公众号、知乎、小宇宙、社区、招聘源、论文源，以及一套用 RSS + agent 自动汇总的做法。
 
 **先说结论**：这个话题的一手信息高度集中。只订 5 个源能覆盖大约七成，订三十个源只会让你什么都看不完。下面第一节给的就是那 5 个。
 
@@ -226,7 +226,7 @@ FDE 不是一个学术概念，直接搜 "forward deployed engineer" 在 arXiv �
 
 ```
 你是 FDE 话题的情报员。今天是 {{DATE}}。请汇总最近 7 天与 Forward Deployed Engineer
-（FDE，前沿部署工程师）相关的新增信息，输出一份周报。
+（FDE，前线部署工程师）相关的新增信息，输出一份周报。
 
 检索范围（按优先级）：
 1. 官方源：Palantir / Anthropic / OpenAI / AWS / Google Cloud / Salesforce 的官方博客、

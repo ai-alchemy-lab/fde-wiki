@@ -77,4 +77,6 @@ FDE 在 2026 年至少有三种形态，读的东西不一样：
 
 - [术语表](glossary.md)
 - [FAQ](faq.md)
+- [常见误传纠错](myths-and-misquotes.md)——写文章、做课、做汇报引用 FDE 数字之前先过一遍
+- [09 最新动态](../09-now/README.md)——本页链到的市场、薪酬、工具类页面过期后从这里找更新
 - [本库设计文档](../meta/design.md)

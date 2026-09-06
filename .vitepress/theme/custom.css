@@ -1,0 +1,43 @@
+/* FDE Wiki 主题微调：蓝黑主色、更舒服的中文正文、表格可横向滚动 */
+:root {
+  --vp-c-brand-1: #1f6feb;
+  --vp-c-brand-2: #1a5fd0;
+  --vp-c-brand-3: #164fb0;
+  --vp-c-brand-soft: rgba(31, 111, 235, 0.14);
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #1f6feb 20%, #0ea5a4 80%);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #1f6feb55 40%, #0ea5a455 60%);
+  --vp-home-hero-image-filter: blur(56px);
+  --vp-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+}
+.dark {
+  --vp-c-brand-1: #6ea8fe;
+  --vp-c-brand-2: #4d8ef5;
+  --vp-c-brand-3: #2f74e0;
+  --vp-c-brand-soft: rgba(110, 168, 254, 0.16);
+}
+.vp-doc {
+  font-size: 16px;
+  line-height: 1.85;
+}
+.vp-doc p { margin: 14px 0; }
+.vp-doc h2 { margin-top: 44px; padding-top: 22px; }
+.vp-doc h3 { margin-top: 30px; }
+.vp-doc blockquote {
+  border-left: 3px solid var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  padding: 10px 16px;
+  border-radius: 0 8px 8px 0;
+}
+.vp-doc blockquote p { color: var(--vp-c-text-1); }
+.vp-doc table { display: table; width: 100%; font-size: 14px; }
+.vp-doc .table-wrap, .vp-doc table { overflow-x: auto; }
+.vp-doc th { background: var(--vp-c-bg-soft); white-space: nowrap; }
+.vp-doc td, .vp-doc th { padding: 8px 12px; vertical-align: top; }
+.vp-doc hr { margin: 36px 0; }
+.vp-doc .mermaid { margin: 24px 0; text-align: center; }
+.VPFeature .icon { font-size: 26px; }
+.VPHome .wiki-intro { max-width: 1152px; margin: 48px auto 0; padding: 0 24px; }
+@media (min-width: 960px) { .VPHome .wiki-intro { padding: 0 64px; } }
+.wiki-intro h2 { font-size: 22px; margin: 36px 0 12px; }
+.wiki-intro li { margin: 6px 0; line-height: 1.8; }

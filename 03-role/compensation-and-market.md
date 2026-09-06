@@ -85,10 +85,10 @@ Bloomberry 对 1,000 条 FDE JD 的分析给出三个结构性事实：
 
 | 数字 | 口径 | 一手出处链条 |
 |---|---|---|
-| **643 → 5,330，+729%** | Indeed 平台上 FDE 岗位数，2025 年 4 月 → 2026 年 4 月 | Indeed 数据 → Business Insider 报道（2026-05）→ 中文侧由智东西编译，[腾讯新闻，2026-05-19](https://new.qq.com/rain/a/20260519A03C8000) |
+| **643 → 5,330，+729%** | Indeed 平台上 FDE 岗位数指数，2025 年 4 月 → 2026 年 4 月 | Indeed 数据 → Business Insider 报道（2026-05）→ 中文侧由智东西编译，[腾讯新闻，2026-05-19](https://new.qq.com/rain/a/20260519A03C8000)。Plank《FDE Job Market》转引同一组指数，[../08-career/job-market-and-jds.md](../08-career/job-market-and-jds.md) 第一节按 Plank 口径引用，数字相同 |
 | **42 倍** | FDE 新增岗位数量 2023 → 2025 的增长倍数（同期 AI 工程师岗位增长 13 倍） | **领英 2026 年 1 月《全球劳动力市场趋势洞察报告》** → 中新经纬 → [财联社，2026-06-05](https://www.163.com/dy/article/KUM2DSGT05198CJN.html) |
 
-**「42 倍」这个数字在中文圈流传极广但长期没人给出处，本页把它追到了源头：它来自领英 2026 年 1 月的报告，同一份报告称过去两年企业新增了至少 130 万个 AI 相关岗位。** 引用时请按「领英报告，经中新经纬/财联社转述」的口径写，本库未直接取得领英报告原文。
+**「42 倍」这个数字在中文圈流传极广但长期没人给出处，本页把它追到了源头：它来自领英 2026 年 1 月的报告，同一份报告称过去两年企业新增了至少 130 万个 AI 相关岗位。** 引用时请按「领英报告，经中新经纬/财联社转述」的口径写，本库未直接取得领英报告原文。另有一份中文机构报告也被转述为含这个数字，本库同样未能在原文里定位到，见 [../02-canon/industry-reports.md](../02-canon/industry-reports.md)。
 
 ⚠️ 财联社那篇把 FDE 译成「**前端**部署工程师」，是误译，容易与前端开发混淆。
 
@@ -96,7 +96,7 @@ Bloomberry 对 1,000 条 FDE JD 的分析给出三个结构性事实：
 
 - Wikipedia 已立词条（2026-08-14 最后编辑，仍是 stub），引用源为 WSJ / CNBC / MarketWatch / The New Stack。
 - GitHub 上以 "forward deployed engineer" 为主题的仓库约 **388 个**，绝大多数创建于 2026 年。
-- 2026-09-06 各公司公开招聘接口读数：Databricks 869 个开放岗位中交付相关约 137 个；OpenAI 779 个中 62 个；Anthropic 594 个中 41 个；Palantir 310 个中 Forward Deployed / Deployment Strategist 家族合计约 110 个（约占全站 35%）。
+- 2026-09-06 各公司公开招聘接口读数（[脉络章](../01-lineage/palantir-origins.md) 用的是 2026-08-30 的另一口径：Palantir 307 个岗位中 74 个含 Forward Deployed 字样，约 24%，不含 Deployment Strategist；两组数字日期与口径都不同，不要并列比较）：Databricks 869 个开放岗位中交付相关约 137 个；OpenAI 779 个中 62 个；Anthropic 594 个中 41 个；Palantir 310 个中 Forward Deployed / Deployment Strategist 家族合计约 110 个（约占全站 35%）。
 
 ### 3.3 一个必须写进来的反向信号 🟢
 
@@ -206,6 +206,7 @@ Bloomberry 对 1,000 条 FDE JD 的分析给出三个结构性事实：
 - 本库：[role-variants.md](role-variants.md) —— 薪资差异的根源是变体差异，先看清你要去的是哪一种
 - 本库：[what-is-an-fde.md](what-is-an-fde.md) —— 命名陷阱与外包陷阱的识别方法
 - 本库：[hiring-bar.md](hiring-bar.md) —— 谈薪之前先过面试
+- 本库：[../08-career/job-market-and-jds.md](../08-career/job-market-and-jds.md) —— 同一批薪酬数据的求职者视角，另附具体公司与岗位样本、汇报线与驻场比例。两页口径一致：一手 JD 读数 > 聚合站 > 机构自报
 - 本库：[../08-career/](../08-career/) —— 入行路线与转岗成本
 - 本库：[../09-now/](../09-now/) —— 这些数字什么时候该更新
 - 库外：[Plank Research · State of FDE](https://joinplank.com/state-of-fde) —— 目前唯一一份公开的 FDE 岗位市场年度报告

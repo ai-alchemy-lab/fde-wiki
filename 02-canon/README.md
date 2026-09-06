@@ -5,21 +5,22 @@ updated: 2026-09-06
 
 # 原典与学术
 
-> 给想把 FDE（Forward Deployed Engineer，前向部署工程师）这件事从头读明白的人。这一章不讲方法怎么做，只回答一个问题：这个领域里已经写下来的东西，哪些值得读，按什么顺序读。方法论在 [04-methodology](../04-methodology/README.md)，实践清单在 [05-practice](../05-practice/README.md)。
+> 给想把 FDE（Forward Deployed Engineer，前线部署工程师）这件事从头读明白的人。这一章不讲方法怎么做，只回答一个问题：这个领域里已经写下来的东西，哪些值得读，按什么顺序读。方法论在 [04-methodology](../04-methodology/README.md)，实践清单在 [05-practice](../05-practice/README.md)。
 
 FDE 这个词在 2024 年之前基本只在 Palantir 内部和它的离职者圈子里流通，2025 到 2026 年被前沿实验室、云厂商和媒体接力放大之后，材料一下子变得很多，但质量差距极大。同一句比喻（a16z 的「企业买 AI 就像你奶奶拿到一台 iPhone」）会在几十篇文章里出现，同一组数字（MIT 的 95%、FT 的 800%）会被反复引用而不回原始报告。这一章的作用是把一手材料和二手转述分开，标清每份材料的作者身份、发表日期和证据强度。
 
-## 四页各是什么
+## 六页各是什么
 
 | 页面 | 收什么 | 不收什么 | 谁维护 |
 |---|---|---|---|
-| [essential-reading.md](essential-reading.md) | 单篇文章、随笔、官方博客、机构短报告。约 30 篇，每篇给作者、日期、链接、核心论点、适合谁读、评级 | 成书、学术论文、播客视频 | 本章 |
+| [essential-reading.md](essential-reading.md) | 单篇文章、随笔、官方博客、机构短报告。34 篇，每篇给作者、日期、链接、核心论点、适合谁读、评级 | 成书、学术论文、播客视频 | 本章 |
 | [books.md](books.md) | 成体系的书。分「FDE 直接相关」「顾问与进场」「产品与发现」「变革与采纳」「AI 工程」「中文体系」六组，每本写为什么对 FDE 有用、读哪几章 | 单篇文章、课程讲义 | 本章 |
 | [academic-research.md](academic-research.md) | 学术论文、期刊研究、可引用的实证文献 | 商业机构的白皮书 | 另一位撰稿人 |
 | [industry-reports.md](industry-reports.md) | 咨询与分析机构报告、招聘与薪酬数据报告 | 个人博客 | 另一位撰稿人 |
 | [podcasts-videos.md](podcasts-videos.md) | 播客单集、会议演讲、YouTube 与 B 站视频、中文播客 | 短视频切片、直播回放 | 本章 |
+| [chinese-materials.md](chinese-materials.md) | 中文材料的汇总索引：按「形式 × 流派 × 证据强度」的总表、三条中文路线的对照、中文材料的三个系统性坑 | 逐条评述（都在上面四页，本页只给指路） | 本章 |
 
-四页之间的分界线是**形式**不是主题。同一个人的同一个观点，写成文章进 essential-reading，讲成播客进 podcasts-videos，写成书进 books。比如 Nabeel Qureshi 的 Palantir 复盘，文章版在 essential-reading，Lenny 播客版在 podcasts-videos，两处互相链接。
+前五页之间的分界线是**形式**不是主题（第六页 chinese-materials 是横切的索引，不收正文）。同一个人的同一个观点，写成文章进 essential-reading，讲成播客进 podcasts-videos，写成书进 books。比如 Nabeel Qureshi 的 Palantir 复盘，文章版在 essential-reading，Lenny 播客版在 podcasts-videos，两处互相链接。
 
 ## 三种时间预算的读法
 
@@ -60,7 +61,7 @@ flowchart TD
 目标是能自己带一次交付，或者在企业里立起一支队伍。加：
 
 - **两本书通读**：《Forward Deployed: Inside the Palantir Framework》（体系视角）+《The Mom Test》（进场调研的基本功）。选读第三本看你的短板：偏技术补《AI Engineering》，偏顾问补《Flawless Consulting》，偏组织补《Leading Change》。见 [books.md](books.md)。
-- **方法论对照**：把 [04-methodology](../04-methodology/README.md) 的生命周期各站，和 FDE4.AI 的八章、Palantir AIP Bootcamp 的六条原则对着读，看三套框架在哪一站分叉。
+- **方法论对照**：把 [各家方法论对照](../04-methodology/frameworks-compared.md) 与 [交付生命周期](../04-methodology/delivery-lifecycle.md) 的各站，和 FDE4.AI 的八章、Palantir AIP Bootcamp 的六条原则对着读，看三套框架在哪一站分叉。
 - **学术与机构证据**：[academic-research.md](academic-research.md) 和 [industry-reports.md](industry-reports.md)，用来给你的判断找可引用的底。
 - **案例**：[07-cases](../07-cases/README.md)，海外与中国各挑三个拆到底。
 - **持续订阅**：[09-now](../09-now/README.md) 里的订阅源清单，这个领域 2026 年每月都有新材料。
@@ -77,7 +78,7 @@ flowchart TD
 
 - [../00-start/reader-roadmaps.md](../00-start/reader-roadmaps.md)——如果你还不确定自己该不该读这一章，先看起点页的角色路线
 - [../03-role/what-is-an-fde.md](../03-role/what-is-an-fde.md)——定义与边界，本章材料的结论汇总在那里
-- [../08-career/README.md](../08-career/README.md)——如果你的目的是求职，先看职业路径页再回来挑读物
+- [../08-career/entry-paths.md](../08-career/entry-paths.md)——如果你的目的是求职，先看入行路线再回来挑读物
 - [Forward Deployed Engineer（Wikipedia 英文词条）](https://en.wikipedia.org/wiki/Forward_Deployed_Engineer)——最省事的入口，但内容单薄，不能替代原典
 
 ## 来源

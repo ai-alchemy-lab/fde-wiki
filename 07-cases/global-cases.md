@@ -11,6 +11,15 @@ updated: 2026-09-06
 
 本页按五组排列：Palantir 系（G1–G7）、前沿实验室系（G8–G12）、独立交付商（G13–G17）、企业内部团队（G18）、失败与回摆（G19–G20）。
 
+## 本页目录
+
+- **一、Palantir 系**：[G1 Airbus](#g1-palantir--airbusa350-产能爬坡与-skywise)｜[G2 Tampa General](#g2-palantir--tampa-general-hospital护理协调)｜[G3 Cleveland Clinic](#g3-palantir--cleveland-clinic虚拟指挥中心)｜[G4 NHS FDP](#g4-palantir--nhs-联邦数据平台fdp)｜[G5 Maven](#g5-palantir--美国国防部-maven-smart-system)｜[G6 Ferrari](#g6-palantir--scuderia-ferrari)｜[G7 AIP Bootcamp](#g7-palantir-aip-bootcamp把交付前置成获客)
+- **二、前沿实验室系**：[G8 Morgan Stanley](#g8-openai-fde--morgan-stanley)｜[G9 John Deere](#g9-openai-fde--john-deere)｜[G10 Klarna 与 T-Mobile](#g10-openai-fde--klarna-与-t-mobile从客户现场长出产品)｜[G11 OpenAI Deployment Company](#g11-openai-deployment-company把-fde-做成一家公司)｜[G12 Anthropic 客户案例集](#g12-anthropic-客户案例集evenupspellbooknotion)
+- **三、独立交付商**：[G13 Distyl × 医保](#g13-distyl-ai--财富-20-强医保公司)｜[G14 Distyl × 电信](#g14-distyl-ai--财富-100-强电信运营商)｜[G15 Sierra](#g15-sierra-ai--chimeairtablesofi)｜[G16 Decagon](#g16-decagon--duolingoclasspasschime)｜[G17 Harvey](#g17-harvey--律所与企业法务)
+- **四、企业内部团队**：[G18 Kavak](#g18-kavak内部技术团队从降本增效走到开疆拓土)
+- **五、失败与回摆**：[G19 Klarna 回摆](#g19-klarna从替代-700-人到回聘人工)｜[G20 三个反面](#g20-三个反面builderai--scale-ai--deloitte-澳洲)
+- [一页总结](#一页总结)｜[延伸阅读](#延伸阅读)｜[来源](#来源)
+
 ---
 
 ## 一、Palantir 系
@@ -213,7 +222,7 @@ OpenAI 的 Forward Deployed Engineering（FDE）团队由 Colin Jarvis 领导，
 
 **教训。** 判断一个岗位是不是真趋势，看有没有人愿意为它单独设一家公司、配一笔独立资本。
 
-**来源。** [digit.fyi《OpenAI acquires Scottish AI firm Tomoro in $4bn deployment drive》](https://www.digit.fyi/openai-acquires-scottish-ai-firm-tomoro-in-4bn-deployment-drive/)；[Techstrong.ai《OpenAI Launches $4 Billion Venture for Enterprise Market, Acquires Tomoro》](https://techstrong.ai/articles/openai-launches-4-billion-venture-for-enterprise-market-acquires-tomoro/)；[MediaPost 报道（2026 年 5 月 12 日）](https://www.mediapost.com/publications/article/414994/openai-launches-ai-services-outsourcing-company.html)。OpenAI 官方公告页在本次调研中返回 403，**官方一手链接待补**。
+**来源。** [digit.fyi《OpenAI acquires Scottish AI firm Tomoro in $4bn deployment drive》](https://www.digit.fyi/openai-acquires-scottish-ai-firm-tomoro-in-4bn-deployment-drive/)；[Techstrong.ai《OpenAI Launches $4 Billion Venture for Enterprise Market, Acquires Tomoro》](https://techstrong.ai/articles/openai-launches-4-billion-venture-for-enterprise-market-acquires-tomoro/)；[MediaPost 报道（2026 年 5 月 12 日）](https://www.mediapost.com/publications/article/414994/openai-launches-ai-services-outsourcing-company.html)。**官方公告页 <https://openai.com/index/openai-launches-the-deployment-company/> 本次直连返回 403，正文要点经上列多家媒体交叉印证**，与 [../09-now/2026-timeline.md](../09-now/2026-timeline.md) 的口径一致。发布日期以官方口径的 **2026 年 5 月 11 日**为准（部分媒体记为 12 日）。
 
 ---
 
@@ -256,9 +265,9 @@ OpenAI 的 Forward Deployed Engineering（FDE）团队由 Colin Jarvis 领导，
 
 **做了什么。** 团队驻进客户现场，先重构调查工作流，再部署 AI Insight Engine：分析师用自然语言提问，引擎生成可执行的 SQL、分析结论和可视化。定价原则是**能量化结果的场景按结果收费，难量化的用传统服务计费**。
 
-**结果（Distyl 官网口径，客户名未公开，无第三方审计）。** 早期公布的口径是：2000 余名分析师的单次调查从以小时、以天计压缩到分钟级，客户每年节省超过 2300 万美元。**截至 2026 年 9 月，Distyl 官网案例页已更新为按场景拆分的口径**：事前授权场景「预计节省超 2 亿美元、每月 20 万+ 案件加速审批」，合同场景「年省 1600 万美元、60 万+ 合同变为可查询」，RPM 场景「年省约 5000 万美元、政策更新周期从 12 个月缩到 3 个月」。**新旧口径不可直接相加**，引用时请指明你用的是哪一版页面。
+**结果（Distyl 官网口径，客户名未公开，无第三方审计）。** 早期公布的口径是：2000 余名分析师的单次调查从以小时、以天计压缩到分钟级，客户每年节省超过 2300 万美元。**截至 2026 年 9 月，Distyl 官网案例页已更新为按场景拆分的口径**：事前授权场景「预计节省超 2 亿美元、每月 20 万+ 案件加速审批」，合同场景「年省 1600 万美元、60 万+ 合同变为可查询」，RPM 场景「年省约 5000 万美元、政策更新周期从 12 个月缩到 3 个月」。**新旧口径不可直接相加**，同一版页面里不同客户、不同场景的数字也不可相加（见 [G14](#g14-distyl-ai--财富-100-强电信运营商) 的提醒），引用时请指明你用的是哪一版页面、哪一个场景。按客户拆开的对照表见 [../04-methodology/value-accounting.md](../04-methodology/value-accounting.md) 第 6.3 节。
 
-**公司层面。** 2023 年 4 月种子轮 700 万美元；2024 年 11 月跟投 2000 万美元；2025 年 9 月 B 轮 1.75 亿美元、估值 18 亿美元（Coatue 领投，Dell Technologies Capital、DST Global 跟投）。公司宣称部署项目 100% 进入生产环境（自述口径，无第三方核实）。
+**公司层面。** 2023 年 4 月种子轮 700 万美元（Khosla Ventures、Lightspeed）；2024 年 11 月跟投 2000 万美元；2025 年 9 月 B 轮 1.75 亿美元、估值 18 亿美元（官方通稿未指明领投方，参与方 Coatue、Dell Technologies Capital、DST Global 跟投）。公司宣称部署项目 100% 进入生产环境（自述口径，无第三方核实）。**注意**：[../01-lineage/fde-as-a-service.md](../01-lineage/fde-as-a-service.md) 依据 Crunchbase News 把 B 轮领投方写成 Khosla Ventures 与 Lightspeed，与本卡依据的 PR Newswire 官方通稿不一致；**以官方通稿为准**，Khosla 与 Lightspeed 是 2023 年种子轮的投资方。
 
 **教训。**
 1. 客户开口就要 chatbot 时，先陪一个一线分析师把完整流程走一遍，数清楚时间花在哪。时间大头在找数拼数，就先修流程，模型放最后。
@@ -277,6 +286,8 @@ OpenAI 的 Forward Deployed Engineering（FDE）团队由 Colin Jarvis 领导，
 **背景与做法。** 同样是「平台 + 驻场」的打包合同，场景是客服与运营交互。Distyl 采用的案例写法是**匿名客户 + 具名数字**：不点客户名，但把成果数字做得很显眼。
 
 **结果（官网口径）。** 预计运营支出节省超过 **2 亿美元**；**75% 以上**的交互由 AI 承接（AI-contained）。
+
+⚠️ **别和 [G13](#g13-distyl-ai--财富-20-强医保公司) 的「2 亿美元」搞混。** Distyl 官网上有两个「预计节省超 2 亿美元」：本条是财富 100 强电信运营商的运营支出，G13 那条是财富 20 强医保公司事前授权场景的成本。**两者是不同客户、不同场景，不可相加**，也不能合并成一个「Distyl 累计为客户省了多少钱」的数字。同一批官网数字在 [../04-methodology/value-accounting.md](../04-methodology/value-accounting.md) 第 6.3 节有按客户拆开的对照表。
 
 **教训。** 「AI-contained（AI 承接率）」是比「准确率」好得多的指标，因为它自带分母（全部交互）。做客服类项目时，**优先和客户约定承接率与升级率这两个指标，而不是准确率**。
 

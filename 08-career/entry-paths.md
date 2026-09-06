@@ -47,7 +47,7 @@ flowchart TD
 | 2 | 干系人与数据权限 | [05-practice/stakeholders-and-data-access.md](../05-practice/stakeholders-and-data-access.md) | 能画出谁拍板、谁受损、谁管数据这三张脸 |
 | 3 | Eval | [04-methodology/evaluation.md](../04-methodology/evaluation.md) | 能给一个 agent 建出评估集、写出 judge、定出阈值并解释为什么是这个数 |
 | 4 | 算账 | [04-methodology/value-accounting.md](../04-methodology/value-accounting.md) | 能把「省了多少人时」换算成财务能对得上的口径 |
-| 5 | 采纳与交接 | [04-methodology/build-and-mvd.md](../04-methodology/build-and-mvd.md)、[05-practice/first-30-days.md](../05-practice/first-30-days.md) | 能设计出「你撤了之后还在跑」的机制 |
+| 5 | 采纳与交接 | [04-methodology/deployment-and-adoption.md](../04-methodology/deployment-and-adoption.md)（主）、[04-methodology/build-and-mvd.md](../04-methodology/build-and-mvd.md)、[05-practice/first-30-days.md](../05-practice/first-30-days.md) | 能设计出「你撤了之后还在跑」的机制 |
 
 技术侧要补的只有一样：**agent 工程栈的当代打法**。甲方 JD 点名的工具很集中——Teradyne 把 Claude Code / Cursor / OpenAI Codex / Gemini CLI 列为硬要求或加分项，EQ Bank 的 JD 直接写 `AI Models: Claude and other enterprise-approved LLMs`，MCP 出现在多份加分项里。中文侧上海链家的技能标签直接写「Claude Code / Cursor」，TCL 实业写「Spec Coding、Vibe Coding」。清单见 [06-toolbox/agent-dev-stack.md](../06-toolbox/agent-dev-stack.md)。
 
@@ -72,7 +72,7 @@ flowchart TD
 | 顺序 | 补什么 | 到哪里学 | 练成的标志 |
 |---|---|---|---|
 | 1 | 会用 AI 编码工具独立出活 | [06-toolbox/agent-dev-stack.md](../06-toolbox/agent-dev-stack.md) | 不找工程师帮忙，独立把一个带界面、带数据源的原型部署到别人能打开的地址 |
-| 2 | 数据与接口的基本盘 | 同上 | 看得懂表结构与字段口径，会调 API、会读日志、知道权限从哪来 |
+| 2 | 数据与接口的基本盘 | [06-toolbox/data-and-platforms.md](../06-toolbox/data-and-platforms.md)、[05-practice/stakeholders-and-data-access.md](../05-practice/stakeholders-and-data-access.md) | 看得懂表结构与字段口径，会调 API、会读日志、知道权限从哪来 |
 | 3 | Eval | [04-methodology/evaluation.md](../04-methodology/evaluation.md) | 同起点一 |
 | 4 | 上线与交接的工程约束 | [05-practice/demo-to-production.md](../05-practice/demo-to-production.md) | 能说清楚一个 demo 变成生产系统还差哪七件事 |
 
@@ -92,7 +92,7 @@ flowchart TD
 
 1. **先找到一个真实甲方。** 学校的行政流程、社团的报名统计、实验室的数据整理、家里生意的进销存——判断标准只有一个：**有一个不是你的人，每周真的要花时间做这件事。** 没有这个人，后面全是自嗨。
 2. **走完发现 → 造 → Eval → 采纳 → 算账五步**，每一步都留下文字记录。方法见 [04-methodology/](../04-methodology/README.md)。
-3. **补一门工程课**：Python + API + 一个 agent 框架 + 部署。免费的技能树可以用 roadmap.sh 的 Forward Deployed Engineer Roadmap 当自查表。
+3. **补一门工程课**：Python + API + 一个 agent 框架 + 部署。选型见 [06-toolbox/agent-dev-stack.md](../06-toolbox/agent-dev-stack.md)，评测工具见 [06-toolbox/eval-tools.md](../06-toolbox/eval-tools.md)；免费的技能树可以用 roadmap.sh 的 Forward Deployed Engineer Roadmap 当自查表。
 4. **把过程写出来。** 应届生唯一能压过工作经验的东西是「思考过程可见」。
 
 **第一个作品应该是**：一个 5 分钟能讲完的 micro-demo，加一份写清楚「我一开始理解错了什么、后来怎么发现的」的复盘。Supervity 用 5 分钟 micro-demo 做入学筛选，说明这个格式在雇主那里是被认的。
@@ -110,7 +110,7 @@ flowchart TD
 
 Mastercard 的 Director 级 FDE 岗把这件事写成了一句可以直接当 KPI 的话：**`Success is not measured by the number of agents you build. Success is measured by the number of teams that can build without you.`**
 
-**最短补课路径**：把手上正在做的那件事，按 30/60/90 天的节奏重做一遍。上文那份《AI Captain》JD 给出的三阶段目标可以直接当模板——
+**最短补课路径**：把手上正在做的那件事，按 30/60/90 天的节奏重做一遍。技术底座怎么选见 [06-toolbox/agent-dev-stack.md](../06-toolbox/agent-dev-stack.md)，中国现场特有的约束（拍板文化、数据获取、信创与私有化、内部 FDE 的组织安排）见 [05-practice/china-specifics.md](../05-practice/china-specifics.md)，「教会同事用」这一段的方法见 [04-methodology/deployment-and-adoption.md](../04-methodology/deployment-and-adoption.md)。上文那份《AI Captain》JD 给出的三阶段目标可以直接当模板——
 
 - **前 30 天**：深入 2–3 个业务部门做流程调研，输出业务流程诊断、AI 场景清单和优先级建议。
 - **前 60 天**：选定 1–2 个重点场景，完成方案设计和 MVP，与业务方建立协作机制，推动至少一个 agent 进入真实业务试用，初步建立效果评估指标。
@@ -157,7 +157,7 @@ Mastercard 的 Director 级 FDE 岗把这件事写成了一句可以直接当 KP
 4. **哪里失败了**，第一版为什么没人用，第二版改了什么。
 5. **交出去之后发生了什么**，一个月后还有多少人在用。
 
-写交付病历有一个直接的面试价值：几乎所有 FDE 面试都会考「说一个你判断错了然后纠正的例子」和「说一个你带来坏消息的例子」，病历就是这些答案的素材库。格式与例子见 [07-cases/case-card-template.md](../07-cases/case-template.md)。
+写交付病历有一个直接的面试价值：几乎所有 FDE 面试都会考「说一个你判断错了然后纠正的例子」和「说一个你带来坏消息的例子」，病历就是这些答案的素材库。格式与例子见 [07-cases/case-template.md](../07-cases/case-template.md)。
 
 ## 五条常见弯路
 
@@ -165,7 +165,7 @@ Mastercard 的 Director 级 FDE 岗把这件事写成了一句可以直接当 KP
 2. **技术栈照抄海外教材。** 如果你的目标是中国甲方，飞书 + Dify + 扣子这一层比 LangGraph 更接近日常工作环境；如果目标是厂商侧或外企，则反过来。先看目标岗位的 JD 点名了什么。
 3. **只搜「FDE」三个字母。** 会同时漏掉大量甲方岗位、捞进大量消费电子行业的同名测试岗。词表见 [岗位与 JD](job-market-and-jds.md)。
 4. **把 demo 当作品。** 上面那张四问表里，「谁在用」和「你撤了还转吗」是筛掉九成作品的两问。
-5. **不问出口。** 转岗前问清楚这家公司过去两三年的 FDE 都去了哪些岗位。Palantir 的做法是把 FDE 当成产品经理的**唯一入口**（不外聘大厂 PM），所以它的 FDE 有明确出口；一家没有出口设计的公司，三年之后你的简历会变成实施顾问。
+5. **不问出口。** 转岗前问清楚这家公司过去两三年的 FDE 都去了哪些岗位。Nabeel Qureshi 在 Lenny 播客里口述 Palantir 把 FDE 当成产品经理的主要入口、不外聘大厂 PM（口述、二次转写，官网文字稿在付费墙后，见 [出口与下一站](exits-and-next-roles.md)），所以它的 FDE 有明确出口；一家没有出口设计的公司，三年之后你的简历会变成实施顾问。
 
 ## 延伸阅读
 
